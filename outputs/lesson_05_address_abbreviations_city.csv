@@ -1,0 +1,816 @@
+customer_id,address_raw,address_clean,expansions_applied,city_raw,city_clean,city_was_alias_or_case
+1,"H# 312, St# 25, Blk K, Gulberg","House 312, Street 25, Block K, Gulberg",3,Multan,Multan,0
+2,"HOUSE 7, ST. 19, BLK A, SHADMAN","HOUSE 7, Street 19, Block A, SHADMAN",2,Gujranwala,Gujranwala,0
+3,"HOUSE 247, ST. 58, BLK E, GULBERG","HOUSE 247, Street 58, Block E, GULBERG",2,Khi,Karachi,1
+4,"House 300, Street 19, Block K, Satellite Town","House 300, Street 19, Block K, Satellite Town",0,Gujranwala,Gujranwala,0
+5,"HOUSE 84, ST. 30, BLK E, GULBERG","HOUSE 84, Street 30, Block E, GULBERG",2,Bwp,Bahawalpur,1
+6,"House 349, St. 31, Block E, Valencia","House 349, Street 31, Block E, Valencia",1,Gujranwala,Gujranwala,0
+7,"House 43, Rd. 20, Sec. F, Bahria Town Ext.","House 43, Road 20, Sector F, Bahria Town Extension",3,Hyderabad,Hyderabad,0
+8,"House 115, St. 31, Block F, Shadman","House 115, Street 31, Block F, Shadman",1,MLT,Multan,1
+9,,,0,,,0
+10,"H# 122, St# 47, Blk E, Satellite Town","House 122, Street 47, Block E, Satellite Town",3,ISLAMABAD,Islamabad,1
+11,"House 84, Rd. 13, Sec. D, Faisal Town Ext.","House 84, Road 13, Sector D, Faisal Town Extension",3,Hyderabad,Hyderabad,0
+12,"H# 336, St# 48, Blk A, Nazimabad","House 336, Street 48, Block A, Nazimabad",3,Gujranwala,Gujranwala,0
+13,"H# 117, St# 51, Blk H, Faisal Town","House 117, Street 51, Block H, Faisal Town",3,Quetta,Quetta,0
+14,,,0,KARACHI,Karachi,1
+15,"House 16, St. 14, Block K, Cantt","House 16, Street 14, Block K, Cantt",1,Lahore ,Lahore,0
+16,"HOUSE 342, ST. 5, BLK F, HAYATABAD","HOUSE 342, Street 5, Block F, HAYATABAD",2,Quetta,Quetta,0
+17,"HOUSE 175, ST. 38, BLK B, UNIVERSITY TOWN","HOUSE 175, Street 38, Block B, UNIVERSITY TOWN",2,Lahore ,Lahore,0
+18,"House 369, St. 32, Block A, Satellite Town","House 369, Street 32, Block A, Satellite Town",1,HYDERABAD,Hyderabad,1
+19,"House 344, Street 30, Block D, Valencia","House 344, Street 30, Block D, Valencia",0,Faisalabad,Faisalabad,0
+20,"H# 63, Street 15, Blk E, Nr. Gulberg Market","House 63, Street 15, Block E, Near Gulberg Market",3,Islamabad,Islamabad,0
+21,"H# 173, St# 6, Blk K, Nazimabad","House 173, Street 6, Block K, Nazimabad",3,Hyderabad,Hyderabad,0
+22,"H# 167, St# 38, Blk C, Valencia","House 167, Street 38, Block C, Valencia",3,Karachi,Karachi,0
+23,"House 234, Street 20, Block J, Iqbal Town","House 234, Street 20, Block J, Iqbal Town",0,Karachi,Karachi,0
+24,"H# 107, Street 2, Blk G, Nr. Hayatabad Market","House 107, Street 2, Block G, Near Hayatabad Market",3,Skt,Sialkot,1
+25,"House 385, Rd. 8, Sec. G, Valencia Ext.","House 385, Road 8, Sector G, Valencia Extension",3,Lahore,Lahore,0
+26,"House 186, St. 52, Block G, Satellite Town","House 186, Street 52, Block G, Satellite Town",1,Rawalpindi,Rawalpindi,0
+27,"HOUSE 246, ST. 6, BLK J, JOHAR TOWN","HOUSE 246, Street 6, Block J, JOHAR TOWN",2,HYDERABAD,Hyderabad,1
+28,"HOUSE 185, ST. 35, BLK C, IQBAL TOWN","HOUSE 185, Street 35, Block C, IQBAL TOWN",2,PESHAWAR,Peshawar,1
+29,"House 328, St. 52, Block D, Gulberg","House 328, Street 52, Block D, Gulberg",1,Faisalabad,Faisalabad,0
+30,"House 25, St. 42, Block B, Valencia","House 25, Street 42, Block B, Valencia",1,HYDERABAD,Hyderabad,1
+31,"House 52, Street 22, Block G, Shadman","House 52, Street 22, Block G, Shadman",0,Qta,Quetta,1
+32,"H# 176, Street 7, Blk G, Nr. Garden Town Market","House 176, Street 7, Block G, Near Garden Town Market",3,Guj,Gujranwala,1
+33,"House 162, St. 54, Block F, Iqbal Town","House 162, Street 54, Block F, Iqbal Town",1,Guj,Gujranwala,1
+34,"HOUSE 68, ST. 59, BLK J, JOHAR TOWN","HOUSE 68, Street 59, Block J, JOHAR TOWN",2,Sialkot,Sialkot,0
+35,"HOUSE 368, ST. 34, BLK G, MODEL TOWN","HOUSE 368, Street 34, Block G, MODEL TOWN",2,Karachi ,Karachi,0
+36,,,0,MLT,Multan,1
+37,"H# 63, Street 49, Blk E, Nr. Clifton Market","House 63, Street 49, Block E, Near Clifton Market",3,Islamabad,Islamabad,0
+38,"House 335, Street 37, Block G, Bahria Town","House 335, Street 37, Block G, Bahria Town",0,Hyd,Hyderabad,1
+39,"House 195, Street 46, Block A, University Town","House 195, Street 46, Block A, University Town",0,Lhr,Lahore,1
+40,"H# 359, Street 57, Blk E, Nr. Askari Market","House 359, Street 57, Block E, Near Askari Market",3,PESHAWAR,Peshawar,1
+41,"H# 52, St# 16, Blk C, University Town","House 52, Street 16, Block C, University Town",3,Quetta,Quetta,0
+42,"House 250, St. 42, Block H, DHA","House 250, Street 42, Block H, DHA",1,Peshawar,Peshawar,0
+43,"House 233, St. 58, Block D, Iqbal Town","House 233, Street 58, Block D, Iqbal Town",1,Karachi ,Karachi,0
+44,"H# 5, Street 1, Blk A, Nr. Garden Town Market","House 5, Street 1, Block A, Near Garden Town Market",3,Rawalpindi,Rawalpindi,0
+45,"House 32, St. 23, Block G, DHA","House 32, Street 23, Block G, DHA",1,Faisalabad,Faisalabad,0
+46,"House 219, Street 45, Block G, Wapda Town","House 219, Street 45, Block G, Wapda Town",0,Islamabad,Islamabad,0
+47,"H# 48, Street 30, Blk A, Nr. DHA Market","House 48, Street 30, Block A, Near DHA Market",3,Psh,Peshawar,1
+48,"House 112, Street 47, Block B, Hayatabad","House 112, Street 47, Block B, Hayatabad",0,Isb,Islamabad,1
+49,"House 203, Rd. 30, Sec. J, Faisal Town Ext.","House 203, Road 30, Sector J, Faisal Town Extension",3,Hyderabad,Hyderabad,0
+50,"House 234, Street 2, Block D, DHA","House 234, Street 2, Block D, DHA",0,MLT,Multan,1
+51,"House 177, St. 51, Block A, Nazimabad","House 177, Street 51, Block A, Nazimabad",1,Islamabad,Islamabad,0
+52,"HOUSE 217, ST. 14, BLK H, WAPDA TOWN","HOUSE 217, Street 14, Block H, WAPDA TOWN",2,RAWALPINDI,Rawalpindi,1
+53,"House 31, Street 18, Block H, Faisal Town","House 31, Street 18, Block H, Faisal Town",0,Lahore,Lahore,0
+54,"House 279, Street 31, Block C, Faisal Town","House 279, Street 31, Block C, Faisal Town",0,Khi,Karachi,1
+55,"House 227, St. 19, Block H, University Town","House 227, Street 19, Block H, University Town",1,Khi,Karachi,1
+56,"H# 290, Street 58, Blk H, Nr. Clifton Market","House 290, Street 58, Block H, Near Clifton Market",3,Isb,Islamabad,1
+57,"House 153, Street 54, Block D, Satellite Town","House 153, Street 54, Block D, Satellite Town",0,Fsd,Faisalabad,1
+58,"House 52, Street 40, Block D, Cantt","House 52, Street 40, Block D, Cantt",0,Quetta,Quetta,0
+59,"HOUSE 298, ST. 10, BLK B, GULBERG","HOUSE 298, Street 10, Block B, GULBERG",2,Islamabad,Islamabad,0
+60,"House 290, Street 36, Block B, Clifton","House 290, Street 36, Block B, Clifton",0,Islamabad,Islamabad,0
+61,"House 311, Rd. 52, Sec. E, Model Town Ext.","House 311, Road 52, Sector E, Model Town Extension",3,Lahore,Lahore,0
+62,"House 184, Street 22, Block K, Gulberg","House 184, Street 22, Block K, Gulberg",0,Skt,Sialkot,1
+63,"House 194, Street 32, Block K, Iqbal Town","House 194, Street 32, Block K, Iqbal Town",0,Skt,Sialkot,1
+64,"H# 227, St# 21, Blk C, Gulberg","House 227, Street 21, Block C, Gulberg",3,Islamabad,Islamabad,0
+65,,,0,HYDERABAD,Hyderabad,1
+66,"H# 171, Street 7, Blk J, Nr. Garden Town Market","House 171, Street 7, Block J, Near Garden Town Market",3,Sialkot,Sialkot,0
+67,"House 19, St. 20, Block J, Askari","House 19, Street 20, Block J, Askari",1,Gujranwala,Gujranwala,0
+68,"House 124, Rd. 35, Sec. F, DHA Ext.","House 124, Road 35, Sector F, DHA Extension",3,LAHORE,Lahore,1
+69,,,0,Rawalpindi,Rawalpindi,0
+70,"House 293, Street 42, Block D, Gulberg","House 293, Street 42, Block D, Gulberg",0,Bahawalpur,Bahawalpur,0
+71,"House 386, St. 17, Block C, Askari","House 386, Street 17, Block C, Askari",1,Rawalpindi,Rawalpindi,0
+72,"House 112, St. 19, Block K, Nazimabad","House 112, Street 19, Block K, Nazimabad",1,Skt,Sialkot,1
+73,"H# 350, Street 11, Blk E, Nr. Johar Town Market","House 350, Street 11, Block E, Near Johar Town Market",3,LAHORE,Lahore,1
+74,"HOUSE 69, ST. 55, BLK E, UNIVERSITY TOWN","HOUSE 69, Street 55, Block E, UNIVERSITY TOWN",2,Faisalabad,Faisalabad,0
+75,"House 374, Street 32, Block G, Bahria Town","House 374, Street 32, Block G, Bahria Town",0,Gujranwala,Gujranwala,0
+76,,,0,Bahawalpur,Bahawalpur,0
+77,"H# 267, St# 4, Blk A, Shadman","House 267, Street 4, Block A, Shadman",3,QUETTA,Quetta,1
+78,,,0,Faisalabad,Faisalabad,0
+79,"House 7, Street 5, Block J, Faisal Town","House 7, Street 5, Block J, Faisal Town",0,Multan,Multan,0
+80,"House 104, Street 17, Block F, Garden Town","House 104, Street 17, Block F, Garden Town",0,Rwp,Rawalpindi,1
+81,"H# 361, St# 7, Blk C, DHA","House 361, Street 7, Block C, DHA",3,Skt,Sialkot,1
+82,"HOUSE 88, ST. 25, BLK K, VALENCIA","HOUSE 88, Street 25, Block K, VALENCIA",2,Qta,Quetta,1
+83,"House 382, Rd. 8, Sec. A, DHA Ext.","House 382, Road 8, Sector A, DHA Extension",3,Multan,Multan,0
+84,"HOUSE 197, ST. 53, BLK C, IQBAL TOWN","HOUSE 197, Street 53, Block C, IQBAL TOWN",2,Lhr,Lahore,1
+85,"House 136, Street 19, Block H, Shadman","House 136, Street 19, Block H, Shadman",0,Faisalabad,Faisalabad,0
+86,"H# 273, Street 15, Blk D, Nr. Gulberg Market","House 273, Street 15, Block D, Near Gulberg Market",3,GUJRANWALA,Gujranwala,1
+87,"H# 243, Street 2, Blk F, Nr. DHA Market","House 243, Street 2, Block F, Near DHA Market",3,Peshawar,Peshawar,0
+88,"HOUSE 336, ST. 58, BLK F, DHA","HOUSE 336, Street 58, Block F, DHA",2,Islamabad,Islamabad,0
+89,"House 395, St. 25, Block A, Johar Town","House 395, Street 25, Block A, Johar Town",1,Islamabad,Islamabad,0
+90,"House 87, Rd. 3, Sec. H, Bahria Town Ext.","House 87, Road 3, Sector H, Bahria Town Extension",3,Sialkot,Sialkot,0
+91,"House 334, Street 14, Block A, Johar Town","House 334, Street 14, Block A, Johar Town",0,Quetta,Quetta,0
+92,"House 89, St. 22, Block H, Valencia","House 89, Street 22, Block H, Valencia",1,Faisalabad,Faisalabad,0
+93,"House 218, Rd. 32, Sec. K, Bahria Town Ext.","House 218, Road 32, Sector K, Bahria Town Extension",3,FAISALABAD,Faisalabad,1
+94,"HOUSE 274, ST. 38, BLK B, GARDEN TOWN","HOUSE 274, Street 38, Block B, GARDEN TOWN",2,Quetta,Quetta,0
+95,"House 18, St. 43, Block A, Nazimabad","House 18, Street 43, Block A, Nazimabad",1,Hyd,Hyderabad,1
+96,"H# 241, Street 58, Blk C, Nr. Garden Town Market","House 241, Street 58, Block C, Near Garden Town Market",3,Islamabad,Islamabad,0
+97,"House 292, Street 9, Block G, University Town","House 292, Street 9, Block G, University Town",0,Karachi,Karachi,0
+98,"H# 92, Street 34, Blk B, Nr. University Town Market","House 92, Street 34, Block B, Near University Town Market",3,Quetta,Quetta,0
+99,"House 171, Rd. 43, Sec. H, Clifton Ext.","House 171, Road 43, Sector H, Clifton Extension",3,Karachi,Karachi,0
+100,"H# 77, Street 1, Blk K, Nr. Askari Market","House 77, Street 1, Block K, Near Askari Market",3,LAHORE,Lahore,1
+101,"House 263, Street 41, Block B, Gulberg","House 263, Street 41, Block B, Gulberg",0,Multan,Multan,0
+102,"House 337, Street 12, Block D, Cantt","House 337, Street 12, Block D, Cantt",0,Isb,Islamabad,1
+103,"H# 307, St# 3, Blk A, Clifton","House 307, Street 3, Block A, Clifton",3,Fsd,Faisalabad,1
+104,"H# 241, Street 48, Blk F, Nr. Valencia Market","House 241, Street 48, Block F, Near Valencia Market",3,Sialkot,Sialkot,0
+105,"House 141, Rd. 11, Sec. C, Model Town Ext.","House 141, Road 11, Sector C, Model Town Extension",3,GUJRANWALA,Gujranwala,1
+106,"House 60, Street 18, Block G, Wapda Town","House 60, Street 18, Block G, Wapda Town",0,Guj,Gujranwala,1
+107,"House 212, Street 34, Block J, Clifton","House 212, Street 34, Block J, Clifton",0,Quetta,Quetta,0
+108,"HOUSE 162, ST. 16, BLK H, JOHAR TOWN","HOUSE 162, Street 16, Block H, JOHAR TOWN",2,Qta,Quetta,1
+109,"House 273, Street 41, Block D, Askari","House 273, Street 41, Block D, Askari",0,FAISALABAD,Faisalabad,1
+110,,,0,,,0
+111,"H# 385, St# 54, Blk K, Hayatabad","House 385, Street 54, Block K, Hayatabad",3,Multan,Multan,0
+112,"House 8, Rd. 12, Sec. K, DHA Ext.","House 8, Road 12, Sector K, DHA Extension",3,Bahawalpur,Bahawalpur,0
+113,"House 301, Rd. 15, Sec. A, Satellite Town Ext.","House 301, Road 15, Sector A, Satellite Town Extension",3,Karachi,Karachi,0
+114,"House 42, Rd. 59, Sec. E, Faisal Town Ext.","House 42, Road 59, Sector E, Faisal Town Extension",3,Hyd,Hyderabad,1
+115,"H# 144, Street 19, Blk D, Nr. Cantt Market","House 144, Street 19, Block D, Near Cantt Market",3,Pindi,Rawalpindi,1
+116,"House 322, St. 7, Block A, Model Town","House 322, Street 7, Block A, Model Town",1,Quetta,Quetta,0
+117,,,0,Rawalpindi,Rawalpindi,0
+118,"H# 61, Street 27, Blk D, Nr. Cantt Market","House 61, Street 27, Block D, Near Cantt Market",3,Bwp,Bahawalpur,1
+119,"H# 106, St# 56, Blk A, Clifton","House 106, Street 56, Block A, Clifton",3,Quetta,Quetta,0
+120,"H# 109, Street 47, Blk D, Nr. Valencia Market","House 109, Street 47, Block D, Near Valencia Market",3,Lahore,Lahore,0
+121,"H# 159, St# 50, Blk E, Wapda Town","House 159, Street 50, Block E, Wapda Town",3,Islamabad,Islamabad,0
+122,"House 101, St. 50, Block E, Johar Town","House 101, Street 50, Block E, Johar Town",1,Lahore,Lahore,0
+123,"H# 221, Street 42, Blk A, Nr. Garden Town Market","House 221, Street 42, Block A, Near Garden Town Market",3,RAWALPINDI,Rawalpindi,1
+124,"House 372, Street 16, Block F, Garden Town","House 372, Street 16, Block F, Garden Town",0,HYDERABAD,Hyderabad,1
+125,"House 399, Rd. 4, Sec. B, Nazimabad Ext.","House 399, Road 4, Sector B, Nazimabad Extension",3,Bahawalpur,Bahawalpur,0
+126,"H# 42, Street 46, Blk H, Nr. Iqbal Town Market","House 42, Street 46, Block H, Near Iqbal Town Market",3,Bahawalpur,Bahawalpur,0
+127,"H# 174, Street 32, Blk A, Nr. Iqbal Town Market","House 174, Street 32, Block A, Near Iqbal Town Market",3,BAHAWALPUR,Bahawalpur,1
+128,"H# 97, St# 53, Blk H, Nazimabad","House 97, Street 53, Block H, Nazimabad",3,Gujranwala,Gujranwala,0
+129,"House 33, Rd. 42, Sec. G, Gulberg Ext.","House 33, Road 42, Sector G, Gulberg Extension",3,SIALKOT,Sialkot,1
+130,"House 102, St. 11, Block E, Cantt","House 102, Street 11, Block E, Cantt",1,Gujranwala,Gujranwala,0
+131,"H# 30, Street 29, Blk G, Nr. Faisal Town Market","House 30, Street 29, Block G, Near Faisal Town Market",3,HYDERABAD,Hyderabad,1
+132,"HOUSE 46, ST. 18, BLK D, SHADMAN","HOUSE 46, Street 18, Block D, SHADMAN",2,FAISALABAD,Faisalabad,1
+133,"H# 281, St# 50, Blk B, Wapda Town","House 281, Street 50, Block B, Wapda Town",3,Psh,Peshawar,1
+134,"H# 295, Street 50, Blk E, Nr. Clifton Market","House 295, Street 50, Block E, Near Clifton Market",3,Multan,Multan,0
+135,"House 389, Rd. 4, Sec. E, Cantt Ext.","House 389, Road 4, Sector E, Cantt Extension",3,SIALKOT,Sialkot,1
+136,"House 80, St. 20, Block C, Gulberg","House 80, Street 20, Block C, Gulberg",1,Isb,Islamabad,1
+137,"House 313, St. 54, Block B, DHA","House 313, Street 54, Block B, DHA",1,Faisalabad,Faisalabad,0
+138,"HOUSE 347, ST. 16, BLK B, UNIVERSITY TOWN","HOUSE 347, Street 16, Block B, UNIVERSITY TOWN",2,Gujranwala,Gujranwala,0
+139,"House 399, Street 3, Block G, Model Town","House 399, Street 3, Block G, Model Town",0,Quetta,Quetta,0
+140,"House 23, St. 13, Block K, Valencia","House 23, Street 13, Block K, Valencia",1,Lahore,Lahore,0
+141,"H# 325, Street 8, Blk K, Nr. Hayatabad Market","House 325, Street 8, Block K, Near Hayatabad Market",3,BAHAWALPUR,Bahawalpur,1
+142,"H# 387, St# 37, Blk A, Hayatabad","House 387, Street 37, Block A, Hayatabad",3,Lahore,Lahore,0
+143,"H# 160, Street 9, Blk E, Nr. Faisal Town Market","House 160, Street 9, Block E, Near Faisal Town Market",3,Lahore,Lahore,0
+144,"House 19, Rd. 33, Sec. B, Clifton Ext.","House 19, Road 33, Sector B, Clifton Extension",3,Faisalabad,Faisalabad,0
+145,"HOUSE 42, ST. 24, BLK D, VALENCIA","HOUSE 42, Street 24, Block D, VALENCIA",2,Gujranwala,Gujranwala,0
+146,"H# 306, St# 51, Blk J, Garden Town","House 306, Street 51, Block J, Garden Town",3,Rwp,Rawalpindi,1
+147,"H# 93, Street 59, Blk J, Nr. Bahria Town Market","House 93, Street 59, Block J, Near Bahria Town Market",3,Qta,Quetta,1
+148,"H# 380, St# 16, Blk G, Askari","House 380, Street 16, Block G, Askari",3,ISLAMABAD,Islamabad,1
+149,"House 338, Street 34, Block C, Shadman","House 338, Street 34, Block C, Shadman",0,Peshawar,Peshawar,0
+150,"HOUSE 92, ST. 43, BLK C, SATELLITE TOWN","HOUSE 92, Street 43, Block C, SATELLITE TOWN",2,Multan,Multan,0
+151,"HOUSE 36, ST. 54, BLK D, CLIFTON","HOUSE 36, Street 54, Block D, CLIFTON",2,SIALKOT,Sialkot,1
+152,"House 51, St. 46, Block F, Gulberg","House 51, Street 46, Block F, Gulberg",1,FAISALABAD,Faisalabad,1
+153,"House 60, St. 40, Block F, Cantt","House 60, Street 40, Block F, Cantt",1,Multan,Multan,0
+154,"House 187, Rd. 24, Sec. E, Bahria Town Ext.","House 187, Road 24, Sector E, Bahria Town Extension",3,Qta,Quetta,1
+155,"H# 164, Street 9, Blk H, Nr. Johar Town Market","House 164, Street 9, Block H, Near Johar Town Market",3,QUETTA,Quetta,1
+156,,,0,Rawalpindi,Rawalpindi,0
+157,"House 365, St. 51, Block E, Iqbal Town","House 365, Street 51, Block E, Iqbal Town",1,Faisalabad,Faisalabad,0
+158,"HOUSE 175, ST. 32, BLK A, JOHAR TOWN","HOUSE 175, Street 32, Block A, JOHAR TOWN",2,Sialkot,Sialkot,0
+159,"House 101, Street 11, Block E, University Town","House 101, Street 11, Block E, University Town",0,Sialkot,Sialkot,0
+160,"H# 319, St# 53, Blk D, Garden Town","House 319, Street 53, Block D, Garden Town",3,Lahore ,Lahore,0
+161,"House 268, Rd. 54, Sec. D, Bahria Town Ext.","House 268, Road 54, Sector D, Bahria Town Extension",3,PESHAWAR,Peshawar,1
+162,"House 366, St. 39, Block J, Model Town","House 366, Street 39, Block J, Model Town",1,Peshawar,Peshawar,0
+163,"House 229, Rd. 7, Sec. C, Nazimabad Ext.","House 229, Road 7, Sector C, Nazimabad Extension",3,Multan,Multan,0
+164,"H# 237, St# 13, Blk E, Hayatabad","House 237, Street 13, Block E, Hayatabad",3,Karachi ,Karachi,0
+165,"House 368, Street 41, Block C, Johar Town","House 368, Street 41, Block C, Johar Town",0,Qta,Quetta,1
+166,"HOUSE 290, ST. 27, BLK B, ASKARI","HOUSE 290, Street 27, Block B, ASKARI",2,Fsd,Faisalabad,1
+167,"HOUSE 102, ST. 36, BLK F, HAYATABAD","HOUSE 102, Street 36, Block F, HAYATABAD",2,Pindi,Rawalpindi,1
+168,"HOUSE 353, ST. 15, BLK C, BAHRIA TOWN","HOUSE 353, Street 15, Block C, BAHRIA TOWN",2,Multan,Multan,0
+169,"H# 137, St# 17, Blk J, Valencia","House 137, Street 17, Block J, Valencia",3,Gujranwala,Gujranwala,0
+170,"H# 336, St# 11, Blk B, Cantt","House 336, Street 11, Block B, Cantt",3,Faisalabad,Faisalabad,0
+171,"House 113, Street 41, Block C, Bahria Town","House 113, Street 41, Block C, Bahria Town",0,Multan ,Multan,0
+172,"House 137, St. 49, Block C, Johar Town","House 137, Street 49, Block C, Johar Town",1,Isb,Islamabad,1
+173,"H# 299, St# 14, Blk J, Clifton","House 299, Street 14, Block J, Clifton",3,Quetta,Quetta,0
+174,"H# 82, St# 53, Blk D, Nazimabad","House 82, Street 53, Block D, Nazimabad",3,Sialkot,Sialkot,0
+175,"HOUSE 317, ST. 11, BLK A, FAISAL TOWN","HOUSE 317, Street 11, Block A, FAISAL TOWN",2,Bwp,Bahawalpur,1
+176,"HOUSE 70, ST. 42, BLK J, SATELLITE TOWN","HOUSE 70, Street 42, Block J, SATELLITE TOWN",2,Islamabad,Islamabad,0
+177,"HOUSE 222, ST. 13, BLK K, WAPDA TOWN","HOUSE 222, Street 13, Block K, WAPDA TOWN",2,BAHAWALPUR,Bahawalpur,1
+178,,,0,Rawalpindi,Rawalpindi,0
+179,"H# 266, St# 37, Blk A, Iqbal Town","House 266, Street 37, Block A, Iqbal Town",3,Karachi,Karachi,0
+180,"H# 36, Street 36, Blk A, Nr. Faisal Town Market","House 36, Street 36, Block A, Near Faisal Town Market",3,Sialkot,Sialkot,0
+181,"HOUSE 8, ST. 21, BLK D, ASKARI","HOUSE 8, Street 21, Block D, ASKARI",2,Qta,Quetta,1
+182,"H# 197, Street 32, Blk G, Nr. Clifton Market","House 197, Street 32, Block G, Near Clifton Market",3,Rawalpindi,Rawalpindi,0
+183,"House 167, Street 3, Block A, Shadman","House 167, Street 3, Block A, Shadman",0,Gujranwala,Gujranwala,0
+184,"HOUSE 100, ST. 25, BLK F, NAZIMABAD","HOUSE 100, Street 25, Block F, NAZIMABAD",2,Karachi,Karachi,0
+185,"House 60, Street 7, Block G, DHA","House 60, Street 7, Block G, DHA",0,Lahore,Lahore,0
+186,"House 109, St. 21, Block K, Johar Town","House 109, Street 21, Block K, Johar Town",1,Quetta,Quetta,0
+187,"H# 132, St# 5, Blk D, Satellite Town","House 132, Street 5, Block D, Satellite Town",3,Gujranwala,Gujranwala,0
+188,"HOUSE 49, ST. 32, BLK B, VALENCIA","HOUSE 49, Street 32, Block B, VALENCIA",2,Multan ,Multan,0
+189,"House 245, Rd. 53, Sec. A, DHA Ext.","House 245, Road 53, Sector A, DHA Extension",3,Karachi,Karachi,0
+190,"House 338, St. 4, Block K, Askari","House 338, Street 4, Block K, Askari",1,Gujranwala,Gujranwala,0
+191,"House 38, St. 7, Block H, DHA","House 38, Street 7, Block H, DHA",1,Karachi,Karachi,0
+192,"House 148, St. 12, Block F, Valencia","House 148, Street 12, Block F, Valencia",1,LAHORE,Lahore,1
+193,"H# 63, Street 41, Blk B, Nr. Valencia Market","House 63, Street 41, Block B, Near Valencia Market",3,Islamabad,Islamabad,0
+194,"House 2, Rd. 13, Sec. F, Bahria Town Ext.","House 2, Road 13, Sector F, Bahria Town Extension",3,Multan ,Multan,0
+195,"H# 381, St# 2, Blk C, Garden Town","House 381, Street 2, Block C, Garden Town",3,Hyd,Hyderabad,1
+196,"House 200, St. 3, Block H, Askari","House 200, Street 3, Block H, Askari",1,FAISALABAD,Faisalabad,1
+197,"H# 209, St# 44, Blk B, Clifton","House 209, Street 44, Block B, Clifton",3,Rawalpindi,Rawalpindi,0
+198,"House 22, St. 46, Block C, Garden Town","House 22, Street 46, Block C, Garden Town",1,Multan ,Multan,0
+199,"H# 255, St# 53, Blk J, Faisal Town","House 255, Street 53, Block J, Faisal Town",3,Qta,Quetta,1
+200,"House 222, St. 34, Block D, Clifton","House 222, Street 34, Block D, Clifton",1,Hyderabad,Hyderabad,0
+201,"HOUSE 340, ST. 19, BLK H, IQBAL TOWN","HOUSE 340, Street 19, Block H, IQBAL TOWN",2,Hyd,Hyderabad,1
+202,"House 345, St. 8, Block J, Cantt","House 345, Street 8, Block J, Cantt",1,Peshawar,Peshawar,0
+203,"House 118, St. 15, Block F, Johar Town","House 118, Street 15, Block F, Johar Town",1,Multan,Multan,0
+204,"HOUSE 259, ST. 50, BLK C, MODEL TOWN","HOUSE 259, Street 50, Block C, MODEL TOWN",2,PESHAWAR,Peshawar,1
+205,"House 287, Rd. 32, Sec. A, University Town Ext.","House 287, Road 32, Sector A, University Town Extension",3,Multan,Multan,0
+206,"HOUSE 399, ST. 2, BLK B, JOHAR TOWN","HOUSE 399, Street 2, Block B, JOHAR TOWN",2,Sialkot,Sialkot,0
+207,"House 228, Rd. 33, Sec. G, Iqbal Town Ext.","House 228, Road 33, Sector G, Iqbal Town Extension",3,Multan,Multan,0
+208,"House 80, Street 25, Block K, Model Town","House 80, Street 25, Block K, Model Town",0,Bahawalpur,Bahawalpur,0
+209,"House 169, Street 41, Block J, Shadman","House 169, Street 41, Block J, Shadman",0,Gujranwala,Gujranwala,0
+210,"H# 381, Street 47, Blk D, Nr. Model Town Market","House 381, Street 47, Block D, Near Model Town Market",3,Peshawar,Peshawar,0
+211,"House 397, Rd. 46, Sec. G, Valencia Ext.","House 397, Road 46, Sector G, Valencia Extension",3,Hyd,Hyderabad,1
+212,"House 336, Street 35, Block F, Wapda Town","House 336, Street 35, Block F, Wapda Town",0,HYDERABAD,Hyderabad,1
+213,"H# 257, Street 23, Blk A, Nr. University Town Market","House 257, Street 23, Block A, Near University Town Market",3,Lhr,Lahore,1
+214,"House 125, Street 23, Block J, Askari","House 125, Street 23, Block J, Askari",0,GUJRANWALA,Gujranwala,1
+215,"HOUSE 219, ST. 31, BLK J, SATELLITE TOWN","HOUSE 219, Street 31, Block J, SATELLITE TOWN",2,Gujranwala,Gujranwala,0
+216,"H# 160, St# 54, Blk A, Askari","House 160, Street 54, Block A, Askari",3,Bahawalpur,Bahawalpur,0
+217,"House 33, St. 58, Block E, Hayatabad","House 33, Street 58, Block E, Hayatabad",1,Guj,Gujranwala,1
+218,"H# 77, Street 53, Blk E, Nr. Cantt Market","House 77, Street 53, Block E, Near Cantt Market",3,Faisalabad,Faisalabad,0
+219,"H# 13, St# 45, Blk A, Hayatabad","House 13, Street 45, Block A, Hayatabad",3,Multan,Multan,0
+220,"H# 250, St# 13, Blk G, Faisal Town","House 250, Street 13, Block G, Faisal Town",3,Lahore,Lahore,0
+221,"H# 303, Street 42, Blk C, Nr. Hayatabad Market","House 303, Street 42, Block C, Near Hayatabad Market",3,FAISALABAD,Faisalabad,1
+222,"HOUSE 184, ST. 27, BLK K, UNIVERSITY TOWN","HOUSE 184, Street 27, Block K, UNIVERSITY TOWN",2,Rawalpindi,Rawalpindi,0
+223,,,0,Sialkot,Sialkot,0
+224,"H# 66, St# 24, Blk D, Hayatabad","House 66, Street 24, Block D, Hayatabad",3,Gujranwala,Gujranwala,0
+225,"HOUSE 190, ST. 58, BLK F, UNIVERSITY TOWN","HOUSE 190, Street 58, Block F, UNIVERSITY TOWN",2,Isb,Islamabad,1
+226,"House 325, Rd. 47, Sec. D, University Town Ext.","House 325, Road 47, Sector D, University Town Extension",3,Bahawalpur,Bahawalpur,0
+227,"H# 396, Street 26, Blk E, Nr. Satellite Town Market","House 396, Street 26, Block E, Near Satellite Town Market",3,Lahore,Lahore,0
+228,"House 32, Rd. 11, Sec. F, Johar Town Ext.","House 32, Road 11, Sector F, Johar Town Extension",3,Bahawalpur,Bahawalpur,0
+229,"House 323, St. 31, Block F, Model Town","House 323, Street 31, Block F, Model Town",1,Multan,Multan,0
+230,,,0,Hyderabad,Hyderabad,0
+231,"HOUSE 368, ST. 42, BLK C, GULBERG","HOUSE 368, Street 42, Block C, GULBERG",2,QUETTA,Quetta,1
+232,"HOUSE 295, ST. 7, BLK C, NAZIMABAD","HOUSE 295, Street 7, Block C, NAZIMABAD",2,Qta,Quetta,1
+233,"HOUSE 174, ST. 56, BLK F, BAHRIA TOWN","HOUSE 174, Street 56, Block F, BAHRIA TOWN",2,Sialkot,Sialkot,0
+234,"House 361, St. 20, Block F, Bahria Town","House 361, Street 20, Block F, Bahria Town",1,Qta,Quetta,1
+235,"H# 320, Street 59, Blk A, Nr. University Town Market","House 320, Street 59, Block A, Near University Town Market",3,LAHORE,Lahore,1
+236,"House 195, St. 5, Block J, DHA","House 195, Street 5, Block J, DHA",1,GUJRANWALA,Gujranwala,1
+237,"House 373, St. 36, Block G, Gulberg","House 373, Street 36, Block G, Gulberg",1,Guj,Gujranwala,1
+238,"House 328, Street 1, Block G, Iqbal Town","House 328, Street 1, Block G, Iqbal Town",0,Bahawalpur,Bahawalpur,0
+239,"House 113, Street 14, Block D, Askari","House 113, Street 14, Block D, Askari",0,Sialkot,Sialkot,0
+240,"House 182, St. 5, Block A, Iqbal Town","House 182, Street 5, Block A, Iqbal Town",1,Gujranwala,Gujranwala,0
+241,"HOUSE 371, ST. 59, BLK E, HAYATABAD","HOUSE 371, Street 59, Block E, HAYATABAD",2,Guj,Gujranwala,1
+242,"H# 339, St# 16, Blk A, DHA","House 339, Street 16, Block A, DHA",3,Rawalpindi,Rawalpindi,0
+243,"H# 391, St# 45, Blk K, Iqbal Town","House 391, Street 45, Block K, Iqbal Town",3,QUETTA,Quetta,1
+244,"House 217, Street 39, Block J, Hayatabad","House 217, Street 39, Block J, Hayatabad",0,Psh,Peshawar,1
+245,"House 391, Rd. 28, Sec. H, Cantt Ext.","House 391, Road 28, Sector H, Cantt Extension",3,Lahore,Lahore,0
+246,"HOUSE 287, ST. 49, BLK D, HAYATABAD","HOUSE 287, Street 49, Block D, HAYATABAD",2,SIALKOT,Sialkot,1
+247,"H# 41, St# 2, Blk F, Shadman","House 41, Street 2, Block F, Shadman",3,SIALKOT,Sialkot,1
+248,"House 121, St. 8, Block B, Gulberg","House 121, Street 8, Block B, Gulberg",1,Hyderabad,Hyderabad,0
+249,"HOUSE 39, ST. 47, BLK A, SHADMAN","HOUSE 39, Street 47, Block A, SHADMAN",2,Lahore,Lahore,0
+250,"House 383, Rd. 31, Sec. K, Valencia Ext.","House 383, Road 31, Sector K, Valencia Extension",3,GUJRANWALA,Gujranwala,1
+251,"H# 179, Street 14, Blk E, Nr. Johar Town Market","House 179, Street 14, Block E, Near Johar Town Market",3,Islamabad,Islamabad,0
+252,"H# 286, St# 20, Blk B, Model Town","House 286, Street 20, Block B, Model Town",3,Lhr,Lahore,1
+253,"House 181, Street 8, Block B, Iqbal Town","House 181, Street 8, Block B, Iqbal Town",0,Fsd,Faisalabad,1
+254,"House 103, Rd. 33, Sec. E, Valencia Ext.","House 103, Road 33, Sector E, Valencia Extension",3,Bahawalpur,Bahawalpur,0
+255,,,0,Rawalpindi,Rawalpindi,0
+256,"House 73, Street 17, Block D, DHA","House 73, Street 17, Block D, DHA",0,Gujranwala,Gujranwala,0
+257,"HOUSE 265, ST. 36, BLK K, CANTT","HOUSE 265, Street 36, Block K, CANTT",2,Multan,Multan,0
+258,"H# 209, St# 12, Blk A, Shadman","House 209, Street 12, Block A, Shadman",3,Hyderabad,Hyderabad,0
+259,"HOUSE 294, ST. 22, BLK C, DHA","HOUSE 294, Street 22, Block C, DHA",2,Bahawalpur,Bahawalpur,0
+260,"H# 277, St# 57, Blk F, Valencia","House 277, Street 57, Block F, Valencia",3,Hyderabad,Hyderabad,0
+261,"House 390, Street 59, Block A, Johar Town","House 390, Street 59, Block A, Johar Town",0,SIALKOT,Sialkot,1
+262,"House 353, Rd. 7, Sec. F, DHA Ext.","House 353, Road 7, Sector F, DHA Extension",3,Faisalabad,Faisalabad,0
+263,"House 230, Rd. 30, Sec. G, Cantt Ext.","House 230, Road 30, Sector G, Cantt Extension",3,Islamabad,Islamabad,0
+264,"H# 282, St# 26, Blk G, Cantt","House 282, Street 26, Block G, Cantt",3,MLT,Multan,1
+265,"House 254, Street 20, Block G, Clifton","House 254, Street 20, Block G, Clifton",0,Quetta,Quetta,0
+266,"House 179, St. 34, Block H, Cantt","House 179, Street 34, Block H, Cantt",1,Quetta,Quetta,0
+267,"House 136, Rd. 37, Sec. E, Valencia Ext.","House 136, Road 37, Sector E, Valencia Extension",3,Bwp,Bahawalpur,1
+268,"House 285, Street 8, Block D, University Town","House 285, Street 8, Block D, University Town",0,Sialkot,Sialkot,0
+269,"House 79, Street 41, Block C, Nazimabad","House 79, Street 41, Block C, Nazimabad",0,Hyderabad,Hyderabad,0
+270,"House 166, Street 56, Block C, DHA","House 166, Street 56, Block C, DHA",0,Rawalpindi,Rawalpindi,0
+271,"H# 303, St# 25, Blk C, Johar Town","House 303, Street 25, Block C, Johar Town",3,SIALKOT,Sialkot,1
+272,"House 241, Street 18, Block K, University Town","House 241, Street 18, Block K, University Town",0,Rwp,Rawalpindi,1
+273,"H# 203, St# 8, Blk A, Hayatabad","House 203, Street 8, Block A, Hayatabad",3,Faisalabad,Faisalabad,0
+274,"House 51, Rd. 49, Sec. A, Valencia Ext.","House 51, Road 49, Sector A, Valencia Extension",3,Karachi ,Karachi,0
+275,"House 222, Street 23, Block K, Iqbal Town","House 222, Street 23, Block K, Iqbal Town",0,Bahawalpur,Bahawalpur,0
+276,"H# 369, St# 25, Blk K, University Town","House 369, Street 25, Block K, University Town",3,HYDERABAD,Hyderabad,1
+277,"House 372, St. 35, Block A, Gulberg","House 372, Street 35, Block A, Gulberg",1,Faisalabad,Faisalabad,0
+278,"House 25, St. 36, Block D, Cantt","House 25, Street 36, Block D, Cantt",1,Bahawalpur,Bahawalpur,0
+279,,,0,Quetta,Quetta,0
+280,"H# 45, St# 35, Blk B, Askari","House 45, Street 35, Block B, Askari",3,HYDERABAD,Hyderabad,1
+281,"H# 152, St# 58, Blk K, Nazimabad","House 152, Street 58, Block K, Nazimabad",3,FAISALABAD,Faisalabad,1
+282,,,0,Lhr,Lahore,1
+283,"HOUSE 162, ST. 56, BLK A, CLIFTON","HOUSE 162, Street 56, Block A, CLIFTON",2,Skt,Sialkot,1
+284,"House 140, Street 5, Block D, Valencia","House 140, Street 5, Block D, Valencia",0,Quetta,Quetta,0
+285,"HOUSE 175, ST. 6, BLK F, VALENCIA","HOUSE 175, Street 6, Block F, VALENCIA",2,Isb,Islamabad,1
+286,"H# 278, Street 2, Blk C, Nr. Garden Town Market","House 278, Street 2, Block C, Near Garden Town Market",3,Multan,Multan,0
+287,,,0,SIALKOT,Sialkot,1
+288,"H# 143, St# 17, Blk G, DHA","House 143, Street 17, Block G, DHA",3,Bwp,Bahawalpur,1
+289,"H# 221, St# 19, Blk B, University Town","House 221, Street 19, Block B, University Town",3,Multan,Multan,0
+290,"House 239, St. 30, Block B, Gulberg","House 239, Street 30, Block B, Gulberg",1,Bwp,Bahawalpur,1
+291,"House 136, Street 30, Block G, Wapda Town","House 136, Street 30, Block G, Wapda Town",0,Khi,Karachi,1
+292,"House 222, Street 28, Block A, Cantt","House 222, Street 28, Block A, Cantt",0,Hyd,Hyderabad,1
+293,"House 103, Rd. 9, Sec. C, Garden Town Ext.","House 103, Road 9, Sector C, Garden Town Extension",3,Faisalabad,Faisalabad,0
+294,"House 127, St. 12, Block G, Shadman","House 127, Street 12, Block G, Shadman",1,Quetta,Quetta,0
+295,"H# 311, St# 13, Blk B, Garden Town","House 311, Street 13, Block B, Garden Town",3,Multan,Multan,0
+296,"H# 378, Street 43, Blk B, Nr. DHA Market","House 378, Street 43, Block B, Near DHA Market",3,Faisalabad,Faisalabad,0
+297,"House 129, St. 36, Block H, Askari","House 129, Street 36, Block H, Askari",1,Faisalabad,Faisalabad,0
+298,"H# 180, Street 54, Blk H, Nr. University Town Market","House 180, Street 54, Block H, Near University Town Market",3,Fsd,Faisalabad,1
+299,"House 234, St. 23, Block K, Faisal Town","House 234, Street 23, Block K, Faisal Town",1,Gujranwala,Gujranwala,0
+300,"H# 143, St# 4, Blk D, Satellite Town","House 143, Street 4, Block D, Satellite Town",3,Multan ,Multan,0
+301,"House 97, Rd. 27, Sec. E, Wapda Town Ext.","House 97, Road 27, Sector E, Wapda Town Extension",3,Multan ,Multan,0
+302,"HOUSE 190, ST. 28, BLK K, IQBAL TOWN","HOUSE 190, Street 28, Block K, IQBAL TOWN",2,Quetta,Quetta,0
+303,"HOUSE 99, ST. 50, BLK J, FAISAL TOWN","HOUSE 99, Street 50, Block J, FAISAL TOWN",2,Guj,Gujranwala,1
+304,"House 31, St. 51, Block F, Iqbal Town","House 31, Street 51, Block F, Iqbal Town",1,Lahore,Lahore,0
+305,"H# 323, Street 15, Blk D, Nr. Valencia Market","House 323, Street 15, Block D, Near Valencia Market",3,Peshawar,Peshawar,0
+306,"H# 294, Street 21, Blk J, Nr. Bahria Town Market","House 294, Street 21, Block J, Near Bahria Town Market",3,Multan ,Multan,0
+307,"House 202, Street 54, Block E, Faisal Town","House 202, Street 54, Block E, Faisal Town",0,Peshawar,Peshawar,0
+308,"H# 41, Street 24, Blk A, Nr. Gulberg Market","House 41, Street 24, Block A, Near Gulberg Market",3,QUETTA,Quetta,1
+309,"House 58, Rd. 56, Sec. A, Wapda Town Ext.","House 58, Road 56, Sector A, Wapda Town Extension",3,QUETTA,Quetta,1
+310,"House 94, Street 59, Block H, Clifton","House 94, Street 59, Block H, Clifton",0,Multan,Multan,0
+311,"HOUSE 356, ST. 12, BLK G, UNIVERSITY TOWN","HOUSE 356, Street 12, Block G, UNIVERSITY TOWN",2,Rawalpindi,Rawalpindi,0
+312,"House 51, Street 39, Block J, Iqbal Town","House 51, Street 39, Block J, Iqbal Town",0,Gujranwala,Gujranwala,0
+313,"House 300, Street 37, Block J, Bahria Town","House 300, Street 37, Block J, Bahria Town",0,Lahore,Lahore,0
+314,"H# 213, St# 16, Blk J, Faisal Town","House 213, Street 16, Block J, Faisal Town",3,Multan,Multan,0
+315,"House 108, St. 34, Block E, Iqbal Town","House 108, Street 34, Block E, Iqbal Town",1,Rawalpindi,Rawalpindi,0
+316,"HOUSE 363, ST. 57, BLK K, CLIFTON","HOUSE 363, Street 57, Block K, CLIFTON",2,Lhr,Lahore,1
+317,"H# 348, St# 37, Blk F, DHA","House 348, Street 37, Block F, DHA",3,Multan,Multan,0
+318,"H# 188, St# 45, Blk G, Bahria Town","House 188, Street 45, Block G, Bahria Town",3,Multan,Multan,0
+319,"HOUSE 198, ST. 39, BLK F, HAYATABAD","HOUSE 198, Street 39, Block F, HAYATABAD",2,GUJRANWALA,Gujranwala,1
+320,"House 161, Rd. 57, Sec. C, Johar Town Ext.","House 161, Road 57, Sector C, Johar Town Extension",3,Psh,Peshawar,1
+321,"House 220, Street 7, Block A, University Town","House 220, Street 7, Block A, University Town",0,Sialkot,Sialkot,0
+322,"House 342, St. 36, Block A, Cantt","House 342, Street 36, Block A, Cantt",1,FAISALABAD,Faisalabad,1
+323,,,0,Lahore,Lahore,0
+324,"HOUSE 266, ST. 20, BLK A, UNIVERSITY TOWN","HOUSE 266, Street 20, Block A, UNIVERSITY TOWN",2,Multan,Multan,0
+325,"HOUSE 370, ST. 58, BLK J, SHADMAN","HOUSE 370, Street 58, Block J, SHADMAN",2,Karachi,Karachi,0
+326,,,0,Multan,Multan,0
+327,"House 28, Rd. 42, Sec. C, Faisal Town Ext.","House 28, Road 42, Sector C, Faisal Town Extension",3,Psh,Peshawar,1
+328,"House 90, Street 52, Block D, Johar Town","House 90, Street 52, Block D, Johar Town",0,Skt,Sialkot,1
+329,,,0,Skt,Sialkot,1
+330,"H# 392, St# 39, Blk F, Hayatabad","House 392, Street 39, Block F, Hayatabad",3,Lahore,Lahore,0
+331,"House 197, Street 51, Block H, Satellite Town","House 197, Street 51, Block H, Satellite Town",0,Sialkot,Sialkot,0
+332,"House 53, Street 59, Block D, Iqbal Town","House 53, Street 59, Block D, Iqbal Town",0,Faisalabad,Faisalabad,0
+333,"House 376, St. 3, Block H, Clifton","House 376, Street 3, Block H, Clifton",1,Islamabad,Islamabad,0
+334,"House 41, Rd. 5, Sec. A, Nazimabad Ext.","House 41, Road 5, Sector A, Nazimabad Extension",3,Gujranwala,Gujranwala,0
+335,"H# 318, St# 39, Blk E, Hayatabad","House 318, Street 39, Block E, Hayatabad",3,Quetta,Quetta,0
+336,"HOUSE 360, ST. 5, BLK C, NAZIMABAD","HOUSE 360, Street 5, Block C, NAZIMABAD",2,Multan,Multan,0
+337,"House 98, Street 44, Block K, Garden Town","House 98, Street 44, Block K, Garden Town",0,Isb,Islamabad,1
+338,"HOUSE 321, ST. 46, BLK B, NAZIMABAD","HOUSE 321, Street 46, Block B, NAZIMABAD",2,Hyderabad,Hyderabad,0
+339,"House 144, Rd. 44, Sec. K, Askari Ext.","House 144, Road 44, Sector K, Askari Extension",3,Lahore,Lahore,0
+340,"H# 262, Street 57, Blk E, Nr. Shadman Market","House 262, Street 57, Block E, Near Shadman Market",3,MLT,Multan,1
+341,"House 61, Street 35, Block K, DHA","House 61, Street 35, Block K, DHA",0,Gujranwala,Gujranwala,0
+342,"H# 211, St# 29, Blk D, Clifton","House 211, Street 29, Block D, Clifton",3,Faisalabad,Faisalabad,0
+343,"H# 80, Street 22, Blk H, Nr. Satellite Town Market","House 80, Street 22, Block H, Near Satellite Town Market",3,Karachi ,Karachi,0
+344,"House 343, Street 56, Block J, Garden Town","House 343, Street 56, Block J, Garden Town",0,Quetta,Quetta,0
+345,"HOUSE 108, ST. 11, BLK F, FAISAL TOWN","HOUSE 108, Street 11, Block F, FAISAL TOWN",2,Lahore ,Lahore,0
+346,"House 142, St. 56, Block G, Gulberg","House 142, Street 56, Block G, Gulberg",1,Bahawalpur,Bahawalpur,0
+347,"HOUSE 136, ST. 38, BLK C, WAPDA TOWN","HOUSE 136, Street 38, Block C, WAPDA TOWN",2,Psh,Peshawar,1
+348,"House 383, Rd. 16, Sec. A, Johar Town Ext.","House 383, Road 16, Sector A, Johar Town Extension",3,GUJRANWALA,Gujranwala,1
+349,"House 262, Street 1, Block F, Shadman","House 262, Street 1, Block F, Shadman",0,Bahawalpur,Bahawalpur,0
+350,"HOUSE 328, ST. 39, BLK K, NAZIMABAD","HOUSE 328, Street 39, Block K, NAZIMABAD",2,Karachi,Karachi,0
+351,"HOUSE 357, ST. 28, BLK G, CLIFTON","HOUSE 357, Street 28, Block G, CLIFTON",2,Gujranwala,Gujranwala,0
+352,"HOUSE 148, ST. 52, BLK K, CLIFTON","HOUSE 148, Street 52, Block K, CLIFTON",2,Faisalabad,Faisalabad,0
+353,"H# 304, Street 2, Blk A, Nr. Hayatabad Market","House 304, Street 2, Block A, Near Hayatabad Market",3,Bahawalpur,Bahawalpur,0
+354,"H# 385, Street 47, Blk D, Nr. Clifton Market","House 385, Street 47, Block D, Near Clifton Market",3,Peshawar,Peshawar,0
+355,"H# 265, Street 26, Blk B, Nr. Shadman Market","House 265, Street 26, Block B, Near Shadman Market",3,Multan ,Multan,0
+356,"HOUSE 165, ST. 49, BLK G, GARDEN TOWN","HOUSE 165, Street 49, Block G, GARDEN TOWN",2,Sialkot,Sialkot,0
+357,"HOUSE 260, ST. 12, BLK K, IQBAL TOWN","HOUSE 260, Street 12, Block K, IQBAL TOWN",2,Bahawalpur,Bahawalpur,0
+358,"House 115, Street 35, Block H, Bahria Town","House 115, Street 35, Block H, Bahria Town",0,Gujranwala,Gujranwala,0
+359,"HOUSE 149, ST. 16, BLK C, ASKARI","HOUSE 149, Street 16, Block C, ASKARI",2,MLT,Multan,1
+360,"H# 92, Street 4, Blk K, Nr. Bahria Town Market","House 92, Street 4, Block K, Near Bahria Town Market",3,Psh,Peshawar,1
+361,"H# 399, Street 6, Blk E, Nr. University Town Market","House 399, Street 6, Block E, Near University Town Market",3,Karachi,Karachi,0
+362,"H# 173, Street 21, Blk C, Nr. Wapda Town Market","House 173, Street 21, Block C, Near Wapda Town Market",3,Islamabad,Islamabad,0
+363,"HOUSE 55, ST. 52, BLK D, NAZIMABAD","HOUSE 55, Street 52, Block D, NAZIMABAD",2,PESHAWAR,Peshawar,1
+364,"H# 66, St# 4, Blk A, Valencia","House 66, Street 4, Block A, Valencia",3,Quetta,Quetta,0
+365,"H# 28, Street 8, Blk G, Nr. Hayatabad Market","House 28, Street 8, Block G, Near Hayatabad Market",3,Lahore,Lahore,0
+366,"House 202, St. 28, Block F, University Town","House 202, Street 28, Block F, University Town",1,Sialkot,Sialkot,0
+367,"H# 182, Street 29, Blk J, Nr. Hayatabad Market","House 182, Street 29, Block J, Near Hayatabad Market",3,Hyd,Hyderabad,1
+368,"House 319, Street 23, Block E, Bahria Town","House 319, Street 23, Block E, Bahria Town",0,QUETTA,Quetta,1
+369,"House 273, Street 50, Block K, Bahria Town","House 273, Street 50, Block K, Bahria Town",0,Sialkot,Sialkot,0
+370,"House 369, Street 58, Block B, Askari","House 369, Street 58, Block B, Askari",0,Quetta,Quetta,0
+371,"H# 307, Street 19, Blk E, Nr. Wapda Town Market","House 307, Street 19, Block E, Near Wapda Town Market",3,ISLAMABAD,Islamabad,1
+372,,,0,Khi,Karachi,1
+373,"H# 35, Street 38, Blk G, Nr. Nazimabad Market","House 35, Street 38, Block G, Near Nazimabad Market",3,MLT,Multan,1
+374,"H# 247, Street 14, Blk K, Nr. Faisal Town Market","House 247, Street 14, Block K, Near Faisal Town Market",3,Multan,Multan,0
+375,"House 97, Rd. 20, Sec. B, Garden Town Ext.","House 97, Road 20, Sector B, Garden Town Extension",3,Peshawar,Peshawar,0
+376,"HOUSE 266, ST. 23, BLK D, MODEL TOWN","HOUSE 266, Street 23, Block D, MODEL TOWN",2,Lahore,Lahore,0
+377,"House 303, Rd. 53, Sec. H, Shadman Ext.","House 303, Road 53, Sector H, Shadman Extension",3,QUETTA,Quetta,1
+378,"House 78, Rd. 3, Sec. F, Wapda Town Ext.","House 78, Road 3, Sector F, Wapda Town Extension",3,Qta,Quetta,1
+379,"House 266, Street 44, Block G, Clifton","House 266, Street 44, Block G, Clifton",0,PESHAWAR,Peshawar,1
+380,"House 117, Rd. 56, Sec. C, Nazimabad Ext.","House 117, Road 56, Sector C, Nazimabad Extension",3,Quetta,Quetta,0
+381,"House 204, Street 46, Block K, Wapda Town","House 204, Street 46, Block K, Wapda Town",0,FAISALABAD,Faisalabad,1
+382,"H# 242, Street 23, Blk H, Nr. Clifton Market","House 242, Street 23, Block H, Near Clifton Market",3,Lahore,Lahore,0
+383,"House 302, Street 22, Block E, Wapda Town","House 302, Street 22, Block E, Wapda Town",0,FAISALABAD,Faisalabad,1
+384,"HOUSE 21, ST. 42, BLK J, BAHRIA TOWN","HOUSE 21, Street 42, Block J, BAHRIA TOWN",2,Bahawalpur,Bahawalpur,0
+385,"House 323, Street 8, Block G, University Town","House 323, Street 8, Block G, University Town",0,FAISALABAD,Faisalabad,1
+386,"H# 397, St# 33, Blk H, Shadman","House 397, Street 33, Block H, Shadman",3,Guj,Gujranwala,1
+387,"HOUSE 9, ST. 38, BLK A, MODEL TOWN","HOUSE 9, Street 38, Block A, MODEL TOWN",2,Rawalpindi,Rawalpindi,0
+388,"House 73, St. 37, Block H, Wapda Town","House 73, Street 37, Block H, Wapda Town",1,Bwp,Bahawalpur,1
+389,"H# 386, Street 7, Blk B, Nr. Satellite Town Market","House 386, Street 7, Block B, Near Satellite Town Market",3,Hyd,Hyderabad,1
+390,"House 144, St. 19, Block B, Valencia","House 144, Street 19, Block B, Valencia",1,Sialkot,Sialkot,0
+391,"H# 74, St# 28, Blk E, Model Town","House 74, Street 28, Block E, Model Town",3,Islamabad,Islamabad,0
+392,"HOUSE 387, ST. 59, BLK D, GULBERG","HOUSE 387, Street 59, Block D, GULBERG",2,Rawalpindi,Rawalpindi,0
+393,"House 70, St. 31, Block E, Satellite Town","House 70, Street 31, Block E, Satellite Town",1,Rawalpindi,Rawalpindi,0
+394,"House 178, Rd. 14, Sec. B, Cantt Ext.","House 178, Road 14, Sector B, Cantt Extension",3,Sialkot,Sialkot,0
+395,"H# 308, St# 4, Blk J, Cantt","House 308, Street 4, Block J, Cantt",3,Guj,Gujranwala,1
+396,"House 78, Street 13, Block H, Garden Town","House 78, Street 13, Block H, Garden Town",0,Karachi,Karachi,0
+397,"House 277, St. 24, Block B, Nazimabad","House 277, Street 24, Block B, Nazimabad",1,Rawalpindi,Rawalpindi,0
+398,"HOUSE 153, ST. 45, BLK A, VALENCIA","HOUSE 153, Street 45, Block A, VALENCIA",2,Faisalabad,Faisalabad,0
+399,"HOUSE 156, ST. 50, BLK J, NAZIMABAD","HOUSE 156, Street 50, Block J, NAZIMABAD",2,Karachi,Karachi,0
+400,"H# 181, St# 53, Blk K, Wapda Town","House 181, Street 53, Block K, Wapda Town",3,Karachi,Karachi,0
+401,"HOUSE 94, ST. 31, BLK B, FAISAL TOWN","HOUSE 94, Street 31, Block B, FAISAL TOWN",2,Lahore,Lahore,0
+402,"House 154, Street 2, Block E, Johar Town","House 154, Street 2, Block E, Johar Town",0,Peshawar,Peshawar,0
+403,"H# 135, Street 25, Blk F, Nr. Bahria Town Market","House 135, Street 25, Block F, Near Bahria Town Market",3,Multan,Multan,0
+404,"HOUSE 303, ST. 22, BLK F, DHA","HOUSE 303, Street 22, Block F, DHA",2,Rawalpindi,Rawalpindi,0
+405,"H# 11, Street 38, Blk G, Nr. Satellite Town Market","House 11, Street 38, Block G, Near Satellite Town Market",3,Faisalabad,Faisalabad,0
+406,"HOUSE 134, ST. 45, BLK K, ASKARI","HOUSE 134, Street 45, Block K, ASKARI",2,Rwp,Rawalpindi,1
+407,"House 371, Rd. 20, Sec. F, Wapda Town Ext.","House 371, Road 20, Sector F, Wapda Town Extension",3,Gujranwala,Gujranwala,0
+408,"H# 58, St# 58, Blk B, Satellite Town","House 58, Street 58, Block B, Satellite Town",3,Gujranwala,Gujranwala,0
+409,"HOUSE 112, ST. 17, BLK C, VALENCIA","HOUSE 112, Street 17, Block C, VALENCIA",2,QUETTA,Quetta,1
+410,"House 120, Rd. 26, Sec. K, Johar Town Ext.","House 120, Road 26, Sector K, Johar Town Extension",3,KARACHI,Karachi,1
+411,"H# 42, Street 6, Blk A, Nr. Iqbal Town Market","House 42, Street 6, Block A, Near Iqbal Town Market",3,Lahore ,Lahore,0
+412,"H# 246, St# 43, Blk G, Garden Town","House 246, Street 43, Block G, Garden Town",3,Hyderabad,Hyderabad,0
+413,"H# 234, St# 35, Blk G, Bahria Town","House 234, Street 35, Block G, Bahria Town",3,Fsd,Faisalabad,1
+414,"H# 26, Street 15, Blk D, Nr. Bahria Town Market","House 26, Street 15, Block D, Near Bahria Town Market",3,SIALKOT,Sialkot,1
+415,"House 228, St. 55, Block C, Askari","House 228, Street 55, Block C, Askari",1,Peshawar,Peshawar,0
+416,"House 241, Street 21, Block J, Johar Town","House 241, Street 21, Block J, Johar Town",0,Gujranwala,Gujranwala,0
+417,"H# 264, Street 30, Blk B, Nr. Clifton Market","House 264, Street 30, Block B, Near Clifton Market",3,Quetta,Quetta,0
+418,"House 343, Rd. 21, Sec. H, Gulberg Ext.","House 343, Road 21, Sector H, Gulberg Extension",3,Karachi,Karachi,0
+419,"H# 368, St# 11, Blk G, Model Town","House 368, Street 11, Block G, Model Town",3,Psh,Peshawar,1
+420,"House 140, Street 56, Block G, Satellite Town","House 140, Street 56, Block G, Satellite Town",0,Peshawar,Peshawar,0
+421,"HOUSE 260, ST. 13, BLK H, JOHAR TOWN","HOUSE 260, Street 13, Block H, JOHAR TOWN",2,Sialkot,Sialkot,0
+422,"House 379, Street 52, Block F, Askari","House 379, Street 52, Block F, Askari",0,MLT,Multan,1
+423,"House 136, Rd. 29, Sec. C, Clifton Ext.","House 136, Road 29, Sector C, Clifton Extension",3,Lahore,Lahore,0
+424,"H# 305, Street 14, Blk E, Nr. Faisal Town Market","House 305, Street 14, Block E, Near Faisal Town Market",3,Peshawar,Peshawar,0
+425,"House 250, Street 54, Block J, Clifton","House 250, Street 54, Block J, Clifton",0,BAHAWALPUR,Bahawalpur,1
+426,"House 275, St. 56, Block C, Johar Town","House 275, Street 56, Block C, Johar Town",1,Qta,Quetta,1
+427,"HOUSE 120, ST. 9, BLK F, GARDEN TOWN","HOUSE 120, Street 9, Block F, GARDEN TOWN",2,Lahore ,Lahore,0
+428,"House 113, St. 44, Block C, Iqbal Town","House 113, Street 44, Block C, Iqbal Town",1,KARACHI,Karachi,1
+429,"HOUSE 123, ST. 5, BLK C, HAYATABAD","HOUSE 123, Street 5, Block C, HAYATABAD",2,Multan,Multan,0
+430,"H# 138, Street 53, Blk C, Nr. Johar Town Market","House 138, Street 53, Block C, Near Johar Town Market",3,Hyd,Hyderabad,1
+431,"H# 178, Street 47, Blk B, Nr. Shadman Market","House 178, Street 47, Block B, Near Shadman Market",3,Fsd,Faisalabad,1
+432,"House 55, Rd. 27, Sec. B, Bahria Town Ext.","House 55, Road 27, Sector B, Bahria Town Extension",3,Hyderabad,Hyderabad,0
+433,"House 362, Street 18, Block B, Satellite Town","House 362, Street 18, Block B, Satellite Town",0,Lahore,Lahore,0
+434,"H# 203, St# 11, Blk F, Johar Town","House 203, Street 11, Block F, Johar Town",3,Multan,Multan,0
+435,"HOUSE 55, ST. 32, BLK F, CLIFTON","HOUSE 55, Street 32, Block F, CLIFTON",2,Islamabad,Islamabad,0
+436,"House 338, St. 21, Block H, Wapda Town","House 338, Street 21, Block H, Wapda Town",1,Multan,Multan,0
+437,"House 342, St. 42, Block B, Bahria Town","House 342, Street 42, Block B, Bahria Town",1,Guj,Gujranwala,1
+438,"House 144, Rd. 18, Sec. D, Valencia Ext.","House 144, Road 18, Sector D, Valencia Extension",3,Lahore,Lahore,0
+439,   ,,0,   ,,0
+440,"H# 270, Street 28, Blk J, Nr. Model Town Market","House 270, Street 28, Block J, Near Model Town Market",3,Bahawalpur,Bahawalpur,0
+441,"House 347, St. 6, Block G, DHA","House 347, Street 6, Block G, DHA",1,Bwp,Bahawalpur,1
+442,"H# 385, Street 24, Blk G, Nr. Johar Town Market","House 385, Street 24, Block G, Near Johar Town Market",3,Lahore,Lahore,0
+443,"House 120, Rd. 26, Sec. J, Iqbal Town Ext.","House 120, Road 26, Sector J, Iqbal Town Extension",3,Multan,Multan,0
+444,"House 222, St. 18, Block C, Nazimabad","House 222, Street 18, Block C, Nazimabad",1,Faisalabad,Faisalabad,0
+445,"House 388, St. 44, Block F, DHA","House 388, Street 44, Block F, DHA",1,BAHAWALPUR,Bahawalpur,1
+446,,,0,ISLAMABAD,Islamabad,1
+447,"House 126, Street 45, Block A, DHA","House 126, Street 45, Block A, DHA",0,Rawalpindi,Rawalpindi,0
+448,"H# 212, St# 24, Blk A, Bahria Town","House 212, Street 24, Block A, Bahria Town",3,GUJRANWALA,Gujranwala,1
+449,"House 279, Street 56, Block G, Johar Town","House 279, Street 56, Block G, Johar Town",0,Islamabad,Islamabad,0
+450,"House 116, Street 17, Block A, Gulberg","House 116, Street 17, Block A, Gulberg",0,Hyderabad,Hyderabad,0
+451,"H# 396, Street 6, Blk C, Nr. Hayatabad Market","House 396, Street 6, Block C, Near Hayatabad Market",3,GUJRANWALA,Gujranwala,1
+452,"H# 297, Street 36, Blk G, Nr. Satellite Town Market","House 297, Street 36, Block G, Near Satellite Town Market",3,HYDERABAD,Hyderabad,1
+453,"H# 174, St# 28, Blk C, Johar Town","House 174, Street 28, Block C, Johar Town",3,Bahawalpur,Bahawalpur,0
+454,"HOUSE 160, ST. 22, BLK B, UNIVERSITY TOWN","HOUSE 160, Street 22, Block B, UNIVERSITY TOWN",2,Sialkot,Sialkot,0
+455,"House 313, Street 8, Block G, Cantt","House 313, Street 8, Block G, Cantt",0,Multan,Multan,0
+456,"H# 131, St# 1, Blk K, Faisal Town","House 131, Street 1, Block K, Faisal Town",3,Faisalabad,Faisalabad,0
+457,,,0,Guj,Gujranwala,1
+458,"H# 360, St# 30, Blk C, Bahria Town","House 360, Street 30, Block C, Bahria Town",3,Rawalpindi,Rawalpindi,0
+459,"House 170, Rd. 46, Sec. A, Wapda Town Ext.","House 170, Road 46, Sector A, Wapda Town Extension",3,Bahawalpur,Bahawalpur,0
+460,"H# 43, St# 30, Blk E, Satellite Town","House 43, Street 30, Block E, Satellite Town",3,HYDERABAD,Hyderabad,1
+461,"House 237, Street 20, Block K, Faisal Town","House 237, Street 20, Block K, Faisal Town",0,Peshawar,Peshawar,0
+462,"H# 188, Street 11, Blk B, Nr. Iqbal Town Market","House 188, Street 11, Block B, Near Iqbal Town Market",3,Sialkot,Sialkot,0
+463,"HOUSE 149, ST. 14, BLK A, MODEL TOWN","HOUSE 149, Street 14, Block A, MODEL TOWN",2,Faisalabad,Faisalabad,0
+464,"HOUSE 194, ST. 37, BLK J, FAISAL TOWN","HOUSE 194, Street 37, Block J, FAISAL TOWN",2,Quetta,Quetta,0
+465,"House 313, Rd. 10, Sec. K, Askari Ext.","House 313, Road 10, Sector K, Askari Extension",3,PESHAWAR,Peshawar,1
+466,"HOUSE 305, ST. 12, BLK C, MODEL TOWN","HOUSE 305, Street 12, Block C, MODEL TOWN",2,Gujranwala,Gujranwala,0
+467,"H# 342, Street 55, Blk G, Nr. Askari Market","House 342, Street 55, Block G, Near Askari Market",3,Hyd,Hyderabad,1
+468,"House 159, St. 18, Block E, Garden Town","House 159, Street 18, Block E, Garden Town",1,PESHAWAR,Peshawar,1
+469,"House 58, Rd. 7, Sec. C, DHA Ext.","House 58, Road 7, Sector C, DHA Extension",3,Gujranwala,Gujranwala,0
+470,"House 101, St. 7, Block A, Johar Town","House 101, Street 7, Block A, Johar Town",1,Peshawar,Peshawar,0
+471,,,0,Multan,Multan,0
+472,"HOUSE 88, ST. 17, BLK D, SHADMAN","HOUSE 88, Street 17, Block D, SHADMAN",2,Isb,Islamabad,1
+473,"House 197, St. 54, Block H, Nazimabad","House 197, Street 54, Block H, Nazimabad",1,Multan,Multan,0
+474,"House 203, Rd. 57, Sec. A, Bahria Town Ext.","House 203, Road 57, Sector A, Bahria Town Extension",3,Skt,Sialkot,1
+475,"H# 227, Street 9, Blk C, Nr. Bahria Town Market","House 227, Street 9, Block C, Near Bahria Town Market",3,RAWALPINDI,Rawalpindi,1
+476,"House 253, Rd. 56, Sec. C, Johar Town Ext.","House 253, Road 56, Sector C, Johar Town Extension",3,Pindi,Rawalpindi,1
+477,"HOUSE 27, ST. 38, BLK K, MODEL TOWN","HOUSE 27, Street 38, Block K, MODEL TOWN",2,Gujranwala,Gujranwala,0
+478,"H# 99, Street 51, Blk E, Nr. Cantt Market","House 99, Street 51, Block E, Near Cantt Market",3,BAHAWALPUR,Bahawalpur,1
+479,"House 329, Street 30, Block J, University Town","House 329, Street 30, Block J, University Town",0,Multan,Multan,0
+480,"House 134, St. 46, Block F, Valencia","House 134, Street 46, Block F, Valencia",1,SIALKOT,Sialkot,1
+481,"H# 369, St# 20, Blk K, Askari","House 369, Street 20, Block K, Askari",3,Karachi,Karachi,0
+482,"HOUSE 188, ST. 3, BLK J, FAISAL TOWN","HOUSE 188, Street 3, Block J, FAISAL TOWN",2,FAISALABAD,Faisalabad,1
+483,"H# 69, Street 10, Blk B, Nr. Nazimabad Market","House 69, Street 10, Block B, Near Nazimabad Market",3,Quetta,Quetta,0
+484,"House 392, Rd. 50, Sec. J, University Town Ext.","House 392, Road 50, Sector J, University Town Extension",3,KARACHI,Karachi,1
+485,"House 216, Street 23, Block J, Johar Town","House 216, Street 23, Block J, Johar Town",0,Hyderabad,Hyderabad,0
+486,"H# 262, Street 35, Blk E, Nr. Bahria Town Market","House 262, Street 35, Block E, Near Bahria Town Market",3,Hyderabad,Hyderabad,0
+487,"House 16, Street 13, Block C, Model Town","House 16, Street 13, Block C, Model Town",0,Pindi,Rawalpindi,1
+488,"H# 374, Street 25, Blk K, Nr. Hayatabad Market","House 374, Street 25, Block K, Near Hayatabad Market",3,Pindi,Rawalpindi,1
+489,"H# 172, St# 15, Blk H, Hayatabad","House 172, Street 15, Block H, Hayatabad",3,Hyd,Hyderabad,1
+490,"House 186, Rd. 20, Sec. G, Hayatabad Ext.","House 186, Road 20, Sector G, Hayatabad Extension",3,Karachi,Karachi,0
+491,"House 225, Rd. 10, Sec. G, Valencia Ext.","House 225, Road 10, Sector G, Valencia Extension",3,Islamabad,Islamabad,0
+492,"House 295, Street 39, Block F, Nazimabad","House 295, Street 39, Block F, Nazimabad",0,Peshawar,Peshawar,0
+493,"House 125, Street 53, Block C, University Town","House 125, Street 53, Block C, University Town",0,Islamabad,Islamabad,0
+494,"House 73, Street 50, Block K, Garden Town","House 73, Street 50, Block K, Garden Town",0,Bahawalpur,Bahawalpur,0
+495,"House 212, Street 2, Block A, Askari","House 212, Street 2, Block A, Askari",0,Lahore,Lahore,0
+496,"House 244, Street 13, Block C, University Town","House 244, Street 13, Block C, University Town",0,Multan,Multan,0
+497,"House 129, St. 40, Block J, Nazimabad","House 129, Street 40, Block J, Nazimabad",1,Guj,Gujranwala,1
+498,"HOUSE 61, ST. 42, BLK B, ASKARI","HOUSE 61, Street 42, Block B, ASKARI",2,Multan,Multan,0
+499,"HOUSE 125, ST. 44, BLK J, ASKARI","HOUSE 125, Street 44, Block J, ASKARI",2,Gujranwala,Gujranwala,0
+500,"House 77, Street 21, Block J, Hayatabad","House 77, Street 21, Block J, Hayatabad",0,Gujranwala,Gujranwala,0
+501,"H# 301, St# 36, Blk J, University Town","House 301, Street 36, Block J, University Town",3,LAHORE,Lahore,1
+502,"House 88, Rd. 22, Sec. D, DHA Ext.","House 88, Road 22, Sector D, DHA Extension",3,Skt,Sialkot,1
+503,"House 375, Rd. 11, Sec. H, Nazimabad Ext.","House 375, Road 11, Sector H, Nazimabad Extension",3,RAWALPINDI,Rawalpindi,1
+504,"HOUSE 372, ST. 26, BLK A, CLIFTON","HOUSE 372, Street 26, Block A, CLIFTON",2,Bwp,Bahawalpur,1
+505,"House 380, Street 37, Block G, Garden Town","House 380, Street 37, Block G, Garden Town",0,ISLAMABAD,Islamabad,1
+506,"H# 146, Street 1, Blk B, Nr. Clifton Market","House 146, Street 1, Block B, Near Clifton Market",3,Hyderabad,Hyderabad,0
+507,"House 6, Rd. 53, Sec. C, Askari Ext.","House 6, Road 53, Sector C, Askari Extension",3,Skt,Sialkot,1
+508,"House 17, St. 44, Block E, Askari","House 17, Street 44, Block E, Askari",1,BAHAWALPUR,Bahawalpur,1
+509,"HOUSE 164, ST. 14, BLK H, DHA","HOUSE 164, Street 14, Block H, DHA",2,Multan,Multan,0
+510,"H# 94, Street 18, Blk J, Nr. Garden Town Market","House 94, Street 18, Block J, Near Garden Town Market",3,Quetta,Quetta,0
+511,"House 317, Rd. 21, Sec. H, Hayatabad Ext.","House 317, Road 21, Sector H, Hayatabad Extension",3,Faisalabad,Faisalabad,0
+512,"HOUSE 281, ST. 22, BLK E, IQBAL TOWN","HOUSE 281, Street 22, Block E, IQBAL TOWN",2,Skt,Sialkot,1
+513,"H# 26, Street 39, Blk E, Nr. DHA Market","House 26, Street 39, Block E, Near DHA Market",3,Faisalabad,Faisalabad,0
+514,"HOUSE 299, ST. 20, BLK E, BAHRIA TOWN","HOUSE 299, Street 20, Block E, BAHRIA TOWN",2,Faisalabad,Faisalabad,0
+515,"House 245, St. 41, Block B, Bahria Town","House 245, Street 41, Block B, Bahria Town",1,Psh,Peshawar,1
+516,"House 36, Rd. 32, Sec. D, Satellite Town Ext.","House 36, Road 32, Sector D, Satellite Town Extension",3,Sialkot,Sialkot,0
+517,"House 232, Rd. 47, Sec. B, Nazimabad Ext.","House 232, Road 47, Sector B, Nazimabad Extension",3,Faisalabad,Faisalabad,0
+518,"House 41, Street 31, Block D, Askari","House 41, Street 31, Block D, Askari",0,Hyderabad,Hyderabad,0
+519,"House 362, St. 18, Block G, Gulberg","House 362, Street 18, Block G, Gulberg",1,RAWALPINDI,Rawalpindi,1
+520,"House 58, Rd. 9, Sec. G, Garden Town Ext.","House 58, Road 9, Sector G, Garden Town Extension",3,Gujranwala,Gujranwala,0
+521,"H# 164, St# 11, Blk E, DHA","House 164, Street 11, Block E, DHA",3,SIALKOT,Sialkot,1
+522,"House 123, Rd. 30, Sec. K, Iqbal Town Ext.","House 123, Road 30, Sector K, Iqbal Town Extension",3,MLT,Multan,1
+523,"H# 242, Street 17, Blk J, Nr. Iqbal Town Market","House 242, Street 17, Block J, Near Iqbal Town Market",3,Qta,Quetta,1
+524,"House 29, Rd. 56, Sec. H, Hayatabad Ext.","House 29, Road 56, Sector H, Hayatabad Extension",3,Rwp,Rawalpindi,1
+525,"HOUSE 328, ST. 23, BLK J, FAISAL TOWN","HOUSE 328, Street 23, Block J, FAISAL TOWN",2,Karachi,Karachi,0
+526,"House 159, Street 24, Block B, Wapda Town","House 159, Street 24, Block B, Wapda Town",0,FAISALABAD,Faisalabad,1
+527,"House 140, Rd. 27, Sec. A, Faisal Town Ext.","House 140, Road 27, Sector A, Faisal Town Extension",3,Hyd,Hyderabad,1
+528,"House 121, Rd. 7, Sec. H, Askari Ext.","House 121, Road 7, Sector H, Askari Extension",3,Peshawar,Peshawar,0
+529,"House 231, Street 40, Block G, Valencia","House 231, Street 40, Block G, Valencia",0,Sialkot,Sialkot,0
+530,"House 347, St. 33, Block K, Hayatabad","House 347, Street 33, Block K, Hayatabad",1,Psh,Peshawar,1
+531,"House 19, St. 26, Block F, Valencia","House 19, Street 26, Block F, Valencia",1,Multan,Multan,0
+532,"House 262, St. 14, Block G, Gulberg","House 262, Street 14, Block G, Gulberg",1,Skt,Sialkot,1
+533,"H# 186, Street 2, Blk G, Nr. Faisal Town Market","House 186, Street 2, Block G, Near Faisal Town Market",3,Lhr,Lahore,1
+534,"House 158, St. 24, Block K, Nazimabad","House 158, Street 24, Block K, Nazimabad",1,Isb,Islamabad,1
+535,"House 233, St. 53, Block B, Askari","House 233, Street 53, Block B, Askari",1,Rwp,Rawalpindi,1
+536,"HOUSE 370, ST. 36, BLK G, FAISAL TOWN","HOUSE 370, Street 36, Block G, FAISAL TOWN",2,Lahore,Lahore,0
+537,"House 250, Rd. 26, Sec. B, Model Town Ext.","House 250, Road 26, Sector B, Model Town Extension",3,Sialkot,Sialkot,0
+538,"HOUSE 200, ST. 37, BLK K, NAZIMABAD","HOUSE 200, Street 37, Block K, NAZIMABAD",2,QUETTA,Quetta,1
+539,"House 14, Street 10, Block J, Garden Town","House 14, Street 10, Block J, Garden Town",0,Rawalpindi,Rawalpindi,0
+540,"HOUSE 109, ST. 52, BLK A, UNIVERSITY TOWN","HOUSE 109, Street 52, Block A, UNIVERSITY TOWN",2,Gujranwala,Gujranwala,0
+541,"H# 129, St# 35, Blk G, Faisal Town","House 129, Street 35, Block G, Faisal Town",3,Gujranwala,Gujranwala,0
+542,"H# 194, St# 7, Blk C, Hayatabad","House 194, Street 7, Block C, Hayatabad",3,Islamabad,Islamabad,0
+543,"H# 278, Street 4, Blk J, Nr. Cantt Market","House 278, Street 4, Block J, Near Cantt Market",3,Fsd,Faisalabad,1
+544,,,0,Multan,Multan,0
+545,"House 54, St. 47, Block G, University Town","House 54, Street 47, Block G, University Town",1,LAHORE,Lahore,1
+546,"H# 246, Street 33, Blk B, Nr. Nazimabad Market","House 246, Street 33, Block B, Near Nazimabad Market",3,Guj,Gujranwala,1
+547,"H# 266, Street 21, Blk H, Nr. Nazimabad Market","House 266, Street 21, Block H, Near Nazimabad Market",3,Karachi,Karachi,0
+548,"H# 176, St# 37, Blk K, Faisal Town","House 176, Street 37, Block K, Faisal Town",3,Multan,Multan,0
+549,"House 55, Street 50, Block A, Iqbal Town","House 55, Street 50, Block A, Iqbal Town",0,Multan,Multan,0
+550,"H# 23, St# 21, Blk A, Askari","House 23, Street 21, Block A, Askari",3,Quetta,Quetta,0
+551,"HOUSE 134, ST. 8, BLK C, FAISAL TOWN","HOUSE 134, Street 8, Block C, FAISAL TOWN",2,Skt,Sialkot,1
+552,"House 363, St. 50, Block B, Garden Town","House 363, Street 50, Block B, Garden Town",1,BAHAWALPUR,Bahawalpur,1
+553,"House 293, St. 53, Block B, Cantt","House 293, Street 53, Block B, Cantt",1,Islamabad,Islamabad,0
+554,"H# 246, St# 46, Blk A, Askari","House 246, Street 46, Block A, Askari",3,Isb,Islamabad,1
+555,"House 282, St. 13, Block J, Iqbal Town","House 282, Street 13, Block J, Iqbal Town",1,Bahawalpur,Bahawalpur,0
+556,,,0,Bahawalpur,Bahawalpur,0
+557,"House 169, St. 40, Block K, Wapda Town","House 169, Street 40, Block K, Wapda Town",1,Qta,Quetta,1
+558,"H# 317, St# 36, Blk E, Bahria Town","House 317, Street 36, Block E, Bahria Town",3,Sialkot,Sialkot,0
+559,"HOUSE 230, ST. 39, BLK G, MODEL TOWN","HOUSE 230, Street 39, Block G, MODEL TOWN",2,Islamabad,Islamabad,0
+560,"HOUSE 193, ST. 50, BLK E, GARDEN TOWN","HOUSE 193, Street 50, Block E, GARDEN TOWN",2,Isb,Islamabad,1
+561,"H# 324, St# 6, Blk A, Shadman","House 324, Street 6, Block A, Shadman",3,Sialkot,Sialkot,0
+562,"H# 326, Street 33, Blk D, Nr. Askari Market","House 326, Street 33, Block D, Near Askari Market",3,Gujranwala,Gujranwala,0
+563,"House 308, Street 24, Block K, Gulberg","House 308, Street 24, Block K, Gulberg",0,Quetta,Quetta,0
+564,"HOUSE 162, ST. 50, BLK D, SATELLITE TOWN","HOUSE 162, Street 50, Block D, SATELLITE TOWN",2,Gujranwala,Gujranwala,0
+565,"House 112, Street 26, Block C, Johar Town","House 112, Street 26, Block C, Johar Town",0,Quetta,Quetta,0
+566,"House 36, Rd. 12, Sec. K, Askari Ext.","House 36, Road 12, Sector K, Askari Extension",3,Faisalabad,Faisalabad,0
+567,"HOUSE 93, ST. 7, BLK E, GARDEN TOWN","HOUSE 93, Street 7, Block E, GARDEN TOWN",2,GUJRANWALA,Gujranwala,1
+568,"H# 102, St# 55, Blk E, University Town","House 102, Street 55, Block E, University Town",3,Quetta,Quetta,0
+569,"H# 254, St# 17, Blk B, Model Town","House 254, Street 17, Block B, Model Town",3,Islamabad,Islamabad,0
+570,"House 110, Street 21, Block B, Bahria Town","House 110, Street 21, Block B, Bahria Town",0,Islamabad,Islamabad,0
+571,"House 49, Street 15, Block B, Johar Town","House 49, Street 15, Block B, Johar Town",0,Islamabad,Islamabad,0
+572,"House 250, St. 12, Block J, University Town","House 250, Street 12, Block J, University Town",1,Hyd,Hyderabad,1
+573,"H# 397, St# 1, Blk F, Gulberg","House 397, Street 1, Block F, Gulberg",3,Psh,Peshawar,1
+574,"H# 391, Street 2, Blk G, Nr. Clifton Market","House 391, Street 2, Block G, Near Clifton Market",3,Bahawalpur,Bahawalpur,0
+575,"House 385, Street 50, Block G, Bahria Town","House 385, Street 50, Block G, Bahria Town",0,Quetta,Quetta,0
+576,"HOUSE 31, ST. 46, BLK F, BAHRIA TOWN","HOUSE 31, Street 46, Block F, BAHRIA TOWN",2,Faisalabad,Faisalabad,0
+577,,,0,QUETTA,Quetta,1
+578,"House 333, St. 49, Block G, Nazimabad","House 333, Street 49, Block G, Nazimabad",1,LAHORE,Lahore,1
+579,"HOUSE 172, ST. 7, BLK D, VALENCIA","HOUSE 172, Street 7, Block D, VALENCIA",2,GUJRANWALA,Gujranwala,1
+580,"House 83, Street 32, Block C, University Town","House 83, Street 32, Block C, University Town",0,Islamabad,Islamabad,0
+581,"House 171, St. 51, Block B, Shadman","House 171, Street 51, Block B, Shadman",1,Psh,Peshawar,1
+582,"HOUSE 325, ST. 39, BLK K, HAYATABAD","HOUSE 325, Street 39, Block K, HAYATABAD",2,Multan ,Multan,0
+583,"House 198, Rd. 9, Sec. F, Valencia Ext.","House 198, Road 9, Sector F, Valencia Extension",3,Hyderabad,Hyderabad,0
+584,"House 287, Street 29, Block J, Iqbal Town","House 287, Street 29, Block J, Iqbal Town",0,Peshawar,Peshawar,0
+585,"HOUSE 189, ST. 47, BLK F, NAZIMABAD","HOUSE 189, Street 47, Block F, NAZIMABAD",2,Faisalabad,Faisalabad,0
+586,"House 137, St. 58, Block C, Hayatabad","House 137, Street 58, Block C, Hayatabad",1,Hyderabad,Hyderabad,0
+587,"House 52, Rd. 7, Sec. C, Faisal Town Ext.","House 52, Road 7, Sector C, Faisal Town Extension",3,HYDERABAD,Hyderabad,1
+588,"HOUSE 303, ST. 12, BLK C, IQBAL TOWN","HOUSE 303, Street 12, Block C, IQBAL TOWN",2,Quetta,Quetta,0
+589,"House 246, Street 33, Block B, Satellite Town","House 246, Street 33, Block B, Satellite Town",0,Karachi,Karachi,0
+590,"HOUSE 20, ST. 2, BLK D, GARDEN TOWN","HOUSE 20, Street 2, Block D, GARDEN TOWN",2,Lahore,Lahore,0
+591,"House 119, Rd. 59, Sec. A, Shadman Ext.","House 119, Road 59, Sector A, Shadman Extension",3,Islamabad,Islamabad,0
+592,"H# 373, Street 20, Blk J, Nr. Valencia Market","House 373, Street 20, Block J, Near Valencia Market",3,Sialkot,Sialkot,0
+593,"House 166, Rd. 51, Sec. K, Clifton Ext.","House 166, Road 51, Sector K, Clifton Extension",3,QUETTA,Quetta,1
+594,"House 321, St. 45, Block A, Valencia","House 321, Street 45, Block A, Valencia",1,ISLAMABAD,Islamabad,1
+595,,,0,Rawalpindi,Rawalpindi,0
+596,"H# 288, St# 38, Blk C, Valencia","House 288, Street 38, Block C, Valencia",3,Sialkot,Sialkot,0
+597,"H# 235, St# 27, Blk D, Garden Town","House 235, Street 27, Block D, Garden Town",3,Psh,Peshawar,1
+598,"House 359, Street 46, Block A, Bahria Town","House 359, Street 46, Block A, Bahria Town",0,Pindi,Rawalpindi,1
+599,"HOUSE 54, ST. 1, BLK J, HAYATABAD","HOUSE 54, Street 1, Block J, HAYATABAD",2,Islamabad,Islamabad,0
+600,,,0,FAISALABAD,Faisalabad,1
+601,"House 363, St. 20, Block A, Bahria Town","House 363, Street 20, Block A, Bahria Town",1,Faisalabad,Faisalabad,0
+602,"House 310, St. 24, Block C, Nazimabad","House 310, Street 24, Block C, Nazimabad",1,Faisalabad,Faisalabad,0
+603,"House 162, Street 8, Block D, Faisal Town","House 162, Street 8, Block D, Faisal Town",0,Gujranwala,Gujranwala,0
+604,"House 131, Street 52, Block E, Valencia","House 131, Street 52, Block E, Valencia",0,Lhr,Lahore,1
+605,"House 225, Rd. 42, Sec. H, Satellite Town Ext.","House 225, Road 42, Sector H, Satellite Town Extension",3,Skt,Sialkot,1
+606,"House 236, Street 54, Block B, Model Town","House 236, Street 54, Block B, Model Town",0,MLT,Multan,1
+607,"HOUSE 204, ST. 15, BLK A, CANTT","HOUSE 204, Street 15, Block A, CANTT",2,Islamabad,Islamabad,0
+608,"House 19, Street 48, Block B, Johar Town","House 19, Street 48, Block B, Johar Town",0,GUJRANWALA,Gujranwala,1
+609,"House 34, Street 53, Block J, Shadman","House 34, Street 53, Block J, Shadman",0,Isb,Islamabad,1
+610,"House 355, Rd. 27, Sec. H, Iqbal Town Ext.","House 355, Road 27, Sector H, Iqbal Town Extension",3,QUETTA,Quetta,1
+611,"House 379, St. 6, Block G, Hayatabad","House 379, Street 6, Block G, Hayatabad",1,Bahawalpur,Bahawalpur,0
+612,"House 196, Street 49, Block B, Clifton","House 196, Street 49, Block B, Clifton",0,Sialkot,Sialkot,0
+613,"House 220, Street 48, Block B, Faisal Town","House 220, Street 48, Block B, Faisal Town",0,QUETTA,Quetta,1
+614,"House 338, Street 19, Block D, Wapda Town","House 338, Street 19, Block D, Wapda Town",0,Faisalabad,Faisalabad,0
+615,"House 113, Street 19, Block D, Askari","House 113, Street 19, Block D, Askari",0,Hyderabad,Hyderabad,0
+616,,,0,Rawalpindi,Rawalpindi,0
+617,"House 88, Street 43, Block A, Gulberg","House 88, Street 43, Block A, Gulberg",0,Rwp,Rawalpindi,1
+618,"H# 354, St# 10, Blk J, Gulberg","House 354, Street 10, Block J, Gulberg",3,FAISALABAD,Faisalabad,1
+619,"H# 16, St# 47, Blk K, Faisal Town","House 16, Street 47, Block K, Faisal Town",3,ISLAMABAD,Islamabad,1
+620,"House 8, Rd. 37, Sec. H, Satellite Town Ext.","House 8, Road 37, Sector H, Satellite Town Extension",3,Faisalabad,Faisalabad,0
+621,"H# 328, Street 22, Blk B, Nr. Bahria Town Market","House 328, Street 22, Block B, Near Bahria Town Market",3,Hyderabad,Hyderabad,0
+622,"HOUSE 29, ST. 33, BLK E, IQBAL TOWN","HOUSE 29, Street 33, Block E, IQBAL TOWN",2,KARACHI,Karachi,1
+623,"H# 328, Street 20, Blk B, Nr. Bahria Town Market","House 328, Street 20, Block B, Near Bahria Town Market",3,Rawalpindi,Rawalpindi,0
+624,"H# 293, Street 56, Blk G, Nr. Iqbal Town Market","House 293, Street 56, Block G, Near Iqbal Town Market",3,PESHAWAR,Peshawar,1
+625,"H# 188, St# 31, Blk J, Model Town","House 188, Street 31, Block J, Model Town",3,Hyderabad,Hyderabad,0
+626,"H# 356, Street 1, Blk D, Nr. University Town Market","House 356, Street 1, Block D, Near University Town Market",3,Sialkot,Sialkot,0
+627,,,0,Rawalpindi,Rawalpindi,0
+628,"H# 357, Street 16, Blk J, Nr. Satellite Town Market","House 357, Street 16, Block J, Near Satellite Town Market",3,FAISALABAD,Faisalabad,1
+629,"House 94, Rd. 46, Sec. J, Clifton Ext.","House 94, Road 46, Sector J, Clifton Extension",3,BAHAWALPUR,Bahawalpur,1
+630,"House 371, Street 24, Block D, University Town","House 371, Street 24, Block D, University Town",0,Karachi,Karachi,0
+631,"H# 26, Street 12, Blk E, Nr. Wapda Town Market","House 26, Street 12, Block E, Near Wapda Town Market",3,Quetta,Quetta,0
+632,"H# 329, Street 52, Blk G, Nr. Askari Market","House 329, Street 52, Block G, Near Askari Market",3,Khi,Karachi,1
+633,"H# 255, Street 44, Blk B, Nr. DHA Market","House 255, Street 44, Block B, Near DHA Market",3,Lahore,Lahore,0
+634,"House 382, St. 19, Block A, Wapda Town","House 382, Street 19, Block A, Wapda Town",1,Hyderabad,Hyderabad,0
+635,"HOUSE 38, ST. 51, BLK A, CANTT","HOUSE 38, Street 51, Block A, CANTT",2,SIALKOT,Sialkot,1
+636,"H# 50, St# 53, Blk F, DHA","House 50, Street 53, Block F, DHA",3,Fsd,Faisalabad,1
+637,"House 185, Street 10, Block B, DHA","House 185, Street 10, Block B, DHA",0,Lahore,Lahore,0
+638,"House 40, Rd. 17, Sec. H, Iqbal Town Ext.","House 40, Road 17, Sector H, Iqbal Town Extension",3,Qta,Quetta,1
+639,"House 229, St. 6, Block E, Iqbal Town","House 229, Street 6, Block E, Iqbal Town",1,Gujranwala,Gujranwala,0
+640,"House 113, St. 35, Block J, Model Town","House 113, Street 35, Block J, Model Town",1,Rawalpindi,Rawalpindi,0
+641,"H# 395, St# 17, Blk B, Valencia","House 395, Street 17, Block B, Valencia",3,Skt,Sialkot,1
+642,"HOUSE 281, ST. 48, BLK G, NAZIMABAD","HOUSE 281, Street 48, Block G, NAZIMABAD",2,Hyd,Hyderabad,1
+643,"House 18, St. 32, Block H, Model Town","House 18, Street 32, Block H, Model Town",1,ISLAMABAD,Islamabad,1
+644,"HOUSE 14, ST. 12, BLK E, HAYATABAD","HOUSE 14, Street 12, Block E, HAYATABAD",2,Sialkot,Sialkot,0
+645,"H# 95, St# 36, Blk E, Hayatabad","House 95, Street 36, Block E, Hayatabad",3,Lahore,Lahore,0
+646,"House 309, Street 1, Block H, Model Town","House 309, Street 1, Block H, Model Town",0,Lahore,Lahore,0
+647,"House 174, Street 34, Block G, Bahria Town","House 174, Street 34, Block G, Bahria Town",0,Rawalpindi,Rawalpindi,0
+648,"H# 372, Street 49, Blk G, Nr. Wapda Town Market","House 372, Street 49, Block G, Near Wapda Town Market",3,Faisalabad,Faisalabad,0
+649,"HOUSE 388, ST. 24, BLK H, ASKARI","HOUSE 388, Street 24, Block H, ASKARI",2,Hyd,Hyderabad,1
+650,"H# 224, St# 26, Blk K, Valencia","House 224, Street 26, Block K, Valencia",3,GUJRANWALA,Gujranwala,1
+651,"HOUSE 136, ST. 2, BLK K, ASKARI","HOUSE 136, Street 2, Block K, ASKARI",2,Karachi,Karachi,0
+652,"House 338, Street 43, Block G, Model Town","House 338, Street 43, Block G, Model Town",0,Lahore ,Lahore,0
+653,"House 103, St. 55, Block J, Bahria Town","House 103, Street 55, Block J, Bahria Town",1,Guj,Gujranwala,1
+654,"H# 339, St# 56, Blk F, Hayatabad","House 339, Street 56, Block F, Hayatabad",3,Gujranwala,Gujranwala,0
+655,"H# 36, Street 52, Blk H, Nr. Iqbal Town Market","House 36, Street 52, Block H, Near Iqbal Town Market",3,Bahawalpur,Bahawalpur,0
+656,"H# 202, Street 37, Blk K, Nr. Faisal Town Market","House 202, Street 37, Block K, Near Faisal Town Market",3,Qta,Quetta,1
+657,"H# 241, Street 22, Blk E, Nr. University Town Market","House 241, Street 22, Block E, Near University Town Market",3,Hyderabad,Hyderabad,0
+658,"House 188, Rd. 53, Sec. G, Wapda Town Ext.","House 188, Road 53, Sector G, Wapda Town Extension",3,Faisalabad,Faisalabad,0
+659,"House 305, Rd. 23, Sec. F, DHA Ext.","House 305, Road 23, Sector F, DHA Extension",3,Islamabad,Islamabad,0
+660,"H# 291, St# 3, Blk E, Satellite Town","House 291, Street 3, Block E, Satellite Town",3,Sialkot,Sialkot,0
+661,"H# 33, Street 40, Blk D, Nr. Gulberg Market","House 33, Street 40, Block D, Near Gulberg Market",3,FAISALABAD,Faisalabad,1
+662,"H# 95, Street 5, Blk D, Nr. Cantt Market","House 95, Street 5, Block D, Near Cantt Market",3,Multan,Multan,0
+663,"HOUSE 110, ST. 59, BLK C, BAHRIA TOWN","HOUSE 110, Street 59, Block C, BAHRIA TOWN",2,Gujranwala,Gujranwala,0
+664,"H# 73, Street 18, Blk H, Nr. Faisal Town Market","House 73, Street 18, Block H, Near Faisal Town Market",3,Multan,Multan,0
+665,"House 271, Street 24, Block A, Nazimabad","House 271, Street 24, Block A, Nazimabad",0,Peshawar,Peshawar,0
+666,"House 100, Street 3, Block B, Clifton","House 100, Street 3, Block B, Clifton",0,Gujranwala,Gujranwala,0
+667,,,0,Skt,Sialkot,1
+668,"H# 47, Street 19, Blk D, Nr. Model Town Market","House 47, Street 19, Block D, Near Model Town Market",3,SIALKOT,Sialkot,1
+669,"House 139, Street 14, Block F, Johar Town","House 139, Street 14, Block F, Johar Town",0,Sialkot,Sialkot,0
+670,"House 86, Street 29, Block D, Hayatabad","House 86, Street 29, Block D, Hayatabad",0,Sialkot,Sialkot,0
+671,"House 1, Street 1, Block A, Cantt","House 1, Street 1, Block A, Cantt",0,Lahore,Lahore,0
+672,"House 362, Rd. 12, Sec. K, Valencia Ext.","House 362, Road 12, Sector K, Valencia Extension",3,Quetta,Quetta,0
+673,"H# 374, St# 23, Blk G, Model Town","House 374, Street 23, Block G, Model Town",3,BAHAWALPUR,Bahawalpur,1
+674,"HOUSE 223, ST. 19, BLK K, DHA","HOUSE 223, Street 19, Block K, DHA",2,Hyderabad,Hyderabad,0
+675,"House 306, Rd. 17, Sec. F, Gulberg Ext.","House 306, Road 17, Sector F, Gulberg Extension",3,Lahore,Lahore,0
+676,"House 154, St. 29, Block B, Garden Town","House 154, Street 29, Block B, Garden Town",1,Karachi,Karachi,0
+677,"House 335, Street 24, Block C, Valencia","House 335, Street 24, Block C, Valencia",0,Bahawalpur,Bahawalpur,0
+678,"H# 243, Street 20, Blk F, Nr. University Town Market","House 243, Street 20, Block F, Near University Town Market",3,MLT,Multan,1
+679,"House 151, Rd. 26, Sec. A, Bahria Town Ext.","House 151, Road 26, Sector A, Bahria Town Extension",3,Quetta,Quetta,0
+680,"H# 374, St# 56, Blk E, Bahria Town","House 374, Street 56, Block E, Bahria Town",3,Gujranwala,Gujranwala,0
+681,"H# 252, Street 12, Blk F, Nr. Johar Town Market","House 252, Street 12, Block F, Near Johar Town Market",3,Quetta,Quetta,0
+682,"House 89, Rd. 29, Sec. K, Model Town Ext.","House 89, Road 29, Sector K, Model Town Extension",3,Multan,Multan,0
+683,"H# 330, Street 44, Blk E, Nr. Johar Town Market","House 330, Street 44, Block E, Near Johar Town Market",3,Lahore,Lahore,0
+684,"HOUSE 110, ST. 36, BLK H, BAHRIA TOWN","HOUSE 110, Street 36, Block H, BAHRIA TOWN",2,Sialkot,Sialkot,0
+685,"H# 228, St# 11, Blk A, Hayatabad","House 228, Street 11, Block A, Hayatabad",3,Pindi,Rawalpindi,1
+686,"House 136, Rd. 57, Sec. F, Nazimabad Ext.","House 136, Road 57, Sector F, Nazimabad Extension",3,MLT,Multan,1
+687,"House 50, Street 58, Block C, Bahria Town","House 50, Street 58, Block C, Bahria Town",0,Gujranwala,Gujranwala,0
+688,"HOUSE 370, ST. 4, BLK J, DHA","HOUSE 370, Street 4, Block J, DHA",2,Gujranwala,Gujranwala,0
+689,"House 317, Street 13, Block A, Askari","House 317, Street 13, Block A, Askari",0,GUJRANWALA,Gujranwala,1
+690,"House 197, Street 16, Block G, Model Town","House 197, Street 16, Block G, Model Town",0,Sialkot,Sialkot,0
+691,,,0,Multan ,Multan,0
+692,"H# 17, Street 20, Blk A, Nr. Cantt Market","House 17, Street 20, Block A, Near Cantt Market",3,SIALKOT,Sialkot,1
+693,"House 155, Rd. 36, Sec. C, Faisal Town Ext.","House 155, Road 36, Sector C, Faisal Town Extension",3,ISLAMABAD,Islamabad,1
+694,"House 193, St. 25, Block K, Iqbal Town","House 193, Street 25, Block K, Iqbal Town",1,Psh,Peshawar,1
+695,"House 181, Street 10, Block C, Faisal Town","House 181, Street 10, Block C, Faisal Town",0,Hyderabad,Hyderabad,0
+696,"H# 265, St# 18, Blk B, Bahria Town","House 265, Street 18, Block B, Bahria Town",3,Gujranwala,Gujranwala,0
+697,,,0,BAHAWALPUR,Bahawalpur,1
+698,"House 337, St. 30, Block J, Wapda Town","House 337, Street 30, Block J, Wapda Town",1,Rawalpindi,Rawalpindi,0
+699,"House 326, St. 51, Block K, Bahria Town","House 326, Street 51, Block K, Bahria Town",1,Gujranwala,Gujranwala,0
+700,"House 382, Street 55, Block G, Wapda Town","House 382, Street 55, Block G, Wapda Town",0,MLT,Multan,1
+701,"House 98, Street 15, Block K, DHA","House 98, Street 15, Block K, DHA",0,Rawalpindi,Rawalpindi,0
+702,"H# 19, St# 24, Blk E, Bahria Town","House 19, Street 24, Block E, Bahria Town",3,Bahawalpur,Bahawalpur,0
+703,"House 75, Rd. 17, Sec. C, Gulberg Ext.","House 75, Road 17, Sector C, Gulberg Extension",3,HYDERABAD,Hyderabad,1
+704,"House 345, Street 4, Block H, University Town","House 345, Street 4, Block H, University Town",0,Karachi,Karachi,0
+705,"HOUSE 167, ST. 55, BLK B, FAISAL TOWN","HOUSE 167, Street 55, Block B, FAISAL TOWN",2,MLT,Multan,1
+706,"H# 19, St# 4, Blk C, DHA","House 19, Street 4, Block C, DHA",3,Lahore,Lahore,0
+707,"House 235, Street 41, Block G, Bahria Town","House 235, Street 41, Block G, Bahria Town",0,Islamabad,Islamabad,0
+708,"House 269, Street 24, Block A, Satellite Town","House 269, Street 24, Block A, Satellite Town",0,Rawalpindi,Rawalpindi,0
+709,"House 227, St. 2, Block F, Gulberg","House 227, Street 2, Block F, Gulberg",1,HYDERABAD,Hyderabad,1
+710,"House 322, Rd. 22, Sec. G, Valencia Ext.","House 322, Road 22, Sector G, Valencia Extension",3,FAISALABAD,Faisalabad,1
+711,"H# 304, Street 55, Blk B, Nr. Iqbal Town Market","House 304, Street 55, Block B, Near Iqbal Town Market",3,Lhr,Lahore,1
+712,,,0,FAISALABAD,Faisalabad,1
+713,"House 168, Rd. 27, Sec. C, Satellite Town Ext.","House 168, Road 27, Sector C, Satellite Town Extension",3,Faisalabad,Faisalabad,0
+714,"HOUSE 255, ST. 28, BLK J, WAPDA TOWN","HOUSE 255, Street 28, Block J, WAPDA TOWN",2,Lahore,Lahore,0
+715,"House 68, Rd. 20, Sec. E, Cantt Ext.","House 68, Road 20, Sector E, Cantt Extension",3,Guj,Gujranwala,1
+716,"House 25, Rd. 38, Sec. A, Askari Ext.","House 25, Road 38, Sector A, Askari Extension",3,Isb,Islamabad,1
+717,"House 83, Street 56, Block K, Askari","House 83, Street 56, Block K, Askari",0,Isb,Islamabad,1
+718,"House 289, St. 10, Block K, Gulberg","House 289, Street 10, Block K, Gulberg",1,Isb,Islamabad,1
+719,"House 74, Street 1, Block K, Nazimabad","House 74, Street 1, Block K, Nazimabad",0,Guj,Gujranwala,1
+720,"House 299, Rd. 48, Sec. E, Askari Ext.","House 299, Road 48, Sector E, Askari Extension",3,Faisalabad,Faisalabad,0
+721,"HOUSE 340, ST. 58, BLK H, CANTT","HOUSE 340, Street 58, Block H, CANTT",2,Multan,Multan,0
+722,"House 3, St. 12, Block C, Nazimabad","House 3, Street 12, Block C, Nazimabad",1,Rawalpindi,Rawalpindi,0
+723,"House 91, Street 17, Block G, Garden Town","House 91, Street 17, Block G, Garden Town",0,Multan ,Multan,0
+724,"House 329, Street 34, Block J, Satellite Town","House 329, Street 34, Block J, Satellite Town",0,Hyderabad,Hyderabad,0
+725,"House 63, Rd. 59, Sec. D, Clifton Ext.","House 63, Road 59, Sector D, Clifton Extension",3,Faisalabad,Faisalabad,0
+726,"House 220, Street 36, Block K, Cantt","House 220, Street 36, Block K, Cantt",0,BAHAWALPUR,Bahawalpur,1
+727,"HOUSE 372, ST. 7, BLK B, JOHAR TOWN","HOUSE 372, Street 7, Block B, JOHAR TOWN",2,Multan,Multan,0
+728,"House 274, St. 57, Block D, Nazimabad","House 274, Street 57, Block D, Nazimabad",1,Rawalpindi,Rawalpindi,0
+729,"H# 320, Street 55, Blk D, Nr. Hayatabad Market","House 320, Street 55, Block D, Near Hayatabad Market",3,Sialkot,Sialkot,0
+730,"House 193, Rd. 50, Sec. D, Nazimabad Ext.","House 193, Road 50, Sector D, Nazimabad Extension",3,Pindi,Rawalpindi,1
+731,"House 205, Rd. 49, Sec. A, Hayatabad Ext.","House 205, Road 49, Sector A, Hayatabad Extension",3,GUJRANWALA,Gujranwala,1
+732,"House 20, St. 19, Block E, Cantt","House 20, Street 19, Block E, Cantt",1,Peshawar,Peshawar,0
+733,"House 166, St. 5, Block B, DHA","House 166, Street 5, Block B, DHA",1,HYDERABAD,Hyderabad,1
+734,"HOUSE 12, ST. 15, BLK F, ASKARI","HOUSE 12, Street 15, Block F, ASKARI",2,SIALKOT,Sialkot,1
+735,"HOUSE 118, ST. 8, BLK E, MODEL TOWN","HOUSE 118, Street 8, Block E, MODEL TOWN",2,Bwp,Bahawalpur,1
+736,"HOUSE 138, ST. 32, BLK K, UNIVERSITY TOWN","HOUSE 138, Street 32, Block K, UNIVERSITY TOWN",2,Peshawar,Peshawar,0
+737,"House 319, St. 40, Block J, Cantt","House 319, Street 40, Block J, Cantt",1,Karachi,Karachi,0
+738,"House 256, Street 47, Block G, University Town","House 256, Street 47, Block G, University Town",0,Bahawalpur,Bahawalpur,0
+739,"House 114, Street 4, Block D, Garden Town","House 114, Street 4, Block D, Garden Town",0,RAWALPINDI,Rawalpindi,1
+740,"H# 309, Street 49, Blk C, Nr. Gulberg Market","House 309, Street 49, Block C, Near Gulberg Market",3,Rawalpindi,Rawalpindi,0
+741,"House 38, Street 53, Block F, Garden Town","House 38, Street 53, Block F, Garden Town",0,Faisalabad,Faisalabad,0
+742,"H# 40, St# 59, Blk G, Garden Town","House 40, Street 59, Block G, Garden Town",3,Quetta,Quetta,0
+743,"House 294, St. 50, Block J, Johar Town","House 294, Street 50, Block J, Johar Town",1,Lhr,Lahore,1
+744,"H# 80, Street 25, Blk C, Nr. Shadman Market","House 80, Street 25, Block C, Near Shadman Market",3,Qta,Quetta,1
+745,"House 63, St. 52, Block B, Clifton","House 63, Street 52, Block B, Clifton",1,Karachi,Karachi,0
+746,"House 32, St. 58, Block D, Satellite Town","House 32, Street 58, Block D, Satellite Town",1,Rawalpindi,Rawalpindi,0
+747,"House 239, Rd. 31, Sec. C, Valencia Ext.","House 239, Road 31, Sector C, Valencia Extension",3,Fsd,Faisalabad,1
+748,"HOUSE 392, ST. 5, BLK K, NAZIMABAD","HOUSE 392, Street 5, Block K, NAZIMABAD",2,Rawalpindi,Rawalpindi,0
+749,"House 182, St. 47, Block E, Askari","House 182, Street 47, Block E, Askari",1,Sialkot,Sialkot,0
+750,"H# 205, Street 42, Blk A, Nr. Shadman Market","House 205, Street 42, Block A, Near Shadman Market",3,Hyderabad,Hyderabad,0
+751,"HOUSE 134, ST. 34, BLK E, VALENCIA","HOUSE 134, Street 34, Block E, VALENCIA",2,Quetta,Quetta,0
+752,"House 161, Street 44, Block J, Shadman","House 161, Street 44, Block J, Shadman",0,Hyderabad,Hyderabad,0
+753,"House 334, Rd. 44, Sec. K, Hayatabad Ext.","House 334, Road 44, Sector K, Hayatabad Extension",3,FAISALABAD,Faisalabad,1
+754,"HOUSE 335, ST. 52, BLK J, ASKARI","HOUSE 335, Street 52, Block J, ASKARI",2,Gujranwala,Gujranwala,0
+755,"House 290, Rd. 49, Sec. K, Iqbal Town Ext.","House 290, Road 49, Sector K, Iqbal Town Extension",3,Sialkot,Sialkot,0
+756,"HOUSE 262, ST. 2, BLK C, SATELLITE TOWN","HOUSE 262, Street 2, Block C, SATELLITE TOWN",2,Quetta,Quetta,0
+757,"HOUSE 103, ST. 45, BLK C, JOHAR TOWN","HOUSE 103, Street 45, Block C, JOHAR TOWN",2,Qta,Quetta,1
+758,"HOUSE 192, ST. 38, BLK E, SHADMAN","HOUSE 192, Street 38, Block E, SHADMAN",2,Karachi,Karachi,0
+759,"H# 129, Street 59, Blk C, Nr. Cantt Market","House 129, Street 59, Block C, Near Cantt Market",3,Islamabad,Islamabad,0
+760,"House 74, Street 55, Block K, Valencia","House 74, Street 55, Block K, Valencia",0,GUJRANWALA,Gujranwala,1
+761,"House 332, St. 42, Block E, Hayatabad","House 332, Street 42, Block E, Hayatabad",1,Gujranwala,Gujranwala,0
+762,"H# 372, St# 36, Blk C, Gulberg","House 372, Street 36, Block C, Gulberg",3,SIALKOT,Sialkot,1
+763,"HOUSE 248, ST. 46, BLK J, NAZIMABAD","HOUSE 248, Street 46, Block J, NAZIMABAD",2,Gujranwala,Gujranwala,0
+764,"HOUSE 114, ST. 37, BLK D, UNIVERSITY TOWN","HOUSE 114, Street 37, Block D, UNIVERSITY TOWN",2,Islamabad,Islamabad,0
+765,"H# 176, Street 18, Blk G, Nr. Clifton Market","House 176, Street 18, Block G, Near Clifton Market",3,Quetta,Quetta,0
+766,"H# 158, St# 22, Blk H, Faisal Town","House 158, Street 22, Block H, Faisal Town",3,Guj,Gujranwala,1
+767,"H# 291, Street 12, Blk F, Nr. Bahria Town Market","House 291, Street 12, Block F, Near Bahria Town Market",3,Faisalabad,Faisalabad,0
+768,"H# 66, Street 17, Blk K, Nr. Hayatabad Market","House 66, Street 17, Block K, Near Hayatabad Market",3,Lahore,Lahore,0
+769,"H# 188, St# 16, Blk D, Model Town","House 188, Street 16, Block D, Model Town",3,Karachi,Karachi,0
+770,,,0,Skt,Sialkot,1
+771,"H# 220, St# 49, Blk A, Shadman","House 220, Street 49, Block A, Shadman",3,Hyd,Hyderabad,1
+772,"House 233, Street 20, Block J, Cantt","House 233, Street 20, Block J, Cantt",0,Lahore,Lahore,0
+773,"House 80, Street 42, Block E, University Town","House 80, Street 42, Block E, University Town",0,Rawalpindi,Rawalpindi,0
+774,"House 290, Street 13, Block A, Bahria Town","House 290, Street 13, Block A, Bahria Town",0,GUJRANWALA,Gujranwala,1
+775,"H# 243, Street 47, Blk F, Nr. Iqbal Town Market","House 243, Street 47, Block F, Near Iqbal Town Market",3,Islamabad,Islamabad,0
+776,"H# 184, St# 14, Blk H, Shadman","House 184, Street 14, Block H, Shadman",3,HYDERABAD,Hyderabad,1
+777,"House 227, Rd. 11, Sec. F, Satellite Town Ext.","House 227, Road 11, Sector F, Satellite Town Extension",3,Skt,Sialkot,1
+778,"House 31, Rd. 10, Sec. D, Garden Town Ext.","House 31, Road 10, Sector D, Garden Town Extension",3,Qta,Quetta,1
+779,"House 285, Rd. 2, Sec. D, Gulberg Ext.","House 285, Road 2, Sector D, Gulberg Extension",3,Multan ,Multan,0
+780,"HOUSE 1, ST. 6, BLK B, HAYATABAD","HOUSE 1, Street 6, Block B, HAYATABAD",2,Hyderabad,Hyderabad,0
+781,"H# 315, St# 59, Blk H, Clifton","House 315, Street 59, Block H, Clifton",3,Gujranwala,Gujranwala,0
+782,"H# 201, St# 38, Blk J, Garden Town","House 201, Street 38, Block J, Garden Town",3,Fsd,Faisalabad,1
+783,"H# 133, Street 19, Blk E, Nr. Johar Town Market","House 133, Street 19, Block E, Near Johar Town Market",3,Hyderabad,Hyderabad,0
+784,"H# 333, St# 40, Blk J, Valencia","House 333, Street 40, Block J, Valencia",3,Karachi,Karachi,0
+785,"House 241, Rd. 47, Sec. F, Shadman Ext.","House 241, Road 47, Sector F, Shadman Extension",3,Quetta,Quetta,0
+786,"House 347, St. 18, Block G, Wapda Town","House 347, Street 18, Block G, Wapda Town",1,Guj,Gujranwala,1
+787,"House 207, Rd. 27, Sec. A, Nazimabad Ext.","House 207, Road 27, Sector A, Nazimabad Extension",3,Rawalpindi,Rawalpindi,0
+788,"House 195, Street 41, Block G, Hayatabad","House 195, Street 41, Block G, Hayatabad",0,Quetta,Quetta,0
+789,"House 227, St. 34, Block K, University Town","House 227, Street 34, Block K, University Town",1,LAHORE,Lahore,1
+790,"House 239, Street 17, Block H, Askari","House 239, Street 17, Block H, Askari",0,Islamabad,Islamabad,0
+791,"H# 105, St# 33, Blk H, Valencia","House 105, Street 33, Block H, Valencia",3,Multan ,Multan,0
+792,"House 125, Rd. 50, Sec. A, Cantt Ext.","House 125, Road 50, Sector A, Cantt Extension",3,Qta,Quetta,1
+793,"House 291, St. 40, Block K, Satellite Town","House 291, Street 40, Block K, Satellite Town",1,Rawalpindi,Rawalpindi,0
+794,"H# 393, St# 8, Blk A, Cantt","House 393, Street 8, Block A, Cantt",3,Skt,Sialkot,1
+795,"House 286, St. 48, Block K, Clifton","House 286, Street 48, Block K, Clifton",1,Fsd,Faisalabad,1
+796,"House 126, Rd. 55, Sec. J, Model Town Ext.","House 126, Road 55, Sector J, Model Town Extension",3,Khi,Karachi,1
+797,"House 296, Rd. 43, Sec. E, Valencia Ext.","House 296, Road 43, Sector E, Valencia Extension",3,Sialkot,Sialkot,0
+798,"House 68, St. 2, Block F, Iqbal Town","House 68, Street 2, Block F, Iqbal Town",1,Peshawar,Peshawar,0
+799,"H# 110, Street 1, Blk A, Nr. Bahria Town Market","House 110, Street 1, Block A, Near Bahria Town Market",3,Multan,Multan,0
+800,"H# 191, St# 51, Blk B, Bahria Town","House 191, Street 51, Block B, Bahria Town",3,Karachi,Karachi,0
+801,"House 69, Street 35, Block A, Wapda Town","House 69, Street 35, Block A, Wapda Town",0,Multan ,Multan,0
+802,"House 53, St. 26, Block K, Bahria Town","House 53, Street 26, Block K, Bahria Town",1,Islamabad,Islamabad,0
+803,"H# 389, Street 18, Blk F, Nr. Hayatabad Market","House 389, Street 18, Block F, Near Hayatabad Market",3,HYDERABAD,Hyderabad,1
+804,"House 5, St. 17, Block B, Askari","House 5, Street 17, Block B, Askari",1,Bahawalpur,Bahawalpur,0
+805,"House 211, Street 54, Block J, Hayatabad","House 211, Street 54, Block J, Hayatabad",0,Quetta,Quetta,0
+806,"House 328, St. 50, Block C, Johar Town","House 328, Street 50, Block C, Johar Town",1,Multan,Multan,0
+807,"H# 55, Street 49, Blk A, Nr. DHA Market","House 55, Street 49, Block A, Near DHA Market",3,Sialkot,Sialkot,0
+808,"House 28, Street 15, Block A, Cantt","House 28, Street 15, Block A, Cantt",0,Rawalpindi,Rawalpindi,0
+809,"House 364, Street 6, Block K, Cantt","House 364, Street 6, Block K, Cantt",0,Quetta,Quetta,0
+810,"H# 169, Street 12, Blk D, Nr. Valencia Market","House 169, Street 12, Block D, Near Valencia Market",3,Bahawalpur,Bahawalpur,0
+811,"H# 226, Street 24, Blk H, Nr. Garden Town Market","House 226, Street 24, Block H, Near Garden Town Market",3,Quetta,Quetta,0
+812,"House 369, Street 47, Block E, Clifton","House 369, Street 47, Block E, Clifton",0,Lahore ,Lahore,0
+813,"H# 277, Street 7, Blk E, Nr. Gulberg Market","House 277, Street 7, Block E, Near Gulberg Market",3,PESHAWAR,Peshawar,1
+814,"House 289, Street 48, Block A, Clifton","House 289, Street 48, Block A, Clifton",0,Rwp,Rawalpindi,1
+815,"House 120, St. 46, Block J, Johar Town","House 120, Street 46, Block J, Johar Town",1,Gujranwala,Gujranwala,0

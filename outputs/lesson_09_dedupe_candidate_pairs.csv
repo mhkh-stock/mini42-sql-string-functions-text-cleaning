@@ -1,0 +1,181 @@
+customer_id_a,customer_id_b,name_a,name_b,city_a,city_b,phone_match,email_match,name_sorted_match,skeleton_city_match,match_score,match_reasons
+14,291,Tariq Farooqui,Tariq Farooqui,Karachi,Karachi,1,1,1,1,130,phone email name skeleton+city
+27,625,Anum Bhatti,Anum Bhatti,Hyderabad,Hyderabad,1,1,1,1,130,phone email name skeleton+city
+38,452,Zoya Javed,Zoya Javed,Hyderabad,Hyderabad,1,1,1,1,130,phone email name skeleton+city
+38,703,Zoya Javed,Zoya Javed,Hyderabad,Hyderabad,1,1,1,1,130,phone email name skeleton+city
+39,789,Tariq Anwar,Tariq Anwar,Lahore,Lahore,1,1,1,1,130,phone email name skeleton+city
+42,327,Khalid Warraich,Khalid Warraich,Peshawar,Peshawar,1,1,1,1,130,phone email name skeleton+city
+43,274,Amina Hashmi,Amina Hashmi,Karachi,Karachi,1,1,1,1,130,phone email name skeleton+city
+52,519,Hafsa Aslam,Hafsa Aslam,Rawalpindi,Rawalpindi,1,1,1,1,130,phone email name skeleton+city
+54,191,Laiba Akhtar,Laiba Akhtar,Karachi,Karachi,1,1,1,1,130,phone email name skeleton+city
+63,794,Muhammad Farooqui,Muhammad Farooqui,Sialkot,Sialkot,1,1,1,1,130,phone email name skeleton+city
+69,458,Arslan Warraich,Arslan Warraich,Rawalpindi,Rawalpindi,1,1,1,1,130,phone email name skeleton+city
+87,415,Areeba Javed,Areeba Javed,Peshawar,Peshawar,1,1,1,1,130,phone email name skeleton+city
+88,775,Faisal Ali,Faisal Ali,Islamabad,Islamabad,1,1,1,1,130,phone email name skeleton+city
+90,283,Danish Gillani,Danish Gillani,Sialkot,Sialkot,1,1,1,1,130,phone email name skeleton+city
+130,500,Shazia Shah,Shazia Shah,Gujranwala,Gujranwala,1,1,1,1,130,phone email name skeleton+city
+134,203,Rabia Cheema,Rabia Cheema,Multan,Multan,1,1,1,1,130,phone email name skeleton+city
+134,219,Rabia Cheema,Rabia Cheema,Multan,Multan,1,1,1,1,130,phone email name skeleton+city
+134,301,Rabia Cheema,Rabia Cheema,Multan,Multan,1,1,1,1,130,phone email name skeleton+city
+159,561,Fatimah Nawaz,Fatimah Nawaz,Sialkot,Sialkot,1,1,1,1,130,phone email name skeleton+city
+161,354,Muhammad Tariq,Muhammad Tariq,Peshawar,Peshawar,1,1,1,1,130,phone email name skeleton+city
+163,791,Nasir Gillani,Nasir Gillani,Multan,Multan,1,1,1,1,130,phone email name skeleton+city
+164,745,Kamran Aziz,Kamran Aziz,Karachi,Karachi,1,1,1,1,130,phone email name skeleton+city
+168,171,Khadija Malik,Khadija Malik,Multan,Multan,1,1,1,1,130,phone email name skeleton+city
+175,508,Nasir Akhtar,Nasir Akhtar,Bahawalpur,Bahawalpur,1,1,1,1,130,phone email name skeleton+city
+183,408,Abdullah Sharif,Abdullah Sharif,Gujranwala,Gujranwala,1,1,1,1,130,phone email name skeleton+city
+203,219,Rabia Cheema,Rabia Cheema,Multan,Multan,1,1,1,1,130,phone email name skeleton+city
+203,301,Rabia Cheema,Rabia Cheema,Multan,Multan,1,1,1,1,130,phone email name skeleton+city
+209,564,Talha Javed,Talha Javed,Gujranwala,Gujranwala,1,1,1,1,130,phone email name skeleton+city
+212,586,Hafsa Tariq,Hafsa Tariq,Hyderabad,Hyderabad,1,1,1,1,130,phone email name skeleton+city
+219,301,Rabia Cheema,Rabia Cheema,Multan,Multan,1,1,1,1,130,phone email name skeleton+city
+224,256,Asif Bhatti,Asif Bhatti,Gujranwala,Gujranwala,1,1,1,1,130,phone email name skeleton+city
+229,522,Omar Tariq,Omar Tariq,Multan,Multan,1,1,1,1,130,phone email name skeleton+city
+232,631,Tariq Malik,Tariq Malik,Quetta,Quetta,1,1,1,1,130,phone email name skeleton+city
+241,608,Naveed Malik,Naveed Malik,Gujranwala,Gujranwala,1,1,1,1,130,phone email name skeleton+city
+241,650,Naveed Malik,Naveed Malik,Gujranwala,Gujranwala,1,1,1,1,130,phone email name skeleton+city
+243,744,Talha Raza,Talha Raza,Quetta,Quetta,1,1,1,1,130,phone email name skeleton+city
+249,652,Khalid Bhatti,Khalid Bhatti,Lahore,Lahore,1,1,1,1,130,phone email name skeleton+city
+249,812,Khalid Bhatti,Khalid Bhatti,Lahore,Lahore,1,1,1,1,130,phone email name skeleton+city
+252,604,Hira Raza,Hira Raza,Lahore,Lahore,1,1,1,1,130,phone email name skeleton+city
+257,295,Mahnoor Farooqui,Mahnoor Farooqui,Multan,Multan,1,1,1,1,130,phone email name skeleton+city
+261,394,Imran Hashmi,Imran Hashmi,Sialkot,Sialkot,1,1,1,1,130,phone email name skeleton+city
+323,411,Kamran Aslam,Kamran Aslam,Lahore,Lahore,1,1,1,1,130,phone email name skeleton+city
+339,706,Aisha Raza,Aisha Raza,Lahore,Lahore,1,1,1,1,130,phone email name skeleton+city
+341,448,Nadia Khan,Nadia Khan,Gujranwala,Gujranwala,1,1,1,1,130,phone email name skeleton+city
+345,714,Nasir Javed,Nasir Javed,Lahore,Lahore,1,1,1,1,130,phone email name skeleton+city
+348,696,Sajid Malik,Sajid Malik,Gujranwala,Gujranwala,1,1,1,1,130,phone email name skeleton+city
+352,444,Areeba Ahmad,Areeba Ahmad,Faisalabad,Faisalabad,1,1,1,1,130,phone email name skeleton+city
+355,662,Hafsa Nawaz,Hafsa Nawaz,Multan,Multan,1,1,1,1,130,phone email name skeleton+city
+380,426,Rizwan Hussain,Rizwan Hussain,Quetta,Quetta,1,1,1,1,130,phone email name skeleton+city
+403,721,Amina Khalil,Amina Khalil,Multan,Multan,1,1,1,1,130,phone email name skeleton+city
+434,686,Farah Khan,Farah Khan,Multan,Multan,1,1,1,1,130,phone email name skeleton+city
+440,441,Danish Farooqui,Danish Farooqui,Bahawalpur,Bahawalpur,1,1,1,1,130,phone email name skeleton+city
+451,689,Iqra Sharif,Iqra Sharif,Gujranwala,Gujranwala,1,1,1,1,130,phone email name skeleton+city
+452,703,Zoya Javed,Zoya Javed,Hyderabad,Hyderabad,1,1,1,1,130,phone email name skeleton+city
+461,515,Kamran Saleem,Kamran Saleem,Peshawar,Peshawar,1,1,1,1,130,phone email name skeleton+city
+469,680,Eman Rafiq,Eman Rafiq,Gujranwala,Gujranwala,1,1,1,1,130,phone email name skeleton+city
+553,802,Anum Rafiq,Anum Rafiq,Islamabad,Islamabad,1,1,1,1,130,phone email name skeleton+city
+570,707,Farah Bhatti,Farah Bhatti,Islamabad,Islamabad,1,1,1,1,130,phone email name skeleton+city
+570,764,Farah Bhatti,Farah Bhatti,Islamabad,Islamabad,1,1,1,1,130,phone email name skeleton+city
+593,785,Nadia Awan,Nadia Awan,Quetta,Quetta,1,1,1,1,130,phone email name skeleton+city
+608,650,Naveed Malik,Naveed Malik,Gujranwala,Gujranwala,1,1,1,1,130,phone email name skeleton+city
+642,771,Zoya Khalil,Zoya Khalil,Hyderabad,Hyderabad,1,1,1,1,130,phone email name skeleton+city
+652,812,Khalid Bhatti,Khalid Bhatti,Lahore,Lahore,1,1,1,1,130,phone email name skeleton+city
+672,788,Asif Akhtar,Asif Akhtar,Quetta,Quetta,1,1,1,1,130,phone email name skeleton+city
+692,762,Iqra Gillani,Iqra Gillani,Sialkot,Sialkot,1,1,1,1,130,phone email name skeleton+city
+707,764,Farah Bhatti,Farah Bhatti,Islamabad,Islamabad,1,1,1,1,130,phone email name skeleton+city
+763,774,Eman Tariq,Eman Tariq,Gujranwala,Gujranwala,1,1,1,1,130,phone email name skeleton+city
+29,398,Mahnoor Ahmed,Mahnoor Ahmad,Faisalabad,Faisalabad,1,1,0,1,100,phone email skeleton+city
+31,742,Ali Hussein,Ali Hussain,Quetta,Quetta,1,1,0,1,100,phone email skeleton+city
+36,799,Sajid Mahmood,Sajid Mehmood,Multan,Multan,1,1,0,1,100,phone email skeleton+city
+50,436,Yusuf Qureshi,Yousaf Quraishi,Multan,Multan,1,1,0,1,100,phone email skeleton+city
+50,801,Yusuf Qureshi,Yousuf Quraishi,Multan,Multan,1,1,0,1,100,phone email skeleton+city
+75,190,Areeba Mehmood,Areeba Mahmood,Gujranwala,Gujranwala,1,1,0,1,100,phone email skeleton+city
+78,405,Waqas Siddiqi,Waqas Siddiqui,Faisalabad,Faisalabad,1,1,0,1,100,phone email skeleton+city
+122,382,Ahmad Javed,Ahmed Javed,Lahore,Lahore,1,1,0,1,100,phone email skeleton+city
+125,478,Ibrahim Qureshi,Ibraheem Quraishi,Bahawalpur,Bahawalpur,1,1,0,1,100,phone email skeleton+city
+142,533,Ibrahim Hussain,Ibrahim Husain,Lahore,Lahore,1,1,0,1,100,phone email skeleton+city
+146,182,Ayesha Rafiq,Aisha Rafiq,Rawalpindi,Rawalpindi,1,1,0,1,100,phone email skeleton+city
+149,419,Yusuf Javed,Yousaf Javed,Peshawar,Peshawar,1,1,0,1,100,phone email skeleton+city
+180,596,Asif Mehmood,Asif Mahmood,Sialkot,Sialkot,1,1,0,1,100,phone email skeleton+city
+211,752,Hira Hussain,Hira Hussein,Hyderabad,Hyderabad,1,1,0,1,100,phone email skeleton+city
+214,416,Arslan Quraishi,Arslan Qureshi,Gujranwala,Gujranwala,1,1,0,1,100,phone email skeleton+city
+233,660,Tariq Rehman,Tariq Rahman,Sialkot,Sialkot,1,1,0,1,100,phone email skeleton+city
+247,532,Zaynab Farooqui,Zainab Farooqui,Sialkot,Sialkot,1,1,0,1,100,phone email skeleton+city
+297,795,Yusuf Khalil,Yousuf Khalil,Faisalabad,Faisalabad,1,1,0,1,100,phone email skeleton+city
+307,360,Hafsa Rahman,Hafsa Rehman,Peshawar,Peshawar,1,1,0,1,100,phone email skeleton+city
+352,456,Areeba Ahmad,Areeba Ahmed,Faisalabad,Faisalabad,1,1,0,1,100,phone email skeleton+city
+386,687,Aisha Awan,Ayesha Awan,Gujranwala,Gujranwala,1,1,0,1,100,phone email skeleton+city
+425,702,Khadija Hussein,Khadija Hussain,Bahawalpur,Bahawalpur,1,1,0,1,100,phone email skeleton+city
+435,554,Faisal Ahmed,Faisal Ahmad,Islamabad,Islamabad,1,1,0,1,100,phone email skeleton+city
+436,801,Yousaf Quraishi,Yousuf Quraishi,Multan,Multan,1,1,0,1,100,phone email skeleton+city
+444,456,Areeba Ahmad,Areeba Ahmed,Faisalabad,Faisalabad,1,1,0,1,100,phone email skeleton+city
+446,717,Bilaal Warraich,Bilal Warraich,Islamabad,Islamabad,1,1,0,1,100,phone email skeleton+city
+628,648,Mariam Rafiq,Maryam Rafiq,Faisalabad,Faisalabad,1,1,0,1,100,phone email skeleton+city
+11,460,Sadia Ali,Sadia Ali,Hyderabad,Hyderabad,1,0,1,1,90,phone name skeleton+city
+19,720,Danish Farooqui,Danish Farooqui,Faisalabad,Faisalabad,1,0,1,1,90,phone name skeleton+city
+31,364,Ali Hussein,Ali Hussein,Quetta,Quetta,1,0,1,1,90,phone name skeleton+city
+32,334,Rabia Raza,Rabia Raza,Gujranwala,Gujranwala,1,0,1,1,90,phone name skeleton+city
+38,450,Zoya Javed,Zoya Javed,Hyderabad,Hyderabad,1,0,1,1,90,phone name skeleton+city
+54,396,Laiba Akhtar,Laiba Akhtar,Karachi,Karachi,1,0,1,1,90,phone name skeleton+city
+71,387,Rabia Aslam,Rabia Aslam,Rawalpindi,Rawalpindi,0,1,1,1,90,email name skeleton+city
+79,314,Noor Shah,Noor Shah,Multan,Multan,0,1,1,1,90,email name skeleton+city
+81,462,Eman Saleem,Eman Saleem,Sialkot,Sialkot,1,0,1,1,90,phone name skeleton+city
+86,437,Sadia Rafiq,Sadia Rafiq,Gujranwala,Gujranwala,0,1,1,1,90,email name skeleton+city
+88,571,Faisal Ali,Faisal Ali,Islamabad,Islamabad,0,1,1,1,90,email name skeleton+city
+90,734,Danish Gillani,Danish Gillani,Sialkot,Sialkot,1,0,1,1,90,phone name skeleton+city
+105,190,Areeba Mahmood,Areeba Mahmood,Gujranwala,Gujranwala,1,0,1,1,90,phone name skeleton+city
+106,319,Shahid Rafiq,Shahid Rafiq,Gujranwala,Gujranwala,1,0,1,1,90,phone name skeleton+city
+120,438,Kiran Siddiqui,Kiran Siddiqui,Lahore,Lahore,1,0,1,1,90,phone name skeleton+city
+134,548,Rabia Cheema,Rabia Cheema,Multan,Multan,1,0,1,1,90,phone name skeleton+city
+152,332,Shahid Hashmi,Shahid Hashmi,Faisalabad,Faisalabad,1,0,1,1,90,phone name skeleton+city
+179,784,Nadia Sharif,Nadia Sharif,Karachi,Karachi,1,0,1,1,90,phone name skeleton+city
+188,496,Faisal Awan,Faisal Awan,Multan,Multan,0,1,1,1,90,email name skeleton+city
+191,396,Laiba Akhtar,Laiba Akhtar,Karachi,Karachi,1,0,1,1,90,phone name skeleton+city
+203,548,Rabia Cheema,Rabia Cheema,Multan,Multan,1,0,1,1,90,phone name skeleton+city
+205,355,Hafsa Nawaz,Hafsa Nawaz,Multan,Multan,1,0,1,1,90,phone name skeleton+city
+205,662,Hafsa Nawaz,Hafsa Nawaz,Multan,Multan,1,0,1,1,90,phone name skeleton+city
+214,312,Arslan Quraishi,Arslan Quraishi,Gujranwala,Gujranwala,1,0,1,1,90,phone name skeleton+city
+219,548,Rabia Cheema,Rabia Cheema,Multan,Multan,1,0,1,1,90,phone name skeleton+city
+245,442,Naveed Khan,Naveed Khan,Lahore,Lahore,1,0,1,1,90,phone name skeleton+city
+247,454,Zaynab Farooqui,Zaynab Farooqui,Sialkot,Sialkot,0,1,1,1,90,email name skeleton+city
+255,503,Hafsa Ansari,Hafsa Ansari,Rawalpindi,Rawalpindi,1,0,1,1,90,phone name skeleton+city
+269,292,Sana Bhatti,Sana Bhatti,Hyderabad,Hyderabad,1,0,1,1,90,phone name skeleton+city
+282,768,Shazia Tariq,Shazia Tariq,Lahore,Lahore,0,1,1,1,90,email name skeleton+city
+283,734,Danish Gillani,Danish Gillani,Sialkot,Sialkot,1,0,1,1,90,phone name skeleton+city
+301,548,Rabia Cheema,Rabia Cheema,Multan,Multan,1,0,1,1,90,phone name skeleton+city
+318,373,Faisal Warraich,Faisal Warraich,Multan,Multan,1,0,1,1,90,phone name skeleton+city
+318,678,Faisal Warraich,Faisal Warraich,Multan,Multan,1,0,1,1,90,phone name skeleton+city
+322,614,Arslan Ansari,Arslan Ansari,Faisalabad,Faisalabad,1,0,1,1,90,phone name skeleton+city
+328,684,Adnan Gillani,Adnan Gillani,Sialkot,Sialkot,1,0,1,1,90,phone name skeleton+city
+336,549,Hamza Saleem,Hamza Saleem,Multan,Multan,1,0,1,1,90,phone name skeleton+city
+362,505,Naveed Sharif,Naveed Sharif,Islamabad,Islamabad,1,0,1,1,90,phone name skeleton+city
+370,550,Khalid Anwar,Khalid Anwar,Quetta,Quetta,0,1,1,1,90,email name skeleton+city
+373,678,Faisal Warraich,Faisal Warraich,Multan,Multan,1,0,1,1,90,phone name skeleton+city
+387,814,Rabia Aslam,Rabia Aslam,Rawalpindi,Rawalpindi,1,0,1,1,90,phone name skeleton+city
+401,646,Danish Ali,Danish Ali,Lahore,Lahore,1,0,1,1,90,phone name skeleton+city
+420,468,Ali Warraich,Ali Warraich,Peshawar,Peshawar,1,0,1,1,90,phone name skeleton+city
+423,501,Kamran Butt,Kamran Butt,Lahore,Lahore,1,0,1,1,90,phone name skeleton+city
+428,630,Noor Aslam,Noor Aslam,Karachi,Karachi,1,0,1,1,90,phone name skeleton+city
+432,467,Danish Awan,Danish Awan,Hyderabad,Hyderabad,1,0,1,1,90,phone name skeleton+city
+450,452,Zoya Javed,Zoya Javed,Hyderabad,Hyderabad,1,0,1,1,90,phone name skeleton+city
+450,703,Zoya Javed,Zoya Javed,Hyderabad,Hyderabad,1,0,1,1,90,phone name skeleton+city
+513,782,Hafsa Farooqui,Hafsa Farooqui,Faisalabad,Faisalabad,1,0,1,1,90,phone name skeleton+city
+537,605,Saad Javed,Saad Javed,Sialkot,Sialkot,1,0,1,1,90,phone name skeleton+city
+556,804,Tariq Javed,Tariq Javed,Bahawalpur,Bahawalpur,1,0,1,1,90,phone name skeleton+city
+565,792,Hafsa Aslam,Hafsa Aslam,Quetta,Quetta,1,0,1,1,90,phone name skeleton+city
+571,775,Faisal Ali,Faisal Ali,Islamabad,Islamabad,0,1,1,1,90,email name skeleton+city
+576,720,Danish Farooqui,Danish Farooqui,Faisalabad,Faisalabad,0,1,1,1,90,email name skeleton+city
+581,624,Saad Hashmi,Saad Hashmi,Peshawar,Peshawar,1,0,1,1,90,phone name skeleton+city
+602,712,Amna Nawaz,Amna Nawaz,Faisalabad,Faisalabad,1,0,1,1,90,phone name skeleton+city
+611,702,Khadija Hussain,Khadija Hussain,Bahawalpur,Bahawalpur,0,1,1,1,90,email name skeleton+city
+664,779,Khalid Rahman,Khalid Rahman,Multan,Multan,0,1,1,1,90,email name skeleton+city
+701,739,Mahnoor Butt,Mahnoor Butt,Rawalpindi,Rawalpindi,1,0,1,1,90,phone name skeleton+city
+787,793,Hira Butt,Hira Butt,Rawalpindi,Rawalpindi,1,0,1,1,90,phone name skeleton+city
+41,119,Fatima Javed,Fatimah Javed,Quetta,Quetta,1,1,0,0,80,phone email
+159,770,Fatimah Nawaz,Fatima Nawaz,Sialkot,Sialkot,1,1,0,0,80,phone email
+561,770,Fatimah Nawaz,Fatima Nawaz,Sialkot,Sialkot,1,1,0,0,80,phone email
+48,545,Shazia Warraich,Shazia Warraich,Islamabad,Lahore,0,1,1,0,70,email name
+31,575,Ali Hussein,Ali Husain,Quetta,Quetta,1,0,0,1,60,phone skeleton+city
+56,534,Danish Chaudhry,Danish Chaudhary,Islamabad,Islamabad,1,0,0,1,60,phone skeleton+city
+67,760,Asif Husain,Asif Hussain,Gujranwala,Gujranwala,1,0,0,1,60,phone skeleton+city
+75,105,Areeba Mehmood,Areeba Mahmood,Gujranwala,Gujranwala,1,0,0,1,60,phone skeleton+city
+83,153,Yousuf Siddiqi,Yusuf Siddiqui,Multan,Multan,1,0,0,1,60,phone skeleton+city
+112,357,Laiba Ahmad,Laiba Ahmed,Bahawalpur,Bahawalpur,0,1,0,1,60,email skeleton+city
+116,638,Zainab Rahman,Zaynab Rehman,Quetta,Quetta,1,0,0,1,60,phone skeleton+city
+123,539,Mehwish Ahmad,Mehwish Ahmed,Rawalpindi,Rawalpindi,1,0,0,1,60,phone skeleton+city
+177,552,Ahmad Bhatti,Ahmed Bhatti,Bahawalpur,Bahawalpur,1,0,0,1,60,phone skeleton+city
+240,299,Waqas Siddiqi,Waqas Siddiqui,Gujranwala,Gujranwala,0,1,0,1,60,email skeleton+city
+276,615,Muhammad Hussain,Mohammed Hussein,Hyderabad,Hyderabad,1,0,0,1,60,phone skeleton+city
+312,416,Arslan Quraishi,Arslan Qureshi,Gujranwala,Gujranwala,1,0,0,1,60,phone skeleton+city
+364,575,Ali Hussein,Ali Husain,Quetta,Quetta,1,0,0,1,60,phone skeleton+city
+364,742,Ali Hussein,Ali Hussain,Quetta,Quetta,1,0,0,1,60,phone skeleton+city
+425,611,Khadija Hussein,Khadija Hussain,Bahawalpur,Bahawalpur,0,1,0,1,60,email skeleton+city
+454,532,Zaynab Farooqui,Zainab Farooqui,Sialkot,Sialkot,0,1,0,1,60,email skeleton+city
+474,749,Usman Husain,Usman Hussain,Sialkot,Sialkot,1,0,0,1,60,phone skeleton+city
+563,610,Ibraheem Khalil,Ibrahim Khalil,Quetta,Quetta,0,1,0,1,60,email skeleton+city
+567,654,Omar Mehmood,Omar Mahmood,Gujranwala,Gujranwala,1,0,0,1,60,phone skeleton+city
+575,742,Ali Husain,Ali Hussain,Quetta,Quetta,1,0,0,1,60,phone skeleton+city
+647,746,Maryam Anwar,Mariam Anwar,Rawalpindi,Rawalpindi,0,1,0,1,60,email skeleton+city
+776,803,Eman Rahman,Eman Rehman,Hyderabad,Hyderabad,1,0,0,1,60,phone skeleton+city

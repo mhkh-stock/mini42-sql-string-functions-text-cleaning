@@ -1,0 +1,816 @@
+customer_id,name_raw,len_raw,name_trimmed,name_collapsed,name_upper_key,name_lower_key,had_edge_spaces,had_double_space,was_all_upper,was_all_lower
+1,Faisal Javed,12,Faisal Javed,Faisal Javed,FAISAL JAVED,faisal javed,0,0,0,0
+2,  Iqra   Ansari ,16,Iqra   Ansari,Iqra Ansari,IQRA   ANSARI,iqra   ansari,1,1,0,0
+3,"Qureshi, Bilal",14,"Qureshi, Bilal","Qureshi, Bilal","QURESHI, BILAL","qureshi, bilal",0,0,0,0
+4,FATIMA CHEEMA,13,FATIMA CHEEMA,FATIMA CHEEMA,FATIMA CHEEMA,fatima cheema,0,0,1,0
+5,hira javed,10,hira javed,hira javed,HIRA JAVED,hira javed,0,0,0,1
+6,naveed farooqui,15,naveed farooqui,naveed farooqui,NAVEED FAROOQUI,naveed farooqui,0,0,0,1
+7,Arslan Shah,11,Arslan Shah,Arslan Shah,ARSLAN SHAH,arslan shah,0,0,0,0
+8,SADIA CHAUDHRY,14,SADIA CHAUDHRY,SADIA CHAUDHRY,SADIA CHAUDHRY,sadia chaudhry,0,0,1,0
+9,,0,,,,,0,0,0,0
+10,Ali Ahmed,9,Ali Ahmed,Ali Ahmed,ALI AHMED,ali ahmed,0,0,0,0
+11,Sadia Ali,9,Sadia Ali,Sadia Ali,SADIA ALI,sadia ali,0,0,0,0
+12,ayesha tariq,12,ayesha tariq,ayesha tariq,AYESHA TARIQ,ayesha tariq,0,0,0,1
+13,Areeba Ahmed,12,Areeba Ahmed,Areeba Ahmed,AREEBA AHMED,areeba ahmed,0,0,0,0
+14,"Farooqui, Tariq",15,"Farooqui, Tariq","Farooqui, Tariq","FAROOQUI, TARIQ","farooqui, tariq",0,0,0,0
+15,Waqas Warraich,14,Waqas Warraich,Waqas Warraich,WAQAS WARRAICH,waqas warraich,0,0,0,0
+16,KHADIJA GILLANI,15,KHADIJA GILLANI,KHADIJA GILLANI,KHADIJA GILLANI,khadija gillani,0,0,1,0
+17,Miss Sana Iqbal,15,Miss Sana Iqbal,Miss Sana Iqbal,MISS SANA IQBAL,miss sana iqbal,0,0,0,0
+18,Noor Anwar,10,Noor Anwar,Noor Anwar,NOOR ANWAR,noor anwar,0,0,0,0
+19,  Danish   Farooqui ,20,Danish   Farooqui,Danish Farooqui,DANISH   FAROOQUI,danish   farooqui,1,1,0,0
+20,zain khalil,11,zain khalil,zain khalil,ZAIN KHALIL,zain khalil,0,0,0,1
+21,Hafsa Siddiqi,13,Hafsa Siddiqi,Hafsa Siddiqi,HAFSA SIDDIQI,hafsa siddiqi,0,0,0,0
+22,  Imran   Rahman ,17,Imran   Rahman,Imran Rahman,IMRAN   RAHMAN,imran   rahman,1,1,0,0
+23,Kiran Gillani,13,Kiran Gillani,Kiran Gillani,KIRAN GILLANI,kiran gillani,0,0,0,0
+24,IMRAN SHARIF,12,IMRAN SHARIF,IMRAN SHARIF,IMRAN SHARIF,imran sharif,0,0,1,0
+25,FARAH JAVED,11,FARAH JAVED,FARAH JAVED,FARAH JAVED,farah javed,0,0,1,0
+26,Usman Khan,10,Usman Khan,Usman Khan,USMAN KHAN,usman khan,0,0,0,0
+27,Anum Bhatti,11,Anum Bhatti,Anum Bhatti,ANUM BHATTI,anum bhatti,0,0,0,0
+28,Shahid Akhtar,13,Shahid Akhtar,Shahid Akhtar,SHAHID AKHTAR,shahid akhtar,0,0,0,0
+29,MAHNOOR AHMED,13,MAHNOOR AHMED,MAHNOOR AHMED,MAHNOOR AHMED,mahnoor ahmed,0,0,1,0
+30,  Zain   Malik ,15,Zain   Malik,Zain Malik,ZAIN   MALIK,zain   malik,1,1,0,0
+31,ali hussein,11,ali hussein,ali hussein,ALI HUSSEIN,ali hussein,0,0,0,1
+32,Rabia Raza,10,Rabia Raza,Rabia Raza,RABIA RAZA,rabia raza,0,0,0,0
+33,noor warraich,13,noor warraich,noor warraich,NOOR WARRAICH,noor warraich,0,0,0,1
+34,eman cheema,11,eman cheema,eman cheema,EMAN CHEEMA,eman cheema,0,0,0,1
+35,imran hashmi,12,imran hashmi,imran hashmi,IMRAN HASHMI,imran hashmi,0,0,0,1
+36,Sajid Mahmood,13,Sajid Mahmood,Sajid Mahmood,SAJID MAHMOOD,sajid mahmood,0,0,0,0
+37,talha malik,11,talha malik,talha malik,TALHA MALIK,talha malik,0,0,0,1
+38,Zoya Javed,10,Zoya Javed,Zoya Javed,ZOYA JAVED,zoya javed,0,0,0,0
+39,Tariq Anwar,11,Tariq Anwar,Tariq Anwar,TARIQ ANWAR,tariq anwar,0,0,0,0
+40,Ali Aziz,8,Ali Aziz,Ali Aziz,ALI AZIZ,ali aziz,0,0,0,0
+41,FATIMA JAVED,12,FATIMA JAVED,FATIMA JAVED,FATIMA JAVED,fatima javed,0,0,1,0
+42,Khalid Warraich,15,Khalid Warraich,Khalid Warraich,KHALID WARRAICH,khalid warraich,0,0,0,0
+43,AMINA HASHMI,12,AMINA HASHMI,AMINA HASHMI,AMINA HASHMI,amina hashmi,0,0,1,0
+44,Dr. Faisal Akhtar,17,Dr. Faisal Akhtar,Dr. Faisal Akhtar,DR. FAISAL AKHTAR,dr. faisal akhtar,0,0,0,0
+45,areeba ahmed,12,areeba ahmed,areeba ahmed,AREEBA AHMED,areeba ahmed,0,0,0,1
+46,Amna Butt,9,Amna Butt,Amna Butt,AMNA BUTT,amna butt,0,0,0,0
+47,Omar Ansari,11,Omar Ansari,Omar Ansari,OMAR ANSARI,omar ansari,0,0,0,0
+48,Shazia Warraich,15,Shazia Warraich,Shazia Warraich,SHAZIA WARRAICH,shazia warraich,0,0,0,0
+49,talha bhatti,12,talha bhatti,talha bhatti,TALHA BHATTI,talha bhatti,0,0,0,1
+50,yusuf qureshi,13,yusuf qureshi,yusuf qureshi,YUSUF QURESHI,yusuf qureshi,0,0,0,1
+51,  Tariq   Warraich ,19,Tariq   Warraich,Tariq Warraich,TARIQ   WARRAICH,tariq   warraich,1,1,0,0
+52,Hafsa Aslam,11,Hafsa Aslam,Hafsa Aslam,HAFSA ASLAM,hafsa aslam,0,0,0,0
+53,Ayesha Raza,11,Ayesha Raza,Ayesha Raza,AYESHA RAZA,ayesha raza,0,0,0,0
+54,Laiba Akhtar,12,Laiba Akhtar,Laiba Akhtar,LAIBA AKHTAR,laiba akhtar,0,0,0,0
+55,Areeba Hussain,14,Areeba Hussain,Areeba Hussain,AREEBA HUSSAIN,areeba hussain,0,0,0,0
+56,Danish Chaudhry,15,Danish Chaudhry,Danish Chaudhry,DANISH CHAUDHRY,danish chaudhry,0,0,0,0
+57,HASSAN JAVED,12,HASSAN JAVED,HASSAN JAVED,HASSAN JAVED,hassan javed,0,0,1,0
+58,  Yusuf   Qureshi ,18,Yusuf   Qureshi,Yusuf Qureshi,YUSUF   QURESHI,yusuf   qureshi,1,1,0,0
+59,Ali Butt,8,Ali Butt,Ali Butt,ALI BUTT,ali butt,0,0,0,0
+60,Mehwish Mehmood,15,Mehwish Mehmood,Mehwish Mehmood,MEHWISH MEHMOOD,mehwish mehmood,0,0,0,0
+61,FARAH AHMED,11,FARAH AHMED,FARAH AHMED,FARAH AHMED,farah ahmed,0,0,1,0
+62,Usman Ali,9,Usman Ali,Usman Ali,USMAN ALI,usman ali,0,0,0,0
+63,Muhammad Farooqui,17,Muhammad Farooqui,Muhammad Farooqui,MUHAMMAD FAROOQUI,muhammad farooqui,0,0,0,0
+64,IBRAHIM GILLANI,15,IBRAHIM GILLANI,IBRAHIM GILLANI,IBRAHIM GILLANI,ibrahim gillani,0,0,1,0
+65,  Eman   Rafiq ,15,Eman   Rafiq,Eman Rafiq,EMAN   RAFIQ,eman   rafiq,1,1,0,0
+66,arslan ahmed,12,arslan ahmed,arslan ahmed,ARSLAN AHMED,arslan ahmed,0,0,0,1
+67,Asif Husain,11,Asif Husain,Asif Husain,ASIF HUSAIN,asif husain,0,0,0,0
+68,Zain Ali,8,Zain Ali,Zain Ali,ZAIN ALI,zain ali,0,0,0,0
+69,Arslan  Warraich,16,Arslan  Warraich,Arslan Warraich,ARSLAN  WARRAICH,arslan  warraich,0,1,0,0
+70,Muhammad Khalil,15,Muhammad Khalil,Muhammad Khalil,MUHAMMAD KHALIL,muhammad khalil,0,0,0,0
+71,rabia aslam,11,rabia aslam,rabia aslam,RABIA ASLAM,rabia aslam,0,0,0,1
+72,Farah Hashmi,12,Farah Hashmi,Farah Hashmi,FARAH HASHMI,farah hashmi,0,0,0,0
+73,Hafsa Farooqui,14,Hafsa Farooqui,Hafsa Farooqui,HAFSA FAROOQUI,hafsa farooqui,0,0,0,0
+74,Sadia  Bhatti,13,Sadia  Bhatti,Sadia Bhatti,SADIA  BHATTI,sadia  bhatti,0,1,0,0
+75,Areeba Mehmood,14,Areeba Mehmood,Areeba Mehmood,AREEBA MEHMOOD,areeba mehmood,0,0,0,0
+76,Muhammad Nawaz,14,Muhammad Nawaz,Muhammad Nawaz,MUHAMMAD NAWAZ,muhammad nawaz,0,0,0,0
+77,Hamza Nawaz,11,Hamza Nawaz,Hamza Nawaz,HAMZA NAWAZ,hamza nawaz,0,0,0,0
+78,waqas siddiqi,13,waqas siddiqi,waqas siddiqi,WAQAS SIDDIQI,waqas siddiqi,0,0,0,1
+79,Noor Shah,9,Noor Shah,Noor Shah,NOOR SHAH,noor shah,0,0,0,0
+80,OMAR RAHMAN,11,OMAR RAHMAN,OMAR RAHMAN,OMAR RAHMAN,omar rahman,0,0,1,0
+81,Eman Saleem,11,Eman Saleem,Eman Saleem,EMAN SALEEM,eman saleem,0,0,0,0
+82,Rizwan Ansari,13,Rizwan Ansari,Rizwan Ansari,RIZWAN ANSARI,rizwan ansari,0,0,0,0
+83,Yousuf Siddiqi,14,Yousuf Siddiqi,Yousuf Siddiqi,YOUSUF SIDDIQI,yousuf siddiqi,0,0,0,0
+84,  Khalid   Ali ,15,Khalid   Ali,Khalid Ali,KHALID   ALI,khalid   ali,1,1,0,0
+85,Rabia  Gillani,14,Rabia  Gillani,Rabia Gillani,RABIA  GILLANI,rabia  gillani,0,1,0,0
+86,Sadia Rafiq,11,Sadia Rafiq,Sadia Rafiq,SADIA RAFIQ,sadia rafiq,0,0,0,0
+87,AREEBA JAVED,12,AREEBA JAVED,AREEBA JAVED,AREEBA JAVED,areeba javed,0,0,1,0
+88,FAISAL ALI,10,FAISAL ALI,FAISAL ALI,FAISAL ALI,faisal ali,0,0,1,0
+89,Imran Aziz,10,Imran Aziz,Imran Aziz,IMRAN AZIZ,imran aziz,0,0,0,0
+90,  Danish   Gillani ,19,Danish   Gillani,Danish Gillani,DANISH   GILLANI,danish   gillani,1,1,0,0
+91,Naveed Qureshi,14,Naveed Qureshi,Naveed Qureshi,NAVEED QURESHI,naveed qureshi,0,0,0,0
+92,MAHNOOR ANWAR,13,MAHNOOR ANWAR,MAHNOOR ANWAR,MAHNOOR ANWAR,mahnoor anwar,0,0,1,0
+93,SADIA TARIQ,11,SADIA TARIQ,SADIA TARIQ,SADIA TARIQ,sadia tariq,0,0,1,0
+94,Khadija Chaudhry,16,Khadija Chaudhry,Khadija Chaudhry,KHADIJA CHAUDHRY,khadija chaudhry,0,0,0,0
+95,Ayesha Hashmi,13,Ayesha Hashmi,Ayesha Hashmi,AYESHA HASHMI,ayesha hashmi,0,0,0,0
+96,HAFSA ANSARI,12,HAFSA ANSARI,HAFSA ANSARI,HAFSA ANSARI,hafsa ansari,0,0,1,0
+97,Anum Khalil,11,Anum Khalil,Anum Khalil,ANUM KHALIL,anum khalil,0,0,0,0
+98,Shazia Shah,11,Shazia Shah,Shazia Shah,SHAZIA SHAH,shazia shah,0,0,0,0
+99,  Ahmed   Rahman ,17,Ahmed   Rahman,Ahmed Rahman,AHMED   RAHMAN,ahmed   rahman,1,1,0,0
+100,Mahnoor Saleem,14,Mahnoor Saleem,Mahnoor Saleem,MAHNOOR SALEEM,mahnoor saleem,0,0,0,0
+101,Mrs. Zain Malik,15,Mrs. Zain Malik,Mrs. Zain Malik,MRS. ZAIN MALIK,mrs. zain malik,0,0,0,0
+102,Talha Nawaz,11,Talha Nawaz,Talha Nawaz,TALHA NAWAZ,talha nawaz,0,0,0,0
+103,AMNA GILLANI,12,AMNA GILLANI,AMNA GILLANI,AMNA GILLANI,amna gillani,0,0,1,0
+104,Sana Aziz,9,Sana Aziz,Sana Aziz,SANA AZIZ,sana aziz,0,0,0,0
+105,Areeba Mahmood,14,Areeba Mahmood,Areeba Mahmood,AREEBA MAHMOOD,areeba mahmood,0,0,0,0
+106,SHAHID RAFIQ,12,SHAHID RAFIQ,SHAHID RAFIQ,SHAHID RAFIQ,shahid rafiq,0,0,1,0
+107,Ayesha Ali,10,Ayesha Ali,Ayesha Ali,AYESHA ALI,ayesha ali,0,0,0,0
+108,abdullah mehmood,16,abdullah mehmood,abdullah mehmood,ABDULLAH MEHMOOD,abdullah mehmood,0,0,0,1
+109,talha ansari,12,talha ansari,talha ansari,TALHA ANSARI,talha ansari,0,0,0,1
+110,,0,,,,,0,0,0,0
+111,Ayesha Ansari,13,Ayesha Ansari,Ayesha Ansari,AYESHA ANSARI,ayesha ansari,0,0,0,0
+112,Miss Laiba Ahmad,16,Miss Laiba Ahmad,Miss Laiba Ahmad,MISS LAIBA AHMAD,miss laiba ahmad,0,0,0,0
+113,Farah Javed,11,Farah Javed,Farah Javed,FARAH JAVED,farah javed,0,0,0,0
+114,Eman Siddiqui,13,Eman Siddiqui,Eman Siddiqui,EMAN SIDDIQUI,eman siddiqui,0,0,0,0
+115,Asif Iqbal,10,Asif Iqbal,Asif Iqbal,ASIF IQBAL,asif iqbal,0,0,0,0
+116,zainab rahman,13,zainab rahman,zainab rahman,ZAINAB RAHMAN,zainab rahman,0,0,0,1
+117,MAHNOOR HASHMI,14,MAHNOOR HASHMI,MAHNOOR HASHMI,MAHNOOR HASHMI,mahnoor hashmi,0,0,1,0
+118,omar warraich,13,omar warraich,omar warraich,OMAR WARRAICH,omar warraich,0,0,0,1
+119,Mrs. Fatimah Javed,18,Mrs. Fatimah Javed,Mrs. Fatimah Javed,MRS. FATIMAH JAVED,mrs. fatimah javed,0,0,0,0
+120,Kiran Siddiqui,14,Kiran Siddiqui,Kiran Siddiqui,KIRAN SIDDIQUI,kiran siddiqui,0,0,0,0
+121,Faisal Qureshi,14,Faisal Qureshi,Faisal Qureshi,FAISAL QURESHI,faisal qureshi,0,0,0,0
+122,  Ahmad   Javed ,16,Ahmad   Javed,Ahmad Javed,AHMAD   JAVED,ahmad   javed,1,1,0,0
+123,mehwish ahmad,13,mehwish ahmad,mehwish ahmad,MEHWISH AHMAD,mehwish ahmad,0,0,0,1
+124,FARAH KHALIL,12,FARAH KHALIL,FARAH KHALIL,FARAH KHALIL,farah khalil,0,0,1,0
+125,Ibrahim Qureshi,15,Ibrahim Qureshi,Ibrahim Qureshi,IBRAHIM QURESHI,ibrahim qureshi,0,0,0,0
+126,haris sheikh,12,haris sheikh,haris sheikh,HARIS SHEIKH,haris sheikh,0,0,0,1
+127,Hamza Saleem,12,Hamza Saleem,Hamza Saleem,HAMZA SALEEM,hamza saleem,0,0,0,0
+128,Zainab Warraich,15,Zainab Warraich,Zainab Warraich,ZAINAB WARRAICH,zainab warraich,0,0,0,0
+129,MAHNOOR SALEEM,14,MAHNOOR SALEEM,MAHNOOR SALEEM,MAHNOOR SALEEM,mahnoor saleem,0,0,1,0
+130,Shazia Shah,11,Shazia Shah,Shazia Shah,SHAZIA SHAH,shazia shah,0,0,0,0
+131,Sajid Sharif,12,Sajid Sharif,Sajid Sharif,SAJID SHARIF,sajid sharif,0,0,0,0
+132,Ayesha Bhatti,13,Ayesha Bhatti,Ayesha Bhatti,AYESHA BHATTI,ayesha bhatti,0,0,0,0
+133,Laiba Qureshi,13,Laiba Qureshi,Laiba Qureshi,LAIBA QURESHI,laiba qureshi,0,0,0,0
+134,rabia cheema,12,rabia cheema,rabia cheema,RABIA CHEEMA,rabia cheema,0,0,0,1
+135,  Omar   Chaudhry ,18,Omar   Chaudhry,Omar Chaudhry,OMAR   CHAUDHRY,omar   chaudhry,1,1,0,0
+136,  Fatima   Ahmed ,17,Fatima   Ahmed,Fatima Ahmed,FATIMA   AHMED,fatima   ahmed,1,1,0,0
+137,  Iqra   Hussain ,17,Iqra   Hussain,Iqra Hussain,IQRA   HUSSAIN,iqra   hussain,1,1,0,0
+138,arslan mehmood,14,arslan mehmood,arslan mehmood,ARSLAN MEHMOOD,arslan mehmood,0,0,0,1
+139,Hamza Hashmi,12,Hamza Hashmi,Hamza Hashmi,HAMZA HASHMI,hamza hashmi,0,0,0,0
+140,Sajid Warraich,14,Sajid Warraich,Sajid Warraich,SAJID WARRAICH,sajid warraich,0,0,0,0
+141,Tariq Gillani,13,Tariq Gillani,Tariq Gillani,TARIQ GILLANI,tariq gillani,0,0,0,0
+142,Ibrahim Hussain,15,Ibrahim Hussain,Ibrahim Hussain,IBRAHIM HUSSAIN,ibrahim hussain,0,0,0,0
+143,Rizwan Gillani,14,Rizwan Gillani,Rizwan Gillani,RIZWAN GILLANI,rizwan gillani,0,0,0,0
+144,Waqas Hussain,13,Waqas Hussain,Waqas Hussain,WAQAS HUSSAIN,waqas hussain,0,0,0,0
+145,Eman Sheikh,11,Eman Sheikh,Eman Sheikh,EMAN SHEIKH,eman sheikh,0,0,0,0
+146,Ayesha Rafiq,12,Ayesha Rafiq,Ayesha Rafiq,AYESHA RAFIQ,ayesha rafiq,0,0,0,0
+147,ABDULLAH IQBAL,14,ABDULLAH IQBAL,ABDULLAH IQBAL,ABDULLAH IQBAL,abdullah iqbal,0,0,1,0
+148,Tariq Warraich,14,Tariq Warraich,Tariq Warraich,TARIQ WARRAICH,tariq warraich,0,0,0,0
+149,Yusuf Javed,11,Yusuf Javed,Yusuf Javed,YUSUF JAVED,yusuf javed,0,0,0,0
+150,FATIMA ALI,10,FATIMA ALI,FATIMA ALI,FATIMA ALI,fatima ali,0,0,1,0
+151,Hafsa Aslam,11,Hafsa Aslam,Hafsa Aslam,HAFSA ASLAM,hafsa aslam,0,0,0,0
+152,shahid hashmi,13,shahid hashmi,shahid hashmi,SHAHID HASHMI,shahid hashmi,0,0,0,1
+153,Yusuf Siddiqui,14,Yusuf Siddiqui,Yusuf Siddiqui,YUSUF SIDDIQUI,yusuf siddiqui,0,0,0,0
+154,MAHNOOR SHEIKH,14,MAHNOOR SHEIKH,MAHNOOR SHEIKH,MAHNOOR SHEIKH,mahnoor sheikh,0,0,1,0
+155,Bilal Bhatti,12,Bilal Bhatti,Bilal Bhatti,BILAL BHATTI,bilal bhatti,0,0,0,0
+156,Kiran Chaudhry,14,Kiran Chaudhry,Kiran Chaudhry,KIRAN CHAUDHRY,kiran chaudhry,0,0,0,0
+157,  Hafsa   Javed ,16,Hafsa   Javed,Hafsa Javed,HAFSA   JAVED,hafsa   javed,1,1,0,0
+158,zain raza,9,zain raza,zain raza,ZAIN RAZA,zain raza,0,0,0,1
+159,  Fatimah   Nawaz ,18,Fatimah   Nawaz,Fatimah Nawaz,FATIMAH   NAWAZ,fatimah   nawaz,1,1,0,0
+160,AMINA SIDDIQUI,14,AMINA SIDDIQUI,AMINA SIDDIQUI,AMINA SIDDIQUI,amina siddiqui,0,0,1,0
+161,muhammad tariq,14,muhammad tariq,muhammad tariq,MUHAMMAD TARIQ,muhammad tariq,0,0,0,1
+162,  Iqra   Ahmed ,15,Iqra   Ahmed,Iqra Ahmed,IQRA   AHMED,iqra   ahmed,1,1,0,0
+163,  Nasir   Gillani ,18,Nasir   Gillani,Nasir Gillani,NASIR   GILLANI,nasir   gillani,1,1,0,0
+164,KAMRAN AZIZ,11,KAMRAN AZIZ,KAMRAN AZIZ,KAMRAN AZIZ,kamran aziz,0,0,1,0
+165,Rabia Aslam,11,Rabia Aslam,Rabia Aslam,RABIA ASLAM,rabia aslam,0,0,0,0
+166,Arslan Ansari,13,Arslan Ansari,Arslan Ansari,ARSLAN ANSARI,arslan ansari,0,0,0,0
+167,Mahnoor Shah,12,Mahnoor Shah,Mahnoor Shah,MAHNOOR SHAH,mahnoor shah,0,0,0,0
+168,KHADIJA MALIK,13,KHADIJA MALIK,KHADIJA MALIK,KHADIJA MALIK,khadija malik,0,0,1,0
+169,SAJID SIDDIQUI,14,SAJID SIDDIQUI,SAJID SIDDIQUI,SAJID SIDDIQUI,sajid siddiqui,0,0,1,0
+170,talha aziz,10,talha aziz,talha aziz,TALHA AZIZ,talha aziz,0,0,0,1
+171,KHADIJA MALIK,13,KHADIJA MALIK,KHADIJA MALIK,KHADIJA MALIK,khadija malik,0,0,1,0
+172,Anum Warraich,13,Anum Warraich,Anum Warraich,ANUM WARRAICH,anum warraich,0,0,0,0
+173,Shahid Rafiq,12,Shahid Rafiq,Shahid Rafiq,SHAHID RAFIQ,shahid rafiq,0,0,0,0
+174,Eman Malik,10,Eman Malik,Eman Malik,EMAN MALIK,eman malik,0,0,0,0
+175,NASIR AKHTAR,12,NASIR AKHTAR,NASIR AKHTAR,NASIR AKHTAR,nasir akhtar,0,0,1,0
+176,  Anum   Shah ,14,Anum   Shah,Anum Shah,ANUM   SHAH,anum   shah,1,1,0,0
+177,ahmad bhatti,12,ahmad bhatti,ahmad bhatti,AHMAD BHATTI,ahmad bhatti,0,0,0,1
+178,AMNA JAVED,10,AMNA JAVED,AMNA JAVED,AMNA JAVED,amna javed,0,0,1,0
+179,NADIA SHARIF,12,NADIA SHARIF,NADIA SHARIF,NADIA SHARIF,nadia sharif,0,0,1,0
+180,ASIF MEHMOOD,12,ASIF MEHMOOD,ASIF MEHMOOD,ASIF MEHMOOD,asif mehmood,0,0,1,0
+181,Khalid Raza,11,Khalid Raza,Khalid Raza,KHALID RAZA,khalid raza,0,0,0,0
+182,"Rafiq, Aisha",12,"Rafiq, Aisha","Rafiq, Aisha","RAFIQ, AISHA","rafiq, aisha",0,0,0,0
+183,Abdullah Sharif,15,Abdullah Sharif,Abdullah Sharif,ABDULLAH SHARIF,abdullah sharif,0,0,0,0
+184,Usman Awan,10,Usman Awan,Usman Awan,USMAN AWAN,usman awan,0,0,0,0
+185,Omar Ahmed,10,Omar Ahmed,Omar Ahmed,OMAR AHMED,omar ahmed,0,0,0,0
+186,mehwish ahmed,13,mehwish ahmed,mehwish ahmed,MEHWISH AHMED,mehwish ahmed,0,0,0,1
+187,Mahnoor Sheikh,14,Mahnoor Sheikh,Mahnoor Sheikh,MAHNOOR SHEIKH,mahnoor sheikh,0,0,0,0
+188,Faisal Awan,11,Faisal Awan,Faisal Awan,FAISAL AWAN,faisal awan,0,0,0,0
+189,Abdullah Nawaz,14,Abdullah Nawaz,Abdullah Nawaz,ABDULLAH NAWAZ,abdullah nawaz,0,0,0,0
+190,Areeba Mahmood,14,Areeba Mahmood,Areeba Mahmood,AREEBA MAHMOOD,areeba mahmood,0,0,0,0
+191,Laiba Akhtar,12,Laiba Akhtar,Laiba Akhtar,LAIBA AKHTAR,laiba akhtar,0,0,0,0
+192,Mehwish  Farooqui,17,Mehwish  Farooqui,Mehwish Farooqui,MEHWISH  FAROOQUI,mehwish  farooqui,0,1,0,0
+193,OMAR SHEIKH,11,OMAR SHEIKH,OMAR SHEIKH,OMAR SHEIKH,omar sheikh,0,0,1,0
+194,HAFSA MALIK,11,HAFSA MALIK,HAFSA MALIK,HAFSA MALIK,hafsa malik,0,0,1,0
+195,haris hussain,13,haris hussain,haris hussain,HARIS HUSSAIN,haris hussain,0,0,0,1
+196,usman aslam,11,usman aslam,usman aslam,USMAN ASLAM,usman aslam,0,0,0,1
+197,Saad Shah,9,Saad Shah,Saad Shah,SAAD SHAH,saad shah,0,0,0,0
+198,Sadia Chaudhry,14,Sadia Chaudhry,Sadia Chaudhry,SADIA CHAUDHRY,sadia chaudhry,0,0,0,0
+199,Muhammad Butt,13,Muhammad Butt,Muhammad Butt,MUHAMMAD BUTT,muhammad butt,0,0,0,0
+200,Mrs. Muhammad Sharif,20,Mrs. Muhammad Sharif,Mrs. Muhammad Sharif,MRS. MUHAMMAD SHARIF,mrs. muhammad sharif,0,0,0,0
+201,HAFSA SIDDIQUI,14,HAFSA SIDDIQUI,HAFSA SIDDIQUI,HAFSA SIDDIQUI,hafsa siddiqui,0,0,1,0
+202,HIRA ANSARI,11,HIRA ANSARI,HIRA ANSARI,HIRA ANSARI,hira ansari,0,0,1,0
+203,Rabia Cheema,12,Rabia Cheema,Rabia Cheema,RABIA CHEEMA,rabia cheema,0,0,0,0
+204,Amina Siddiqui,14,Amina Siddiqui,Amina Siddiqui,AMINA SIDDIQUI,amina siddiqui,0,0,0,0
+205,HAFSA NAWAZ,11,HAFSA NAWAZ,HAFSA NAWAZ,HAFSA NAWAZ,hafsa nawaz,0,0,1,0
+206,YUSUF MEHMOOD,13,YUSUF MEHMOOD,YUSUF MEHMOOD,YUSUF MEHMOOD,yusuf mehmood,0,0,1,0
+207,Arslan Ahmed,12,Arslan Ahmed,Arslan Ahmed,ARSLAN AHMED,arslan ahmed,0,0,0,0
+208,WAQAS SALEEM,12,WAQAS SALEEM,WAQAS SALEEM,WAQAS SALEEM,waqas saleem,0,0,1,0
+209,"Javed, Talha",12,"Javed, Talha","Javed, Talha","JAVED, TALHA","javed, talha",0,0,0,0
+210,  Hafsa   Rahman ,17,Hafsa   Rahman,Hafsa Rahman,HAFSA   RAHMAN,hafsa   rahman,1,1,0,0
+211,Hira Hussain,12,Hira Hussain,Hira Hussain,HIRA HUSSAIN,hira hussain,0,0,0,0
+212,Mr. Hafsa Tariq,15,Mr. Hafsa Tariq,Mr. Hafsa Tariq,MR. HAFSA TARIQ,mr. hafsa tariq,0,0,0,0
+213,Eman Warraich,13,Eman Warraich,Eman Warraich,EMAN WARRAICH,eman warraich,0,0,0,0
+214,arslan quraishi,15,arslan quraishi,arslan quraishi,ARSLAN QURAISHI,arslan quraishi,0,0,0,1
+215,Asif Butt,9,Asif Butt,Asif Butt,ASIF BUTT,asif butt,0,0,0,0
+216,Asif Qureshi,12,Asif Qureshi,Asif Qureshi,ASIF QURESHI,asif qureshi,0,0,0,0
+217,Amina  Mehmood,14,Amina  Mehmood,Amina Mehmood,AMINA  MEHMOOD,amina  mehmood,0,1,0,0
+218,Dr. Kiran Sharif,16,Dr. Kiran Sharif,Dr. Kiran Sharif,DR. KIRAN SHARIF,dr. kiran sharif,0,0,0,0
+219,RABIA CHEEMA,12,RABIA CHEEMA,RABIA CHEEMA,RABIA CHEEMA,rabia cheema,0,0,1,0
+220,RABIA ALI,9,RABIA ALI,RABIA ALI,RABIA ALI,rabia ali,0,0,1,0
+221,  Naveed   Tariq ,17,Naveed   Tariq,Naveed Tariq,NAVEED   TARIQ,naveed   tariq,1,1,0,0
+222,Khadija Tariq,13,Khadija Tariq,Khadija Tariq,KHADIJA TARIQ,khadija tariq,0,0,0,0
+223,USMAN MALIK,11,USMAN MALIK,USMAN MALIK,USMAN MALIK,usman malik,0,0,1,0
+224,asif bhatti,11,asif bhatti,asif bhatti,ASIF BHATTI,asif bhatti,0,0,0,1
+225,Sadia Nawaz,11,Sadia Nawaz,Sadia Nawaz,SADIA NAWAZ,sadia nawaz,0,0,0,0
+226,Dr. Bilal Sheikh,16,Dr. Bilal Sheikh,Dr. Bilal Sheikh,DR. BILAL SHEIKH,dr. bilal sheikh,0,0,0,0
+227,Sadia Ali,9,Sadia Ali,Sadia Ali,SADIA ALI,sadia ali,0,0,0,0
+228,Sajid Hashmi,12,Sajid Hashmi,Sajid Hashmi,SAJID HASHMI,sajid hashmi,0,0,0,0
+229,Omar Tariq,10,Omar Tariq,Omar Tariq,OMAR TARIQ,omar tariq,0,0,0,0
+230,Ayesha Ahmed,12,Ayesha Ahmed,Ayesha Ahmed,AYESHA AHMED,ayesha ahmed,0,0,0,0
+231,"Khan, Bilal",11,"Khan, Bilal","Khan, Bilal","KHAN, BILAL","khan, bilal",0,0,0,0
+232,Tariq Malik,11,Tariq Malik,Tariq Malik,TARIQ MALIK,tariq malik,0,0,0,0
+233,  Tariq   Rehman ,17,Tariq   Rehman,Tariq Rehman,TARIQ   REHMAN,tariq   rehman,1,1,0,0
+234,Fatima Ansari,13,Fatima Ansari,Fatima Ansari,FATIMA ANSARI,fatima ansari,0,0,0,0
+235,Sana Iqbal,10,Sana Iqbal,Sana Iqbal,SANA IQBAL,sana iqbal,0,0,0,0
+236,Sana Mehmood,12,Sana Mehmood,Sana Mehmood,SANA MEHMOOD,sana mehmood,0,0,0,0
+237,HAFSA FAROOQUI,14,HAFSA FAROOQUI,HAFSA FAROOQUI,HAFSA FAROOQUI,hafsa farooqui,0,0,1,0
+238,Bilal Farooqui,14,Bilal Farooqui,Bilal Farooqui,BILAL FAROOQUI,bilal farooqui,0,0,0,0
+239,Farah Gillani,13,Farah Gillani,Farah Gillani,FARAH GILLANI,farah gillani,0,0,0,0
+240,Waqas Siddiqi,13,Waqas Siddiqi,Waqas Siddiqi,WAQAS SIDDIQI,waqas siddiqi,0,0,0,0
+241,Naveed Malik,12,Naveed Malik,Naveed Malik,NAVEED MALIK,naveed malik,0,0,0,0
+242,"Raza, Ahmed",11,"Raza, Ahmed","Raza, Ahmed","RAZA, AHMED","raza, ahmed",0,0,0,0
+243,TALHA RAZA,10,TALHA RAZA,TALHA RAZA,TALHA RAZA,talha raza,0,0,1,0
+244,Hira Ali,8,Hira Ali,Hira Ali,HIRA ALI,hira ali,0,0,0,0
+245,NAVEED KHAN,11,NAVEED KHAN,NAVEED KHAN,NAVEED KHAN,naveed khan,0,0,1,0
+246,Yusuf Ahmed,11,Yusuf Ahmed,Yusuf Ahmed,YUSUF AHMED,yusuf ahmed,0,0,0,0
+247,Zaynab Farooqui,15,Zaynab Farooqui,Zaynab Farooqui,ZAYNAB FAROOQUI,zaynab farooqui,0,0,0,0
+248,Fatima Aziz,11,Fatima Aziz,Fatima Aziz,FATIMA AZIZ,fatima aziz,0,0,0,0
+249,Khalid Bhatti,13,Khalid Bhatti,Khalid Bhatti,KHALID BHATTI,khalid bhatti,0,0,0,0
+250,HARIS BHATTI,12,HARIS BHATTI,HARIS BHATTI,HARIS BHATTI,haris bhatti,0,0,1,0
+251,mehwish khalil,14,mehwish khalil,mehwish khalil,MEHWISH KHALIL,mehwish khalil,0,0,0,1
+252,Hira  Raza,10,Hira  Raza,Hira Raza,HIRA  RAZA,hira  raza,0,1,0,0
+253,Fatima Hussain,14,Fatima Hussain,Fatima Hussain,FATIMA HUSSAIN,fatima hussain,0,0,0,0
+254,asif rafiq,10,asif rafiq,asif rafiq,ASIF RAFIQ,asif rafiq,0,0,0,1
+255,HAFSA ANSARI,12,HAFSA ANSARI,HAFSA ANSARI,HAFSA ANSARI,hafsa ansari,0,0,1,0
+256,Asif Bhatti,11,Asif Bhatti,Asif Bhatti,ASIF BHATTI,asif bhatti,0,0,0,0
+257,mahnoor farooqui,16,mahnoor farooqui,mahnoor farooqui,MAHNOOR FAROOQUI,mahnoor farooqui,0,0,0,1
+258,LAIBA BHATTI,12,LAIBA BHATTI,LAIBA BHATTI,LAIBA BHATTI,laiba bhatti,0,0,1,0
+259,Ahmed Siddiqui,14,Ahmed Siddiqui,Ahmed Siddiqui,AHMED SIDDIQUI,ahmed siddiqui,0,0,0,0
+260,imran aslam,11,imran aslam,imran aslam,IMRAN ASLAM,imran aslam,0,0,0,1
+261,imran hashmi,12,imran hashmi,imran hashmi,IMRAN HASHMI,imran hashmi,0,0,0,1
+262,LAIBA GILLANI,13,LAIBA GILLANI,LAIBA GILLANI,LAIBA GILLANI,laiba gillani,0,0,1,0
+263,Omar Gillani,12,Omar Gillani,Omar Gillani,OMAR GILLANI,omar gillani,0,0,0,0
+264,Areeba Akhtar,13,Areeba Akhtar,Areeba Akhtar,AREEBA AKHTAR,areeba akhtar,0,0,0,0
+265,  Adnan   Siddiqui ,19,Adnan   Siddiqui,Adnan Siddiqui,ADNAN   SIDDIQUI,adnan   siddiqui,1,1,0,0
+266,TARIQ SHAH,10,TARIQ SHAH,TARIQ SHAH,TARIQ SHAH,tariq shah,0,0,1,0
+267,  Haris   Khalil ,17,Haris   Khalil,Haris Khalil,HARIS   KHALIL,haris   khalil,1,1,0,0
+268,  Ahmed   Rahman ,17,Ahmed   Rahman,Ahmed Rahman,AHMED   RAHMAN,ahmed   rahman,1,1,0,0
+269,SANA BHATTI,11,SANA BHATTI,SANA BHATTI,SANA BHATTI,sana bhatti,0,0,1,0
+270,Khadija Hashmi,14,Khadija Hashmi,Khadija Hashmi,KHADIJA HASHMI,khadija hashmi,0,0,0,0
+271,FAISAL ANSARI,13,FAISAL ANSARI,FAISAL ANSARI,FAISAL ANSARI,faisal ansari,0,0,1,0
+272,Ibrahim  Ansari,15,Ibrahim  Ansari,Ibrahim Ansari,IBRAHIM  ANSARI,ibrahim  ansari,0,1,0,0
+273,hamza warraich,14,hamza warraich,hamza warraich,HAMZA WARRAICH,hamza warraich,0,0,0,1
+274,Amina Hashmi,12,Amina Hashmi,Amina Hashmi,AMINA HASHMI,amina hashmi,0,0,0,0
+275,Bilal Khalil,12,Bilal Khalil,Bilal Khalil,BILAL KHALIL,bilal khalil,0,0,0,0
+276,Muhammad Hussain,16,Muhammad Hussain,Muhammad Hussain,MUHAMMAD HUSSAIN,muhammad hussain,0,0,0,0
+277,YUSUF AWAN,10,YUSUF AWAN,YUSUF AWAN,YUSUF AWAN,yusuf awan,0,0,1,0
+278,Sajid Hashmi,12,Sajid Hashmi,Sajid Hashmi,SAJID HASHMI,sajid hashmi,0,0,0,0
+279,  Shazia   Chaudhry ,20,Shazia   Chaudhry,Shazia Chaudhry,SHAZIA   CHAUDHRY,shazia   chaudhry,1,1,0,0
+280,Hamza Farooqui,14,Hamza Farooqui,Hamza Farooqui,HAMZA FAROOQUI,hamza farooqui,0,0,0,0
+281,khadija qureshi,15,khadija qureshi,khadija qureshi,KHADIJA QURESHI,khadija qureshi,0,0,0,1
+282,SHAZIA TARIQ,12,SHAZIA TARIQ,SHAZIA TARIQ,SHAZIA TARIQ,shazia tariq,0,0,1,0
+283,  Danish   Gillani ,19,Danish   Gillani,Danish Gillani,DANISH   GILLANI,danish   gillani,1,1,0,0
+284,"Aziz, Nadia",11,"Aziz, Nadia","Aziz, Nadia","AZIZ, NADIA","aziz, nadia",0,0,0,0
+285,Yusuf Warraich,14,Yusuf Warraich,Yusuf Warraich,YUSUF WARRAICH,yusuf warraich,0,0,0,0
+286,Yusuf Mehmood,13,Yusuf Mehmood,Yusuf Mehmood,YUSUF MEHMOOD,yusuf mehmood,0,0,0,0
+287,Imran Sharif,12,Imran Sharif,Imran Sharif,IMRAN SHARIF,imran sharif,0,0,0,0
+288,AREEBA ALI,10,AREEBA ALI,AREEBA ALI,AREEBA ALI,areeba ali,0,0,1,0
+289,sajid malik,11,sajid malik,sajid malik,SAJID MALIK,sajid malik,0,0,0,1
+290,Hafsa  Cheema,13,Hafsa  Cheema,Hafsa Cheema,HAFSA  CHEEMA,hafsa  cheema,0,1,0,0
+291,TARIQ FAROOQUI,14,TARIQ FAROOQUI,TARIQ FAROOQUI,TARIQ FAROOQUI,tariq farooqui,0,0,1,0
+292,Sana Bhatti,11,Sana Bhatti,Sana Bhatti,SANA BHATTI,sana bhatti,0,0,0,0
+293,Yusuf  Anwar,12,Yusuf  Anwar,Yusuf Anwar,YUSUF  ANWAR,yusuf  anwar,0,1,0,0
+294,farah iqbal,11,farah iqbal,farah iqbal,FARAH IQBAL,farah iqbal,0,0,0,1
+295,MAHNOOR FAROOQUI,16,MAHNOOR FAROOQUI,MAHNOOR FAROOQUI,MAHNOOR FAROOQUI,mahnoor farooqui,0,0,1,0
+296,saad saleem,11,saad saleem,saad saleem,SAAD SALEEM,saad saleem,0,0,0,1
+297,yusuf khalil,12,yusuf khalil,yusuf khalil,YUSUF KHALIL,yusuf khalil,0,0,0,1
+298,Dr. Usman Ahmed,15,Dr. Usman Ahmed,Dr. Usman Ahmed,DR. USMAN AHMED,dr. usman ahmed,0,0,0,0
+299,  Waqas   Siddiqui ,19,Waqas   Siddiqui,Waqas Siddiqui,WAQAS   SIDDIQUI,waqas   siddiqui,1,1,0,0
+300,WAQAS ALI,9,WAQAS ALI,WAQAS ALI,WAQAS ALI,waqas ali,0,0,1,0
+301,"Cheema, Rabia",13,"Cheema, Rabia","Cheema, Rabia","CHEEMA, RABIA","cheema, rabia",0,0,0,0
+302,Kamran Siddiqui,15,Kamran Siddiqui,Kamran Siddiqui,KAMRAN SIDDIQUI,kamran siddiqui,0,0,0,0
+303,Mahnoor Sharif,14,Mahnoor Sharif,Mahnoor Sharif,MAHNOOR SHARIF,mahnoor sharif,0,0,0,0
+304,HARIS ASLAM,11,HARIS ASLAM,HARIS ASLAM,HARIS ASLAM,haris aslam,0,0,1,0
+305,Bilal Awan,10,Bilal Awan,Bilal Awan,BILAL AWAN,bilal awan,0,0,0,0
+306,Asif Ahmed,10,Asif Ahmed,Asif Ahmed,ASIF AHMED,asif ahmed,0,0,0,0
+307,hafsa rahman,12,hafsa rahman,hafsa rahman,HAFSA RAHMAN,hafsa rahman,0,0,0,1
+308,Sajid Nawaz,11,Sajid Nawaz,Sajid Nawaz,SAJID NAWAZ,sajid nawaz,0,0,0,0
+309,sajid farooqui,14,sajid farooqui,sajid farooqui,SAJID FAROOQUI,sajid farooqui,0,0,0,1
+310,Hassan Akhtar,13,Hassan Akhtar,Hassan Akhtar,HASSAN AKHTAR,hassan akhtar,0,0,0,0
+311,Ayesha  Shah,12,Ayesha  Shah,Ayesha Shah,AYESHA  SHAH,ayesha  shah,0,1,0,0
+312,Arslan  Quraishi,16,Arslan  Quraishi,Arslan Quraishi,ARSLAN  QURAISHI,arslan  quraishi,0,1,0,0
+313,Amna Iqbal,10,Amna Iqbal,Amna Iqbal,AMNA IQBAL,amna iqbal,0,0,0,0
+314,  Noor   Shah ,14,Noor   Shah,Noor Shah,NOOR   SHAH,noor   shah,1,1,0,0
+315,Areeba Qureshi,14,Areeba Qureshi,Areeba Qureshi,AREEBA QURESHI,areeba qureshi,0,0,0,0
+316,Anum Nawaz,10,Anum Nawaz,Anum Nawaz,ANUM NAWAZ,anum nawaz,0,0,0,0
+317,Ayesha Butt,11,Ayesha Butt,Ayesha Butt,AYESHA BUTT,ayesha butt,0,0,0,0
+318,FAISAL WARRAICH,15,FAISAL WARRAICH,FAISAL WARRAICH,FAISAL WARRAICH,faisal warraich,0,0,1,0
+319,SHAHID RAFIQ,12,SHAHID RAFIQ,SHAHID RAFIQ,SHAHID RAFIQ,shahid rafiq,0,0,1,0
+320,Miss Zain Chaudhry,18,Miss Zain Chaudhry,Miss Zain Chaudhry,MISS ZAIN CHAUDHRY,miss zain chaudhry,0,0,0,0
+321,  Iqra   Tariq ,15,Iqra   Tariq,Iqra Tariq,IQRA   TARIQ,iqra   tariq,1,1,0,0
+322,  Arslan   Ansari ,18,Arslan   Ansari,Arslan Ansari,ARSLAN   ANSARI,arslan   ansari,1,1,0,0
+323,Kamran  Aslam,13,Kamran  Aslam,Kamran Aslam,KAMRAN  ASLAM,kamran  aslam,0,1,0,0
+324,usman rafiq,11,usman rafiq,usman rafiq,USMAN RAFIQ,usman rafiq,0,0,0,1
+325,Abdullah Sharif,15,Abdullah Sharif,Abdullah Sharif,ABDULLAH SHARIF,abdullah sharif,0,0,0,0
+326,farah nawaz,11,farah nawaz,farah nawaz,FARAH NAWAZ,farah nawaz,0,0,0,1
+327,Khalid Warraich,15,Khalid Warraich,Khalid Warraich,KHALID WARRAICH,khalid warraich,0,0,0,0
+328,Adnan Gillani,13,Adnan Gillani,Adnan Gillani,ADNAN GILLANI,adnan gillani,0,0,0,0
+329,sana aziz,9,sana aziz,sana aziz,SANA AZIZ,sana aziz,0,0,0,1
+330,  Amina   Ahmed ,16,Amina   Ahmed,Amina Ahmed,AMINA   AHMED,amina   ahmed,1,1,0,0
+331,RABIA SHEIKH,12,RABIA SHEIKH,RABIA SHEIKH,RABIA SHEIKH,rabia sheikh,0,0,1,0
+332,Shahid Hashmi,13,Shahid Hashmi,Shahid Hashmi,SHAHID HASHMI,shahid hashmi,0,0,0,0
+333,zainab awan,11,zainab awan,zainab awan,ZAINAB AWAN,zainab awan,0,0,0,1
+334,RABIA RAZA,10,RABIA RAZA,RABIA RAZA,RABIA RAZA,rabia raza,0,0,1,0
+335,Saad Sharif,11,Saad Sharif,Saad Sharif,SAAD SHARIF,saad sharif,0,0,0,0
+336,  Hamza   Saleem ,17,Hamza   Saleem,Hamza Saleem,HAMZA   SALEEM,hamza   saleem,1,1,0,0
+337,Ali Nawaz,9,Ali Nawaz,Ali Nawaz,ALI NAWAZ,ali nawaz,0,0,0,0
+338,Yusuf Bhatti,12,Yusuf Bhatti,Yusuf Bhatti,YUSUF BHATTI,yusuf bhatti,0,0,0,0
+339,Aisha Raza,10,Aisha Raza,Aisha Raza,AISHA RAZA,aisha raza,0,0,0,0
+340,Tariq Ansari,12,Tariq Ansari,Tariq Ansari,TARIQ ANSARI,tariq ansari,0,0,0,0
+341,Nadia Khan,10,Nadia Khan,Nadia Khan,NADIA KHAN,nadia khan,0,0,0,0
+342,Rabia  Aziz,11,Rabia  Aziz,Rabia Aziz,RABIA  AZIZ,rabia  aziz,0,1,0,0
+343,Ibrahim Khalil,14,Ibrahim Khalil,Ibrahim Khalil,IBRAHIM KHALIL,ibrahim khalil,0,0,0,0
+344,Rizwan Tariq,12,Rizwan Tariq,Rizwan Tariq,RIZWAN TARIQ,rizwan tariq,0,0,0,0
+345,"Javed, Nasir",12,"Javed, Nasir","Javed, Nasir","JAVED, NASIR","javed, nasir",0,0,0,0
+346,Dr. Asif Ahmed,14,Dr. Asif Ahmed,Dr. Asif Ahmed,DR. ASIF AHMED,dr. asif ahmed,0,0,0,0
+347,Laiba Chaudhry,14,Laiba Chaudhry,Laiba Chaudhry,LAIBA CHAUDHRY,laiba chaudhry,0,0,0,0
+348,SAJID MALIK,11,SAJID MALIK,SAJID MALIK,SAJID MALIK,sajid malik,0,0,1,0
+349,Talha Warraich,14,Talha Warraich,Talha Warraich,TALHA WARRAICH,talha warraich,0,0,0,0
+350,Mrs. Talha Khalil,17,Mrs. Talha Khalil,Mrs. Talha Khalil,MRS. TALHA KHALIL,mrs. talha khalil,0,0,0,0
+351,Khalid Tariq,12,Khalid Tariq,Khalid Tariq,KHALID TARIQ,khalid tariq,0,0,0,0
+352,areeba ahmad,12,areeba ahmad,areeba ahmad,AREEBA AHMAD,areeba ahmad,0,0,0,1
+353,mahnoor cheema,14,mahnoor cheema,mahnoor cheema,MAHNOOR CHEEMA,mahnoor cheema,0,0,0,1
+354,muhammad tariq,14,muhammad tariq,muhammad tariq,MUHAMMAD TARIQ,muhammad tariq,0,0,0,1
+355,HAFSA NAWAZ,11,HAFSA NAWAZ,HAFSA NAWAZ,HAFSA NAWAZ,hafsa nawaz,0,0,1,0
+356,Farah Gillani,13,Farah Gillani,Farah Gillani,FARAH GILLANI,farah gillani,0,0,0,0
+357,Laiba Ahmed,11,Laiba Ahmed,Laiba Ahmed,LAIBA AHMED,laiba ahmed,0,0,0,0
+358,MAHNOOR RAFIQ,13,MAHNOOR RAFIQ,MAHNOOR RAFIQ,MAHNOOR RAFIQ,mahnoor rafiq,0,0,1,0
+359,Khalid Hussain,14,Khalid Hussain,Khalid Hussain,KHALID HUSSAIN,khalid hussain,0,0,0,0
+360,Hafsa Rehman,12,Hafsa Rehman,Hafsa Rehman,HAFSA REHMAN,hafsa rehman,0,0,0,0
+361,sajid cheema,12,sajid cheema,sajid cheema,SAJID CHEEMA,sajid cheema,0,0,0,1
+362,naveed sharif,13,naveed sharif,naveed sharif,NAVEED SHARIF,naveed sharif,0,0,0,1
+363,AMINA SHARIF,12,AMINA SHARIF,AMINA SHARIF,AMINA SHARIF,amina sharif,0,0,1,0
+364,ALI HUSSEIN,11,ALI HUSSEIN,ALI HUSSEIN,ALI HUSSEIN,ali hussein,0,0,1,0
+365,Ayesha Cheema,13,Ayesha Cheema,Ayesha Cheema,AYESHA CHEEMA,ayesha cheema,0,0,0,0
+366,Mr. Amina Raza,14,Mr. Amina Raza,Mr. Amina Raza,MR. AMINA RAZA,mr. amina raza,0,0,0,0
+367,"Hussain, Iqra",13,"Hussain, Iqra","Hussain, Iqra","HUSSAIN, IQRA","hussain, iqra",0,0,0,0
+368,Nadia Khan,10,Nadia Khan,Nadia Khan,NADIA KHAN,nadia khan,0,0,0,0
+369,Khalid Javed,12,Khalid Javed,Khalid Javed,KHALID JAVED,khalid javed,0,0,0,0
+370,Khalid Anwar,12,Khalid Anwar,Khalid Anwar,KHALID ANWAR,khalid anwar,0,0,0,0
+371,Amna Chaudhry,13,Amna Chaudhry,Amna Chaudhry,AMNA CHAUDHRY,amna chaudhry,0,0,0,0
+372,  ali  ,7,ali,ali,ALI,ali,1,1,0,1
+373,  Faisal   Warraich ,20,Faisal   Warraich,Faisal Warraich,FAISAL   WARRAICH,faisal   warraich,1,1,0,0
+374,Talha Aslam,11,Talha Aslam,Talha Aslam,TALHA ASLAM,talha aslam,0,0,0,0
+375,  Nasir   Chaudhry ,19,Nasir   Chaudhry,Nasir Chaudhry,NASIR   CHAUDHRY,nasir   chaudhry,1,1,0,0
+376,Hassan Bhatti,13,Hassan Bhatti,Hassan Bhatti,HASSAN BHATTI,hassan bhatti,0,0,0,0
+377,yusuf aziz,10,yusuf aziz,yusuf aziz,YUSUF AZIZ,yusuf aziz,0,0,0,1
+378,Omar Nawaz,10,Omar Nawaz,Omar Nawaz,OMAR NAWAZ,omar nawaz,0,0,0,0
+379,Hafsa Raza,10,Hafsa Raza,Hafsa Raza,HAFSA RAZA,hafsa raza,0,0,0,0
+380,Rizwan Hussain,14,Rizwan Hussain,Rizwan Hussain,RIZWAN HUSSAIN,rizwan hussain,0,0,0,0
+381,Muhammad Awan,13,Muhammad Awan,Muhammad Awan,MUHAMMAD AWAN,muhammad awan,0,0,0,0
+382,  Ahmed   Javed ,16,Ahmed   Javed,Ahmed Javed,AHMED   JAVED,ahmed   javed,1,1,0,0
+383,Hassan Tariq,12,Hassan Tariq,Hassan Tariq,HASSAN TARIQ,hassan tariq,0,0,0,0
+384,Zainab Rafiq,12,Zainab Rafiq,Zainab Rafiq,ZAINAB RAFIQ,zainab rafiq,0,0,0,0
+385,HIRA ANWAR,10,HIRA ANWAR,HIRA ANWAR,HIRA ANWAR,hira anwar,0,0,1,0
+386,aisha awan,10,aisha awan,aisha awan,AISHA AWAN,aisha awan,0,0,0,1
+387,Rabia Aslam,11,Rabia Aslam,Rabia Aslam,RABIA ASLAM,rabia aslam,0,0,0,0
+388,"Sharif, Abdullah",16,"Sharif, Abdullah","Sharif, Abdullah","SHARIF, ABDULLAH","sharif, abdullah",0,0,0,0
+389,DANISH CHAUDHRY,15,DANISH CHAUDHRY,DANISH CHAUDHRY,DANISH CHAUDHRY,danish chaudhry,0,0,1,0
+390,  Mehwish   Qureshi ,20,Mehwish   Qureshi,Mehwish Qureshi,MEHWISH   QURESHI,mehwish   qureshi,1,1,0,0
+391,Sana Rahman,11,Sana Rahman,Sana Rahman,SANA RAHMAN,sana rahman,0,0,0,0
+392,Zain Cheema,11,Zain Cheema,Zain Cheema,ZAIN CHEEMA,zain cheema,0,0,0,0
+393,Ayesha Rahman,13,Ayesha Rahman,Ayesha Rahman,AYESHA RAHMAN,ayesha rahman,0,0,0,0
+394,imran hashmi,12,imran hashmi,imran hashmi,IMRAN HASHMI,imran hashmi,0,0,0,1
+395,Nasir Warraich,14,Nasir Warraich,Nasir Warraich,NASIR WARRAICH,nasir warraich,0,0,0,0
+396,laiba akhtar,12,laiba akhtar,laiba akhtar,LAIBA AKHTAR,laiba akhtar,0,0,0,1
+397,khalid sheikh,13,khalid sheikh,khalid sheikh,KHALID SHEIKH,khalid sheikh,0,0,0,1
+398,MAHNOOR AHMAD,13,MAHNOOR AHMAD,MAHNOOR AHMAD,MAHNOOR AHMAD,mahnoor ahmad,0,0,1,0
+399,Amna Shah,9,Amna Shah,Amna Shah,AMNA SHAH,amna shah,0,0,0,0
+400,Maryam Iqbal,12,Maryam Iqbal,Maryam Iqbal,MARYAM IQBAL,maryam iqbal,0,0,0,0
+401,Danish Ali,10,Danish Ali,Danish Ali,DANISH ALI,danish ali,0,0,0,0
+402,ANUM KHALIL,11,ANUM KHALIL,ANUM KHALIL,ANUM KHALIL,anum khalil,0,0,1,0
+403,Amina Khalil,12,Amina Khalil,Amina Khalil,AMINA KHALIL,amina khalil,0,0,0,0
+404,Farah Cheema,12,Farah Cheema,Farah Cheema,FARAH CHEEMA,farah cheema,0,0,0,0
+405,WAQAS SIDDIQUI,14,WAQAS SIDDIQUI,WAQAS SIDDIQUI,WAQAS SIDDIQUI,waqas siddiqui,0,0,1,0
+406,adnan cheema,12,adnan cheema,adnan cheema,ADNAN CHEEMA,adnan cheema,0,0,0,1
+407,bilal sharif,12,bilal sharif,bilal sharif,BILAL SHARIF,bilal sharif,0,0,0,1
+408,Abdullah Sharif,15,Abdullah Sharif,Abdullah Sharif,ABDULLAH SHARIF,abdullah sharif,0,0,0,0
+409,Adnan Ahmad,11,Adnan Ahmad,Adnan Ahmad,ADNAN AHMAD,adnan ahmad,0,0,0,0
+410,Danish Malik,12,Danish Malik,Danish Malik,DANISH MALIK,danish malik,0,0,0,0
+411,KAMRAN ASLAM,12,KAMRAN ASLAM,KAMRAN ASLAM,KAMRAN ASLAM,kamran aslam,0,0,1,0
+412,Mrs. Farah Akhtar,17,Mrs. Farah Akhtar,Mrs. Farah Akhtar,MRS. FARAH AKHTAR,mrs. farah akhtar,0,0,0,0
+413,Miss Farah Bhatti,17,Miss Farah Bhatti,Miss Farah Bhatti,MISS FARAH BHATTI,miss farah bhatti,0,0,0,0
+414,KHADIJA AWAN,12,KHADIJA AWAN,KHADIJA AWAN,KHADIJA AWAN,khadija awan,0,0,1,0
+415,AREEBA JAVED,12,AREEBA JAVED,AREEBA JAVED,AREEBA JAVED,areeba javed,0,0,1,0
+416,Arslan Qureshi,14,Arslan Qureshi,Arslan Qureshi,ARSLAN QURESHI,arslan qureshi,0,0,0,0
+417,ADNAN AHMED,11,ADNAN AHMED,ADNAN AHMED,ADNAN AHMED,adnan ahmed,0,0,1,0
+418,Hamza Ahmed,11,Hamza Ahmed,Hamza Ahmed,HAMZA AHMED,hamza ahmed,0,0,0,0
+419,  Yousaf   Javed ,17,Yousaf   Javed,Yousaf Javed,YOUSAF   JAVED,yousaf   javed,1,1,0,0
+420,Ali Warraich,12,Ali Warraich,Ali Warraich,ALI WARRAICH,ali warraich,0,0,0,0
+421,Anum Hussain,12,Anum Hussain,Anum Hussain,ANUM HUSSAIN,anum hussain,0,0,0,0
+422,KHADIJA RAFIQ,13,KHADIJA RAFIQ,KHADIJA RAFIQ,KHADIJA RAFIQ,khadija rafiq,0,0,1,0
+423,Kamran Butt,11,Kamran Butt,Kamran Butt,KAMRAN BUTT,kamran butt,0,0,0,0
+424,Kamran Ansari,13,Kamran Ansari,Kamran Ansari,KAMRAN ANSARI,kamran ansari,0,0,0,0
+425,Khadija Hussein,15,Khadija Hussein,Khadija Hussein,KHADIJA HUSSEIN,khadija hussein,0,0,0,0
+426,Rizwan Hussain,14,Rizwan Hussain,Rizwan Hussain,RIZWAN HUSSAIN,rizwan hussain,0,0,0,0
+427,Ayesha Gillani,14,Ayesha Gillani,Ayesha Gillani,AYESHA GILLANI,ayesha gillani,0,0,0,0
+428,Noor Aslam,10,Noor Aslam,Noor Aslam,NOOR ASLAM,noor aslam,0,0,0,0
+429,Eman Tariq,10,Eman Tariq,Eman Tariq,EMAN TARIQ,eman tariq,0,0,0,0
+430,Asif Qureshi,12,Asif Qureshi,Asif Qureshi,ASIF QURESHI,asif qureshi,0,0,0,0
+431,Mrs. Areeba Butt,16,Mrs. Areeba Butt,Mrs. Areeba Butt,MRS. AREEBA BUTT,mrs. areeba butt,0,0,0,0
+432,DANISH AWAN,11,DANISH AWAN,DANISH AWAN,DANISH AWAN,danish awan,0,0,1,0
+433,WAQAS RAZA,10,WAQAS RAZA,WAQAS RAZA,WAQAS RAZA,waqas raza,0,0,1,0
+434,  Farah   Khan ,15,Farah   Khan,Farah Khan,FARAH   KHAN,farah   khan,1,1,0,0
+435,Faisal Ahmed,12,Faisal Ahmed,Faisal Ahmed,FAISAL AHMED,faisal ahmed,0,0,0,0
+436,Yousaf Quraishi,15,Yousaf Quraishi,Yousaf Quraishi,YOUSAF QURAISHI,yousaf quraishi,0,0,0,0
+437,Sadia Rafiq,11,Sadia Rafiq,Sadia Rafiq,SADIA RAFIQ,sadia rafiq,0,0,0,0
+438,KIRAN SIDDIQUI,14,KIRAN SIDDIQUI,KIRAN SIDDIQUI,KIRAN SIDDIQUI,kiran siddiqui,0,0,1,0
+439,   ,3,,,,,1,1,0,0
+440,danish farooqui,15,danish farooqui,danish farooqui,DANISH FAROOQUI,danish farooqui,0,0,0,1
+441,  Danish   Farooqui ,20,Danish   Farooqui,Danish Farooqui,DANISH   FAROOQUI,danish   farooqui,1,1,0,0
+442,Naveed Khan,11,Naveed Khan,Naveed Khan,NAVEED KHAN,naveed khan,0,0,0,0
+443,Mahnoor Javed,13,Mahnoor Javed,Mahnoor Javed,MAHNOOR JAVED,mahnoor javed,0,0,0,0
+444,Areeba  Ahmad,13,Areeba  Ahmad,Areeba Ahmad,AREEBA  AHMAD,areeba  ahmad,0,1,0,0
+445,Anum Warraich,13,Anum Warraich,Anum Warraich,ANUM WARRAICH,anum warraich,0,0,0,0
+446,Bilaal Warraich,15,Bilaal Warraich,Bilaal Warraich,BILAAL WARRAICH,bilaal warraich,0,0,0,0
+447,FARAH MALIK,11,FARAH MALIK,FARAH MALIK,FARAH MALIK,farah malik,0,0,1,0
+448,NADIA KHAN,10,NADIA KHAN,NADIA KHAN,NADIA KHAN,nadia khan,0,0,1,0
+449,Omar Khan,9,Omar Khan,Omar Khan,OMAR KHAN,omar khan,0,0,0,0
+450,"Javed, Zoya",11,"Javed, Zoya","Javed, Zoya","JAVED, ZOYA","javed, zoya",0,0,0,0
+451,Iqra Sharif,11,Iqra Sharif,Iqra Sharif,IQRA SHARIF,iqra sharif,0,0,0,0
+452,Zoya Javed,10,Zoya Javed,Zoya Javed,ZOYA JAVED,zoya javed,0,0,0,0
+453,bilal hashmi,12,bilal hashmi,bilal hashmi,BILAL HASHMI,bilal hashmi,0,0,0,1
+454,Zaynab Farooqui,15,Zaynab Farooqui,Zaynab Farooqui,ZAYNAB FAROOQUI,zaynab farooqui,0,0,0,0
+455,FAISAL BHATTI,13,FAISAL BHATTI,FAISAL BHATTI,FAISAL BHATTI,faisal bhatti,0,0,1,0
+456,Areeba Ahmed,12,Areeba Ahmed,Areeba Ahmed,AREEBA AHMED,areeba ahmed,0,0,0,0
+457,Shazia Shah,11,Shazia Shah,Shazia Shah,SHAZIA SHAH,shazia shah,0,0,0,0
+458,"Warraich, Arslan",16,"Warraich, Arslan","Warraich, Arslan","WARRAICH, ARSLAN","warraich, arslan",0,0,0,0
+459,Amna Ali,8,Amna Ali,Amna Ali,AMNA ALI,amna ali,0,0,0,0
+460,sadia ali,9,sadia ali,sadia ali,SADIA ALI,sadia ali,0,0,0,1
+461,Kamran Saleem,13,Kamran Saleem,Kamran Saleem,KAMRAN SALEEM,kamran saleem,0,0,0,0
+462,EMAN SALEEM,11,EMAN SALEEM,EMAN SALEEM,EMAN SALEEM,eman saleem,0,0,1,0
+463,  Naveed   Tariq ,17,Naveed   Tariq,Naveed Tariq,NAVEED   TARIQ,naveed   tariq,1,1,0,0
+464,Omar Awan,9,Omar Awan,Omar Awan,OMAR AWAN,omar awan,0,0,0,0
+465,hira awan,9,hira awan,hira awan,HIRA AWAN,hira awan,0,0,0,1
+466,  Muhammad   Akhtar ,20,Muhammad   Akhtar,Muhammad Akhtar,MUHAMMAD   AKHTAR,muhammad   akhtar,1,1,0,0
+467,DANISH AWAN,11,DANISH AWAN,DANISH AWAN,DANISH AWAN,danish awan,0,0,1,0
+468,"Warraich, Ali",13,"Warraich, Ali","Warraich, Ali","WARRAICH, ALI","warraich, ali",0,0,0,0
+469,"Rafiq, Eman",11,"Rafiq, Eman","Rafiq, Eman","RAFIQ, EMAN","rafiq, eman",0,0,0,0
+470,Ayesha Butt,11,Ayesha Butt,Ayesha Butt,AYESHA BUTT,ayesha butt,0,0,0,0
+471,Nasir Saleem,12,Nasir Saleem,Nasir Saleem,NASIR SALEEM,nasir saleem,0,0,0,0
+472,Hassan Gillani,14,Hassan Gillani,Hassan Gillani,HASSAN GILLANI,hassan gillani,0,0,0,0
+473,KHADIJA HASHMI,14,KHADIJA HASHMI,KHADIJA HASHMI,KHADIJA HASHMI,khadija hashmi,0,0,1,0
+474,USMAN HUSAIN,12,USMAN HUSAIN,USMAN HUSAIN,USMAN HUSAIN,usman husain,0,0,1,0
+475,"Sheikh, Iqra",12,"Sheikh, Iqra","Sheikh, Iqra","SHEIKH, IQRA","sheikh, iqra",0,0,0,0
+476,Noor Malik,10,Noor Malik,Noor Malik,NOOR MALIK,noor malik,0,0,0,0
+477,"Rafiq, Naveed",13,"Rafiq, Naveed","Rafiq, Naveed","RAFIQ, NAVEED","rafiq, naveed",0,0,0,0
+478,"Quraishi, Ibraheem",18,"Quraishi, Ibraheem","Quraishi, Ibraheem","QURAISHI, IBRAHEEM","quraishi, ibraheem",0,0,0,0
+479,Khadija  Ansari,15,Khadija  Ansari,Khadija Ansari,KHADIJA  ANSARI,khadija  ansari,0,1,0,0
+480,zainab butt,11,zainab butt,zainab butt,ZAINAB BUTT,zainab butt,0,0,0,1
+481,IBRAHIM TARIQ,13,IBRAHIM TARIQ,IBRAHIM TARIQ,IBRAHIM TARIQ,ibrahim tariq,0,0,1,0
+482,KHADIJA WARRAICH,16,KHADIJA WARRAICH,KHADIJA WARRAICH,KHADIJA WARRAICH,khadija warraich,0,0,1,0
+483,Abdullah Ali,12,Abdullah Ali,Abdullah Ali,ABDULLAH ALI,abdullah ali,0,0,0,0
+484,"Sheikh, Shahid",14,"Sheikh, Shahid","Sheikh, Shahid","SHEIKH, SHAHID","sheikh, shahid",0,0,0,0
+485,Ahmed Ansari,12,Ahmed Ansari,Ahmed Ansari,AHMED ANSARI,ahmed ansari,0,0,0,0
+486,Mahnoor Rahman,14,Mahnoor Rahman,Mahnoor Rahman,MAHNOOR RAHMAN,mahnoor rahman,0,0,0,0
+487,Zoya Khan,9,Zoya Khan,Zoya Khan,ZOYA KHAN,zoya khan,0,0,0,0
+488,Miss Maryam Awan,16,Miss Maryam Awan,Miss Maryam Awan,MISS MARYAM AWAN,miss maryam awan,0,0,0,0
+489,IBRAHIM SHEIKH,14,IBRAHIM SHEIKH,IBRAHIM SHEIKH,IBRAHIM SHEIKH,ibrahim sheikh,0,0,1,0
+490,"Ali, Abdullah",13,"Ali, Abdullah","Ali, Abdullah","ALI, ABDULLAH","ali, abdullah",0,0,0,0
+491,Saad Saleem,11,Saad Saleem,Saad Saleem,SAAD SALEEM,saad saleem,0,0,0,0
+492,Rabia Chaudhry,14,Rabia Chaudhry,Rabia Chaudhry,RABIA CHAUDHRY,rabia chaudhry,0,0,0,0
+493,Saad Sharif,11,Saad Sharif,Saad Sharif,SAAD SHARIF,saad sharif,0,0,0,0
+494,Hamza Chaudhry,14,Hamza Chaudhry,Hamza Chaudhry,HAMZA CHAUDHRY,hamza chaudhry,0,0,0,0
+495,Hafsa Siddiqui,14,Hafsa Siddiqui,Hafsa Siddiqui,HAFSA SIDDIQUI,hafsa siddiqui,0,0,0,0
+496,Faisal Awan,11,Faisal Awan,Faisal Awan,FAISAL AWAN,faisal awan,0,0,0,0
+497,Imran Siddiqui,14,Imran Siddiqui,Imran Siddiqui,IMRAN SIDDIQUI,imran siddiqui,0,0,0,0
+498,Saad Rahman,11,Saad Rahman,Saad Rahman,SAAD RAHMAN,saad rahman,0,0,0,0
+499,Omar Siddiqui,13,Omar Siddiqui,Omar Siddiqui,OMAR SIDDIQUI,omar siddiqui,0,0,0,0
+500,Shazia Shah,11,Shazia Shah,Shazia Shah,SHAZIA SHAH,shazia shah,0,0,0,0
+501,kamran butt,11,kamran butt,kamran butt,KAMRAN BUTT,kamran butt,0,0,0,1
+502,Khadija Siddiqui,16,Khadija Siddiqui,Khadija Siddiqui,KHADIJA SIDDIQUI,khadija siddiqui,0,0,0,0
+503,Hafsa Ansari,12,Hafsa Ansari,Hafsa Ansari,HAFSA ANSARI,hafsa ansari,0,0,0,0
+504,  Zainab   Siddiqui ,20,Zainab   Siddiqui,Zainab Siddiqui,ZAINAB   SIDDIQUI,zainab   siddiqui,1,1,0,0
+505,Dr. Naveed Sharif,17,Dr. Naveed Sharif,Dr. Naveed Sharif,DR. NAVEED SHARIF,dr. naveed sharif,0,0,0,0
+506,ZOYA NAWAZ,10,ZOYA NAWAZ,ZOYA NAWAZ,ZOYA NAWAZ,zoya nawaz,0,0,1,0
+507,Areeba Khan,11,Areeba Khan,Areeba Khan,AREEBA KHAN,areeba khan,0,0,0,0
+508,Nasir Akhtar,12,Nasir Akhtar,Nasir Akhtar,NASIR AKHTAR,nasir akhtar,0,0,0,0
+509,Mrs. Shahid Bhatti,18,Mrs. Shahid Bhatti,Mrs. Shahid Bhatti,MRS. SHAHID BHATTI,mrs. shahid bhatti,0,0,0,0
+510,Yusuf Akhtar,12,Yusuf Akhtar,Yusuf Akhtar,YUSUF AKHTAR,yusuf akhtar,0,0,0,0
+511,"Butt, Laiba",11,"Butt, Laiba","Butt, Laiba","BUTT, LAIBA","butt, laiba",0,0,0,0
+512,AYESHA SALEEM,13,AYESHA SALEEM,AYESHA SALEEM,AYESHA SALEEM,ayesha saleem,0,0,1,0
+513,HAFSA FAROOQUI,14,HAFSA FAROOQUI,HAFSA FAROOQUI,HAFSA FAROOQUI,hafsa farooqui,0,0,1,0
+514,Sadia Cheema,12,Sadia Cheema,Sadia Cheema,SADIA CHEEMA,sadia cheema,0,0,0,0
+515,Kamran Saleem,13,Kamran Saleem,Kamran Saleem,KAMRAN SALEEM,kamran saleem,0,0,0,0
+516,Sana Shah,9,Sana Shah,Sana Shah,SANA SHAH,sana shah,0,0,0,0
+517,Rabia Aziz,10,Rabia Aziz,Rabia Aziz,RABIA AZIZ,rabia aziz,0,0,0,0
+518,Farah Rafiq,11,Farah Rafiq,Farah Rafiq,FARAH RAFIQ,farah rafiq,0,0,0,0
+519,Hafsa Aslam,11,Hafsa Aslam,Hafsa Aslam,HAFSA ASLAM,hafsa aslam,0,0,0,0
+520,Muhammad Saleem,15,Muhammad Saleem,Muhammad Saleem,MUHAMMAD SALEEM,muhammad saleem,0,0,0,0
+521,Muhammad  Awan,14,Muhammad  Awan,Muhammad Awan,MUHAMMAD  AWAN,muhammad  awan,0,1,0,0
+522,OMAR TARIQ,10,OMAR TARIQ,OMAR TARIQ,OMAR TARIQ,omar tariq,0,0,1,0
+523,Haris Ali,9,Haris Ali,Haris Ali,HARIS ALI,haris ali,0,0,0,0
+524,Zoya  Rafiq,11,Zoya  Rafiq,Zoya Rafiq,ZOYA  RAFIQ,zoya  rafiq,0,1,0,0
+525,Hira Saleem,11,Hira Saleem,Hira Saleem,HIRA SALEEM,hira saleem,0,0,0,0
+526,USMAN HASHMI,12,USMAN HASHMI,USMAN HASHMI,USMAN HASHMI,usman hashmi,0,0,1,0
+527,Imran Awan,10,Imran Awan,Imran Awan,IMRAN AWAN,imran awan,0,0,0,0
+528,ASIF ANWAR,10,ASIF ANWAR,ASIF ANWAR,ASIF ANWAR,asif anwar,0,0,1,0
+529,  Nasir   Malik ,16,Nasir   Malik,Nasir Malik,NASIR   MALIK,nasir   malik,1,1,0,0
+530,"Awan, Naveed",12,"Awan, Naveed","Awan, Naveed","AWAN, NAVEED","awan, naveed",0,0,0,0
+531,FARAH JAVED,11,FARAH JAVED,FARAH JAVED,FARAH JAVED,farah javed,0,0,1,0
+532,Zainab Farooqui,15,Zainab Farooqui,Zainab Farooqui,ZAINAB FAROOQUI,zainab farooqui,0,0,0,0
+533,Ibrahim Husain,14,Ibrahim Husain,Ibrahim Husain,IBRAHIM HUSAIN,ibrahim husain,0,0,0,0
+534,"Chaudhary, Danish",17,"Chaudhary, Danish","Chaudhary, Danish","CHAUDHARY, DANISH","chaudhary, danish",0,0,0,0
+535,Adnan Nawaz,11,Adnan Nawaz,Adnan Nawaz,ADNAN NAWAZ,adnan nawaz,0,0,0,0
+536,Shazia Tariq,12,Shazia Tariq,Shazia Tariq,SHAZIA TARIQ,shazia tariq,0,0,0,0
+537,SAAD JAVED,10,SAAD JAVED,SAAD JAVED,SAAD JAVED,saad javed,0,0,1,0
+538,IQRA JAVED,10,IQRA JAVED,IQRA JAVED,IQRA JAVED,iqra javed,0,0,1,0
+539,Mehwish Ahmed,13,Mehwish Ahmed,Mehwish Ahmed,MEHWISH AHMED,mehwish ahmed,0,0,0,0
+540,Iqra Javed,10,Iqra Javed,Iqra Javed,IQRA JAVED,iqra javed,0,0,0,0
+541,IBRAHIM FAROOQUI,16,IBRAHIM FAROOQUI,IBRAHIM FAROOQUI,IBRAHIM FAROOQUI,ibrahim farooqui,0,0,1,0
+542,noor qureshi,12,noor qureshi,noor qureshi,NOOR QURESHI,noor qureshi,0,0,0,1
+543,Muhammad Shah,13,Muhammad Shah,Muhammad Shah,MUHAMMAD SHAH,muhammad shah,0,0,0,0
+544,Saad Hussain,12,Saad Hussain,Saad Hussain,SAAD HUSSAIN,saad hussain,0,0,0,0
+545,Shazia Warraich,15,Shazia Warraich,Shazia Warraich,SHAZIA WARRAICH,shazia warraich,0,0,0,0
+546,AHMED BHATTI,12,AHMED BHATTI,AHMED BHATTI,AHMED BHATTI,ahmed bhatti,0,0,1,0
+547,Shahid Siddiqui,15,Shahid Siddiqui,Shahid Siddiqui,SHAHID SIDDIQUI,shahid siddiqui,0,0,0,0
+548,  Rabia   Cheema ,17,Rabia   Cheema,Rabia Cheema,RABIA   CHEEMA,rabia   cheema,1,1,0,0
+549,Hamza Saleem,12,Hamza Saleem,Hamza Saleem,HAMZA SALEEM,hamza saleem,0,0,0,0
+550,Khalid Anwar,12,Khalid Anwar,Khalid Anwar,KHALID ANWAR,khalid anwar,0,0,0,0
+551,Hassan Anwar,12,Hassan Anwar,Hassan Anwar,HASSAN ANWAR,hassan anwar,0,0,0,0
+552,Ahmed Bhatti,12,Ahmed Bhatti,Ahmed Bhatti,AHMED BHATTI,ahmed bhatti,0,0,0,0
+553,Anum Rafiq,10,Anum Rafiq,Anum Rafiq,ANUM RAFIQ,anum rafiq,0,0,0,0
+554,Faisal Ahmad,12,Faisal Ahmad,Faisal Ahmad,FAISAL AHMAD,faisal ahmad,0,0,0,0
+555,"Ansari, Abdullah",16,"Ansari, Abdullah","Ansari, Abdullah","ANSARI, ABDULLAH","ansari, abdullah",0,0,0,0
+556,TARIQ JAVED,11,TARIQ JAVED,TARIQ JAVED,TARIQ JAVED,tariq javed,0,0,1,0
+557,ali cheema,10,ali cheema,ali cheema,ALI CHEEMA,ali cheema,0,0,0,1
+558,  Kamran   Anwar ,17,Kamran   Anwar,Kamran Anwar,KAMRAN   ANWAR,kamran   anwar,1,1,0,0
+559,Waqas Khan,10,Waqas Khan,Waqas Khan,WAQAS KHAN,waqas khan,0,0,0,0
+560,Imran Shah,10,Imran Shah,Imran Shah,IMRAN SHAH,imran shah,0,0,0,0
+561,Fatimah Nawaz,13,Fatimah Nawaz,Fatimah Nawaz,FATIMAH NAWAZ,fatimah nawaz,0,0,0,0
+562,  Sana   Malik ,15,Sana   Malik,Sana Malik,SANA   MALIK,sana   malik,1,1,0,0
+563,  Ibraheem   Khalil ,20,Ibraheem   Khalil,Ibraheem Khalil,IBRAHEEM   KHALIL,ibraheem   khalil,1,1,0,0
+564,talha javed,11,talha javed,talha javed,TALHA JAVED,talha javed,0,0,0,1
+565,"Aslam, Hafsa",12,"Aslam, Hafsa","Aslam, Hafsa","ASLAM, HAFSA","aslam, hafsa",0,0,0,0
+566,Rabia Saleem,12,Rabia Saleem,Rabia Saleem,RABIA SALEEM,rabia saleem,0,0,0,0
+567,omar mehmood,12,omar mehmood,omar mehmood,OMAR MEHMOOD,omar mehmood,0,0,0,1
+568,Shazia Chaudhry,15,Shazia Chaudhry,Shazia Chaudhry,SHAZIA CHAUDHRY,shazia chaudhry,0,0,0,0
+569,Eman  Javed,11,Eman  Javed,Eman Javed,EMAN  JAVED,eman  javed,0,1,0,0
+570,FARAH BHATTI,12,FARAH BHATTI,FARAH BHATTI,FARAH BHATTI,farah bhatti,0,0,1,0
+571,Faisal  Ali,11,Faisal  Ali,Faisal Ali,FAISAL  ALI,faisal  ali,0,1,0,0
+572,Noor Iqbal,10,Noor Iqbal,Noor Iqbal,NOOR IQBAL,noor iqbal,0,0,0,0
+573,Naveed Rafiq,12,Naveed Rafiq,Naveed Rafiq,NAVEED RAFIQ,naveed rafiq,0,0,0,0
+574,Faisal Iqbal,12,Faisal Iqbal,Faisal Iqbal,FAISAL IQBAL,faisal iqbal,0,0,0,0
+575,ali husain,10,ali husain,ali husain,ALI HUSAIN,ali husain,0,0,0,1
+576,Miss Danish Farooqui,20,Miss Danish Farooqui,Miss Danish Farooqui,MISS DANISH FAROOQUI,miss danish farooqui,0,0,0,0
+577,Sadia Cheema,12,Sadia Cheema,Sadia Cheema,SADIA CHEEMA,sadia cheema,0,0,0,0
+578,Shazia Gillani,14,Shazia Gillani,Shazia Gillani,SHAZIA GILLANI,shazia gillani,0,0,0,0
+579,Iqra Chaudhry,13,Iqra Chaudhry,Iqra Chaudhry,IQRA CHAUDHRY,iqra chaudhry,0,0,0,0
+580,Muhammad Raza,13,Muhammad Raza,Muhammad Raza,MUHAMMAD RAZA,muhammad raza,0,0,0,0
+581,Saad Hashmi,11,Saad Hashmi,Saad Hashmi,SAAD HASHMI,saad hashmi,0,0,0,0
+582,Laiba Sharif,12,Laiba Sharif,Laiba Sharif,LAIBA SHARIF,laiba sharif,0,0,0,0
+583,Maryam Ali,10,Maryam Ali,Maryam Ali,MARYAM ALI,maryam ali,0,0,0,0
+584,Amina Shah,10,Amina Shah,Amina Shah,AMINA SHAH,amina shah,0,0,0,0
+585,RABIA SHEIKH,12,RABIA SHEIKH,RABIA SHEIKH,RABIA SHEIKH,rabia sheikh,0,0,1,0
+586,HAFSA TARIQ,11,HAFSA TARIQ,HAFSA TARIQ,HAFSA TARIQ,hafsa tariq,0,0,1,0
+587,Kiran Saleem,12,Kiran Saleem,Kiran Saleem,KIRAN SALEEM,kiran saleem,0,0,0,0
+588,  Nadia   Iqbal ,16,Nadia   Iqbal,Nadia Iqbal,NADIA   IQBAL,nadia   iqbal,1,1,0,0
+589,"Khan, Sajid",11,"Khan, Sajid","Khan, Sajid","KHAN, SAJID","khan, sajid",0,0,0,0
+590,Arslan Cheema,13,Arslan Cheema,Arslan Cheema,ARSLAN CHEEMA,arslan cheema,0,0,0,0
+591,Iqra Sharif,11,Iqra Sharif,Iqra Sharif,IQRA SHARIF,iqra sharif,0,0,0,0
+592,Ibrahim Rahman,14,Ibrahim Rahman,Ibrahim Rahman,IBRAHIM RAHMAN,ibrahim rahman,0,0,0,0
+593,NADIA AWAN,10,NADIA AWAN,NADIA AWAN,NADIA AWAN,nadia awan,0,0,1,0
+594,Usman Chaudhry,14,Usman Chaudhry,Usman Chaudhry,USMAN CHAUDHRY,usman chaudhry,0,0,0,0
+595,BILAL FAROOQUI,14,BILAL FAROOQUI,BILAL FAROOQUI,BILAL FAROOQUI,bilal farooqui,0,0,1,0
+596,Asif Mahmood,12,Asif Mahmood,Asif Mahmood,ASIF MAHMOOD,asif mahmood,0,0,0,0
+597,  Rabia   Hashmi ,17,Rabia   Hashmi,Rabia Hashmi,RABIA   HASHMI,rabia   hashmi,1,1,0,0
+598,Naveed Hashmi,13,Naveed Hashmi,Naveed Hashmi,NAVEED HASHMI,naveed hashmi,0,0,0,0
+599,Kamran Chaudhry,15,Kamran Chaudhry,Kamran Chaudhry,KAMRAN CHAUDHRY,kamran chaudhry,0,0,0,0
+600,Mrs. Abdullah Gillani,21,Mrs. Abdullah Gillani,Mrs. Abdullah Gillani,MRS. ABDULLAH GILLANI,mrs. abdullah gillani,0,0,0,0
+601,Shazia Cheema,13,Shazia Cheema,Shazia Cheema,SHAZIA CHEEMA,shazia cheema,0,0,0,0
+602,Amna Nawaz,10,Amna Nawaz,Amna Nawaz,AMNA NAWAZ,amna nawaz,0,0,0,0
+603,  Sajid   Khan ,15,Sajid   Khan,Sajid Khan,SAJID   KHAN,sajid   khan,1,1,0,0
+604,Miss Hira Raza,14,Miss Hira Raza,Miss Hira Raza,MISS HIRA RAZA,miss hira raza,0,0,0,0
+605,Saad Javed,10,Saad Javed,Saad Javed,SAAD JAVED,saad javed,0,0,0,0
+606,Mr. Adnan Tariq,15,Mr. Adnan Tariq,Mr. Adnan Tariq,MR. ADNAN TARIQ,mr. adnan tariq,0,0,0,0
+607,"Khan, Amina",11,"Khan, Amina","Khan, Amina","KHAN, AMINA","khan, amina",0,0,0,0
+608,naveed malik,12,naveed malik,naveed malik,NAVEED MALIK,naveed malik,0,0,0,1
+609,HAMZA AZIZ,10,HAMZA AZIZ,HAMZA AZIZ,HAMZA AZIZ,hamza aziz,0,0,1,0
+610,IBRAHIM KHALIL,14,IBRAHIM KHALIL,IBRAHIM KHALIL,IBRAHIM KHALIL,ibrahim khalil,0,0,1,0
+611,Khadija Hussain,15,Khadija Hussain,Khadija Hussain,KHADIJA HUSSAIN,khadija hussain,0,0,0,0
+612,Mrs. Sadia Tariq,16,Mrs. Sadia Tariq,Mrs. Sadia Tariq,MRS. SADIA TARIQ,mrs. sadia tariq,0,0,0,0
+613,SHAHID CHEEMA,13,SHAHID CHEEMA,SHAHID CHEEMA,SHAHID CHEEMA,shahid cheema,0,0,1,0
+614,"Ansari, Arslan",14,"Ansari, Arslan","Ansari, Arslan","ANSARI, ARSLAN","ansari, arslan",0,0,0,0
+615,  Mohammed   Hussein ,21,Mohammed   Hussein,Mohammed Hussein,MOHAMMED   HUSSEIN,mohammed   hussein,1,1,0,0
+616,TARIQ BUTT,10,TARIQ BUTT,TARIQ BUTT,TARIQ BUTT,tariq butt,0,0,1,0
+617,Kamran Hashmi,13,Kamran Hashmi,Kamran Hashmi,KAMRAN HASHMI,kamran hashmi,0,0,0,0
+618,Hassan Ali,10,Hassan Ali,Hassan Ali,HASSAN ALI,hassan ali,0,0,0,0
+619,Mrs. Asif Shah,14,Mrs. Asif Shah,Mrs. Asif Shah,MRS. ASIF SHAH,mrs. asif shah,0,0,0,0
+620,BILAL RAHMAN,12,BILAL RAHMAN,BILAL RAHMAN,BILAL RAHMAN,bilal rahman,0,0,1,0
+621,nadia saleem,12,nadia saleem,nadia saleem,NADIA SALEEM,nadia saleem,0,0,0,1
+622,Imran  Hashmi,13,Imran  Hashmi,Imran Hashmi,IMRAN  HASHMI,imran  hashmi,0,1,0,0
+623,Mehwish Tariq,13,Mehwish Tariq,Mehwish Tariq,MEHWISH TARIQ,mehwish tariq,0,0,0,0
+624,saad hashmi,11,saad hashmi,saad hashmi,SAAD HASHMI,saad hashmi,0,0,0,1
+625,Anum Bhatti,11,Anum Bhatti,Anum Bhatti,ANUM BHATTI,anum bhatti,0,0,0,0
+626,  Saad   Tariq ,15,Saad   Tariq,Saad Tariq,SAAD   TARIQ,saad   tariq,1,1,0,0
+627,Zainab Javed,12,Zainab Javed,Zainab Javed,ZAINAB JAVED,zainab javed,0,0,0,0
+628,Mariam Rafiq,12,Mariam Rafiq,Mariam Rafiq,MARIAM RAFIQ,mariam rafiq,0,0,0,0
+629,khadija ansari,14,khadija ansari,khadija ansari,KHADIJA ANSARI,khadija ansari,0,0,0,1
+630,Noor Aslam,10,Noor Aslam,Noor Aslam,NOOR ASLAM,noor aslam,0,0,0,0
+631,Tariq  Malik,12,Tariq  Malik,Tariq Malik,TARIQ  MALIK,tariq  malik,0,1,0,0
+632,NASIR AWAN,10,NASIR AWAN,NASIR AWAN,NASIR AWAN,nasir awan,0,0,1,0
+633,Maryam Tariq,12,Maryam Tariq,Maryam Tariq,MARYAM TARIQ,maryam tariq,0,0,0,0
+634,TALHA BHATTI,12,TALHA BHATTI,TALHA BHATTI,TALHA BHATTI,talha bhatti,0,0,1,0
+635,Eman Cheema,11,Eman Cheema,Eman Cheema,EMAN CHEEMA,eman cheema,0,0,0,0
+636,Ahmed Butt,10,Ahmed Butt,Ahmed Butt,AHMED BUTT,ahmed butt,0,0,0,0
+637,MUHAMMAD IQBAL,14,MUHAMMAD IQBAL,MUHAMMAD IQBAL,MUHAMMAD IQBAL,muhammad iqbal,0,0,1,0
+638,"Rehman, Zaynab",14,"Rehman, Zaynab","Rehman, Zaynab","REHMAN, ZAYNAB","rehman, zaynab",0,0,0,0
+639,Fatima Warraich,15,Fatima Warraich,Fatima Warraich,FATIMA WARRAICH,fatima warraich,0,0,0,0
+640,Sajid Butt,10,Sajid Butt,Sajid Butt,SAJID BUTT,sajid butt,0,0,0,0
+641,RABIA KHAN,10,RABIA KHAN,RABIA KHAN,RABIA KHAN,rabia khan,0,0,1,0
+642,zoya khalil,11,zoya khalil,zoya khalil,ZOYA KHALIL,zoya khalil,0,0,0,1
+643,nasir akhtar,12,nasir akhtar,nasir akhtar,NASIR AKHTAR,nasir akhtar,0,0,0,1
+644,Danish Cheema,13,Danish Cheema,Danish Cheema,DANISH CHEEMA,danish cheema,0,0,0,0
+645,Talha Anwar,11,Talha Anwar,Talha Anwar,TALHA ANWAR,talha anwar,0,0,0,0
+646,DANISH ALI,10,DANISH ALI,DANISH ALI,DANISH ALI,danish ali,0,0,1,0
+647,Maryam  Anwar,13,Maryam  Anwar,Maryam Anwar,MARYAM  ANWAR,maryam  anwar,0,1,0,0
+648,Maryam Rafiq,12,Maryam Rafiq,Maryam Rafiq,MARYAM RAFIQ,maryam rafiq,0,0,0,0
+649,  Imran   Awan ,15,Imran   Awan,Imran Awan,IMRAN   AWAN,imran   awan,1,1,0,0
+650,Naveed Malik,12,Naveed Malik,Naveed Malik,NAVEED MALIK,naveed malik,0,0,0,0
+651,Muhammad Siddiqui,17,Muhammad Siddiqui,Muhammad Siddiqui,MUHAMMAD SIDDIQUI,muhammad siddiqui,0,0,0,0
+652,Khalid Bhatti,13,Khalid Bhatti,Khalid Bhatti,KHALID BHATTI,khalid bhatti,0,0,0,0
+653,Asif Khan,9,Asif Khan,Asif Khan,ASIF KHAN,asif khan,0,0,0,0
+654,omar mahmood,12,omar mahmood,omar mahmood,OMAR MAHMOOD,omar mahmood,0,0,0,1
+655,Hassan Hussain,14,Hassan Hussain,Hassan Hussain,HASSAN HUSSAIN,hassan hussain,0,0,0,0
+656,Kiran Siddiqui,14,Kiran Siddiqui,Kiran Siddiqui,KIRAN SIDDIQUI,kiran siddiqui,0,0,0,0
+657,NADIA AHMED,11,NADIA AHMED,NADIA AHMED,NADIA AHMED,nadia ahmed,0,0,1,0
+658,Waqas Awan,10,Waqas Awan,Waqas Awan,WAQAS AWAN,waqas awan,0,0,0,0
+659,Shazia Warraich,15,Shazia Warraich,Shazia Warraich,SHAZIA WARRAICH,shazia warraich,0,0,0,0
+660,Tariq Rahman,12,Tariq Rahman,Tariq Rahman,TARIQ RAHMAN,tariq rahman,0,0,0,0
+661,"Iqbal, Talha",12,"Iqbal, Talha","Iqbal, Talha","IQBAL, TALHA","iqbal, talha",0,0,0,0
+662,HAFSA NAWAZ,11,HAFSA NAWAZ,HAFSA NAWAZ,HAFSA NAWAZ,hafsa nawaz,0,0,1,0
+663,Omar  Siddiqui,14,Omar  Siddiqui,Omar Siddiqui,OMAR  SIDDIQUI,omar  siddiqui,0,1,0,0
+664,KHALID RAHMAN,13,KHALID RAHMAN,KHALID RAHMAN,KHALID RAHMAN,khalid rahman,0,0,1,0
+665,Kiran Raza,10,Kiran Raza,Kiran Raza,KIRAN RAZA,kiran raza,0,0,0,0
+666,  Mahnoor   Rafiq ,18,Mahnoor   Rafiq,Mahnoor Rafiq,MAHNOOR   RAFIQ,mahnoor   rafiq,1,1,0,0
+667,SAJID RAFIQ,11,SAJID RAFIQ,SAJID RAFIQ,SAJID RAFIQ,sajid rafiq,0,0,1,0
+668,sajid anwar,11,sajid anwar,sajid anwar,SAJID ANWAR,sajid anwar,0,0,0,1
+669,Usman Sheikh,12,Usman Sheikh,Usman Sheikh,USMAN SHEIKH,usman sheikh,0,0,0,0
+670,Ahmed Ali,9,Ahmed Ali,Ahmed Ali,AHMED ALI,ahmed ali,0,0,0,0
+671,Madonna,7,Madonna,Madonna,MADONNA,madonna,0,0,0,0
+672,ASIF AKHTAR,11,ASIF AKHTAR,ASIF AKHTAR,ASIF AKHTAR,asif akhtar,0,0,1,0
+673,KIRAN IQBAL,11,KIRAN IQBAL,KIRAN IQBAL,KIRAN IQBAL,kiran iqbal,0,0,1,0
+674,  Ahmed   Farooqui ,19,Ahmed   Farooqui,Ahmed Farooqui,AHMED   FAROOQUI,ahmed   farooqui,1,1,0,0
+675,"Iqbal, Amna",11,"Iqbal, Amna","Iqbal, Amna","IQBAL, AMNA","iqbal, amna",0,0,0,0
+676,Iqra Ali,8,Iqra Ali,Iqra Ali,IQRA ALI,iqra ali,0,0,0,0
+677,Haris Shah,10,Haris Shah,Haris Shah,HARIS SHAH,haris shah,0,0,0,0
+678,  Faisal   Warraich ,20,Faisal   Warraich,Faisal Warraich,FAISAL   WARRAICH,faisal   warraich,1,1,0,0
+679,Saad Tariq,10,Saad Tariq,Saad Tariq,SAAD TARIQ,saad tariq,0,0,0,0
+680,eman rafiq,10,eman rafiq,eman rafiq,EMAN RAFIQ,eman rafiq,0,0,0,1
+681,ASIF SHAH,9,ASIF SHAH,ASIF SHAH,ASIF SHAH,asif shah,0,0,1,0
+682,Hafsa Akhtar,12,Hafsa Akhtar,Hafsa Akhtar,HAFSA AKHTAR,hafsa akhtar,0,0,0,0
+683,anum ali,8,anum ali,anum ali,ANUM ALI,anum ali,0,0,0,1
+684,Adnan Gillani,13,Adnan Gillani,Adnan Gillani,ADNAN GILLANI,adnan gillani,0,0,0,0
+685,Talha  Siddiqui,15,Talha  Siddiqui,Talha Siddiqui,TALHA  SIDDIQUI,talha  siddiqui,0,1,0,0
+686,farah khan,10,farah khan,farah khan,FARAH KHAN,farah khan,0,0,0,1
+687,Ayesha Awan,11,Ayesha Awan,Ayesha Awan,AYESHA AWAN,ayesha awan,0,0,0,0
+688,ali anwar,9,ali anwar,ali anwar,ALI ANWAR,ali anwar,0,0,0,1
+689,Mr. Iqra Sharif,15,Mr. Iqra Sharif,Mr. Iqra Sharif,MR. IQRA SHARIF,mr. iqra sharif,0,0,0,0
+690,Omar Aslam,10,Omar Aslam,Omar Aslam,OMAR ASLAM,omar aslam,0,0,0,0
+691,TARIQ JAVED,11,TARIQ JAVED,TARIQ JAVED,TARIQ JAVED,tariq javed,0,0,1,0
+692,Iqra Gillani,12,Iqra Gillani,Iqra Gillani,IQRA GILLANI,iqra gillani,0,0,0,0
+693,AREEBA HASHMI,13,AREEBA HASHMI,AREEBA HASHMI,AREEBA HASHMI,areeba hashmi,0,0,1,0
+694,Omar Tariq,10,Omar Tariq,Omar Tariq,OMAR TARIQ,omar tariq,0,0,0,0
+695,OMAR BHATTI,11,OMAR BHATTI,OMAR BHATTI,OMAR BHATTI,omar bhatti,0,0,1,0
+696,Sajid Malik,11,Sajid Malik,Sajid Malik,SAJID MALIK,sajid malik,0,0,0,0
+697,Amna Tariq,10,Amna Tariq,Amna Tariq,AMNA TARIQ,amna tariq,0,0,0,0
+698,Nadia Ansari,12,Nadia Ansari,Nadia Ansari,NADIA ANSARI,nadia ansari,0,0,0,0
+699,Eman Mehmood,12,Eman Mehmood,Eman Mehmood,EMAN MEHMOOD,eman mehmood,0,0,0,0
+700,AREEBA IQBAL,12,AREEBA IQBAL,AREEBA IQBAL,AREEBA IQBAL,areeba iqbal,0,0,1,0
+701,  Mahnoor   Butt ,17,Mahnoor   Butt,Mahnoor Butt,MAHNOOR   BUTT,mahnoor   butt,1,1,0,0
+702,"Hussain, Khadija",16,"Hussain, Khadija","Hussain, Khadija","HUSSAIN, KHADIJA","hussain, khadija",0,0,0,0
+703,Zoya Javed,10,Zoya Javed,Zoya Javed,ZOYA JAVED,zoya javed,0,0,0,0
+704,Rabia Nawaz,11,Rabia Nawaz,Rabia Nawaz,RABIA NAWAZ,rabia nawaz,0,0,0,0
+705,Khadija Ali,11,Khadija Ali,Khadija Ali,KHADIJA ALI,khadija ali,0,0,0,0
+706,AISHA RAZA,10,AISHA RAZA,AISHA RAZA,AISHA RAZA,aisha raza,0,0,1,0
+707,  Farah   Bhatti ,17,Farah   Bhatti,Farah Bhatti,FARAH   BHATTI,farah   bhatti,1,1,0,0
+708,Laiba Warraich,14,Laiba Warraich,Laiba Warraich,LAIBA WARRAICH,laiba warraich,0,0,0,0
+709,Hamza Bhatti,12,Hamza Bhatti,Hamza Bhatti,HAMZA BHATTI,hamza bhatti,0,0,0,0
+710,HASSAN GILLANI,14,HASSAN GILLANI,HASSAN GILLANI,HASSAN GILLANI,hassan gillani,0,0,1,0
+711,Hasan Bhatti,12,Hasan Bhatti,Hasan Bhatti,HASAN BHATTI,hasan bhatti,0,0,0,0
+712,amna nawaz,10,amna nawaz,amna nawaz,AMNA NAWAZ,amna nawaz,0,0,0,1
+713,Arslan Warraich,15,Arslan Warraich,Arslan Warraich,ARSLAN WARRAICH,arslan warraich,0,0,0,0
+714,NASIR JAVED,11,NASIR JAVED,NASIR JAVED,NASIR JAVED,nasir javed,0,0,1,0
+715,Yusuf Aziz,10,Yusuf Aziz,Yusuf Aziz,YUSUF AZIZ,yusuf aziz,0,0,0,0
+716,  Zoya   Sharif ,16,Zoya   Sharif,Zoya Sharif,ZOYA   SHARIF,zoya   sharif,1,1,0,0
+717,Mrs. Bilal Warraich,19,Mrs. Bilal Warraich,Mrs. Bilal Warraich,MRS. BILAL WARRAICH,mrs. bilal warraich,0,0,0,0
+718,Amna Mehmood,12,Amna Mehmood,Amna Mehmood,AMNA MEHMOOD,amna mehmood,0,0,0,0
+719,Mrs. Omar Malik,15,Mrs. Omar Malik,Mrs. Omar Malik,MRS. OMAR MALIK,mrs. omar malik,0,0,0,0
+720,Danish Farooqui,15,Danish Farooqui,Danish Farooqui,DANISH FAROOQUI,danish farooqui,0,0,0,0
+721,Amina Khalil,12,Amina Khalil,Amina Khalil,AMINA KHALIL,amina khalil,0,0,0,0
+722,bilal chaudhry,14,bilal chaudhry,bilal chaudhry,BILAL CHAUDHRY,bilal chaudhry,0,0,0,1
+723,"Cheema, Zoya",12,"Cheema, Zoya","Cheema, Zoya","CHEEMA, ZOYA","cheema, zoya",0,0,0,0
+724,Mr. Naveed Akhtar,17,Mr. Naveed Akhtar,Mr. Naveed Akhtar,MR. NAVEED AKHTAR,mr. naveed akhtar,0,0,0,0
+725,"Hussain, Laiba",14,"Hussain, Laiba","Hussain, Laiba","HUSSAIN, LAIBA","hussain, laiba",0,0,0,0
+726,KHALID SHARIF,13,KHALID SHARIF,KHALID SHARIF,KHALID SHARIF,khalid sharif,0,0,1,0
+727,saad ali,8,saad ali,saad ali,SAAD ALI,saad ali,0,0,0,1
+728,Shazia Iqbal,12,Shazia Iqbal,Shazia Iqbal,SHAZIA IQBAL,shazia iqbal,0,0,0,0
+729,KHADIJA AWAN,12,KHADIJA AWAN,KHADIJA AWAN,KHADIJA AWAN,khadija awan,0,0,1,0
+730,Nadia Sheikh,12,Nadia Sheikh,Nadia Sheikh,NADIA SHEIKH,nadia sheikh,0,0,0,0
+731,arslan farooqui,15,arslan farooqui,arslan farooqui,ARSLAN FAROOQUI,arslan farooqui,0,0,0,1
+732,FARAH AWAN,10,FARAH AWAN,FARAH AWAN,FARAH AWAN,farah awan,0,0,1,0
+733,Miss Usman Mehmood,18,Miss Usman Mehmood,Miss Usman Mehmood,MISS USMAN MEHMOOD,miss usman mehmood,0,0,0,0
+734,Danish Gillani,14,Danish Gillani,Danish Gillani,DANISH GILLANI,danish gillani,0,0,0,0
+735,yusuf rafiq,11,yusuf rafiq,yusuf rafiq,YUSUF RAFIQ,yusuf rafiq,0,0,0,1
+736,Amna Khalil,11,Amna Khalil,Amna Khalil,AMNA KHALIL,amna khalil,0,0,0,0
+737,Mrs. Anum Butt,14,Mrs. Anum Butt,Mrs. Anum Butt,MRS. ANUM BUTT,mrs. anum butt,0,0,0,0
+738,Zainab Warraich,15,Zainab Warraich,Zainab Warraich,ZAINAB WARRAICH,zainab warraich,0,0,0,0
+739,  Mahnoor   Butt ,17,Mahnoor   Butt,Mahnoor Butt,MAHNOOR   BUTT,mahnoor   butt,1,1,0,0
+740,Sajid Warraich,14,Sajid Warraich,Sajid Warraich,SAJID WARRAICH,sajid warraich,0,0,0,0
+741,Naveed Sheikh,13,Naveed Sheikh,Naveed Sheikh,NAVEED SHEIKH,naveed sheikh,0,0,0,0
+742,  Ali   Hussain ,16,Ali   Hussain,Ali Hussain,ALI   HUSSAIN,ali   hussain,1,1,0,0
+743,sadia ali,9,sadia ali,sadia ali,SADIA ALI,sadia ali,0,0,0,1
+744,talha raza,10,talha raza,talha raza,TALHA RAZA,talha raza,0,0,0,1
+745,Kamran Aziz,11,Kamran Aziz,Kamran Aziz,KAMRAN AZIZ,kamran aziz,0,0,0,0
+746,mariam anwar,12,mariam anwar,mariam anwar,MARIAM ANWAR,mariam anwar,0,0,0,1
+747,Mrs. Danish Farooqui,20,Mrs. Danish Farooqui,Mrs. Danish Farooqui,MRS. DANISH FAROOQUI,mrs. danish farooqui,0,0,0,0
+748,KHADIJA WARRAICH,16,KHADIJA WARRAICH,KHADIJA WARRAICH,KHADIJA WARRAICH,khadija warraich,0,0,1,0
+749,Usman Hussain,13,Usman Hussain,Usman Hussain,USMAN HUSSAIN,usman hussain,0,0,0,0
+750,ANUM ASLAM,10,ANUM ASLAM,ANUM ASLAM,ANUM ASLAM,anum aslam,0,0,1,0
+751,KIRAN RAZA,10,KIRAN RAZA,KIRAN RAZA,KIRAN RAZA,kiran raza,0,0,1,0
+752,HIRA HUSSEIN,12,HIRA HUSSEIN,HIRA HUSSEIN,HIRA HUSSEIN,hira hussein,0,0,1,0
+753,RIZWAN RAFIQ,12,RIZWAN RAFIQ,RIZWAN RAFIQ,RIZWAN RAFIQ,rizwan rafiq,0,0,1,0
+754,Ali Anwar,9,Ali Anwar,Ali Anwar,ALI ANWAR,ali anwar,0,0,0,0
+755,AISHA SALEEM,12,AISHA SALEEM,AISHA SALEEM,AISHA SALEEM,aisha saleem,0,0,1,0
+756,ALI FAROOQUI,12,ALI FAROOQUI,ALI FAROOQUI,ALI FAROOQUI,ali farooqui,0,0,1,0
+757,"Butt, Anum",10,"Butt, Anum","Butt, Anum","BUTT, ANUM","butt, anum",0,0,0,0
+758,Mrs. Asif Farooqui,18,Mrs. Asif Farooqui,Mrs. Asif Farooqui,MRS. ASIF FAROOQUI,mrs. asif farooqui,0,0,0,0
+759,Nasir Aziz,10,Nasir Aziz,Nasir Aziz,NASIR AZIZ,nasir aziz,0,0,0,0
+760,ASIF HUSSAIN,12,ASIF HUSSAIN,ASIF HUSSAIN,ASIF HUSSAIN,asif hussain,0,0,1,0
+761,ADNAN SALEEM,12,ADNAN SALEEM,ADNAN SALEEM,ADNAN SALEEM,adnan saleem,0,0,1,0
+762,iqra gillani,12,iqra gillani,iqra gillani,IQRA GILLANI,iqra gillani,0,0,0,1
+763,  Eman   Tariq ,15,Eman   Tariq,Eman Tariq,EMAN   TARIQ,eman   tariq,1,1,0,0
+764,Farah Bhatti,12,Farah Bhatti,Farah Bhatti,FARAH BHATTI,farah bhatti,0,0,0,0
+765,Faisal Hashmi,13,Faisal Hashmi,Faisal Hashmi,FAISAL HASHMI,faisal hashmi,0,0,0,0
+766,Hassan Shah,11,Hassan Shah,Hassan Shah,HASSAN SHAH,hassan shah,0,0,0,0
+767,rizwan gillani,14,rizwan gillani,rizwan gillani,RIZWAN GILLANI,rizwan gillani,0,0,0,1
+768,SHAZIA TARIQ,12,SHAZIA TARIQ,SHAZIA TARIQ,SHAZIA TARIQ,shazia tariq,0,0,1,0
+769,Miss Ali Gillani,16,Miss Ali Gillani,Miss Ali Gillani,MISS ALI GILLANI,miss ali gillani,0,0,0,0
+770,  Fatima   Nawaz ,17,Fatima   Nawaz,Fatima Nawaz,FATIMA   NAWAZ,fatima   nawaz,1,1,0,0
+771,zoya khalil,11,zoya khalil,zoya khalil,ZOYA KHALIL,zoya khalil,0,0,0,1
+772,  Zain   Ansari ,16,Zain   Ansari,Zain Ansari,ZAIN   ANSARI,zain   ansari,1,1,0,0
+773,Usman Sharif,12,Usman Sharif,Usman Sharif,USMAN SHARIF,usman sharif,0,0,0,0
+774,Mr. Eman Tariq,14,Mr. Eman Tariq,Mr. Eman Tariq,MR. EMAN TARIQ,mr. eman tariq,0,0,0,0
+775,faisal ali,10,faisal ali,faisal ali,FAISAL ALI,faisal ali,0,0,0,1
+776,Eman Rahman,11,Eman Rahman,Eman Rahman,EMAN RAHMAN,eman rahman,0,0,0,0
+777,"Javed, Eman",11,"Javed, Eman","Javed, Eman","JAVED, EMAN","javed, eman",0,0,0,0
+778,Mrs. Sana Malik,15,Mrs. Sana Malik,Mrs. Sana Malik,MRS. SANA MALIK,mrs. sana malik,0,0,0,0
+779,Miss Khalid Rahman,18,Miss Khalid Rahman,Miss Khalid Rahman,MISS KHALID RAHMAN,miss khalid rahman,0,0,0,0
+780,  Hamza   Khan ,15,Hamza   Khan,Hamza Khan,HAMZA   KHAN,hamza   khan,1,1,0,0
+781,Mrs. Ali Rafiq,14,Mrs. Ali Rafiq,Mrs. Ali Rafiq,MRS. ALI RAFIQ,mrs. ali rafiq,0,0,0,0
+782,HAFSA FAROOQUI,14,HAFSA FAROOQUI,HAFSA FAROOQUI,HAFSA FAROOQUI,hafsa farooqui,0,0,1,0
+783,"Iqbal, Mahnoor",14,"Iqbal, Mahnoor","Iqbal, Mahnoor","IQBAL, MAHNOOR","iqbal, mahnoor",0,0,0,0
+784,Nadia Sharif,12,Nadia Sharif,Nadia Sharif,NADIA SHARIF,nadia sharif,0,0,0,0
+785,Nadia Awan,10,Nadia Awan,Nadia Awan,NADIA AWAN,nadia awan,0,0,0,0
+786,  Omar   Javed ,15,Omar   Javed,Omar Javed,OMAR   JAVED,omar   javed,1,1,0,0
+787,  Hira   Butt ,14,Hira   Butt,Hira Butt,HIRA   BUTT,hira   butt,1,1,0,0
+788,"Akhtar, Asif",12,"Akhtar, Asif","Akhtar, Asif","AKHTAR, ASIF","akhtar, asif",0,0,0,0
+789,TARIQ ANWAR,11,TARIQ ANWAR,TARIQ ANWAR,TARIQ ANWAR,tariq anwar,0,0,1,0
+790,Mahnoor Rahman,14,Mahnoor Rahman,Mahnoor Rahman,MAHNOOR RAHMAN,mahnoor rahman,0,0,0,0
+791,nasir gillani,13,nasir gillani,nasir gillani,NASIR GILLANI,nasir gillani,0,0,0,1
+792,"Aslam, Hafsa",12,"Aslam, Hafsa","Aslam, Hafsa","ASLAM, HAFSA","aslam, hafsa",0,0,0,0
+793,hira butt,9,hira butt,hira butt,HIRA BUTT,hira butt,0,0,0,1
+794,Muhammad Farooqui,17,Muhammad Farooqui,Muhammad Farooqui,MUHAMMAD FAROOQUI,muhammad farooqui,0,0,0,0
+795,Yousuf Khalil,13,Yousuf Khalil,Yousuf Khalil,YOUSUF KHALIL,yousuf khalil,0,0,0,0
+796,Areeba Akhtar,13,Areeba Akhtar,Areeba Akhtar,AREEBA AKHTAR,areeba akhtar,0,0,0,0
+797,Hassan Malik,12,Hassan Malik,Hassan Malik,HASSAN MALIK,hassan malik,0,0,0,0
+798,SAAD KHALIL,11,SAAD KHALIL,SAAD KHALIL,SAAD KHALIL,saad khalil,0,0,1,0
+799,sajid mehmood,13,sajid mehmood,sajid mehmood,SAJID MEHMOOD,sajid mehmood,0,0,0,1
+800,laiba akhtar,12,laiba akhtar,laiba akhtar,LAIBA AKHTAR,laiba akhtar,0,0,0,1
+801,"Quraishi, Yousuf",16,"Quraishi, Yousuf","Quraishi, Yousuf","QURAISHI, YOUSUF","quraishi, yousuf",0,0,0,0
+802,"Rafiq, Anum",11,"Rafiq, Anum","Rafiq, Anum","RAFIQ, ANUM","rafiq, anum",0,0,0,0
+803,Eman Rehman,11,Eman Rehman,Eman Rehman,EMAN REHMAN,eman rehman,0,0,0,0
+804,  Tariq   Javed ,16,Tariq   Javed,Tariq Javed,TARIQ   JAVED,tariq   javed,1,1,0,0
+805,Miss Shazia Cheema,18,Miss Shazia Cheema,Miss Shazia Cheema,MISS SHAZIA CHEEMA,miss shazia cheema,0,0,0,0
+806,Saad Aslam,10,Saad Aslam,Saad Aslam,SAAD ASLAM,saad aslam,0,0,0,0
+807,HIRA ASLAM,10,HIRA ASLAM,HIRA ASLAM,HIRA ASLAM,hira aslam,0,0,1,0
+808,Ayesha Khalil,13,Ayesha Khalil,Ayesha Khalil,AYESHA KHALIL,ayesha khalil,0,0,0,0
+809,  Naveed   Chaudhry ,20,Naveed   Chaudhry,Naveed Chaudhry,NAVEED   CHAUDHRY,naveed   chaudhry,1,1,0,0
+810,AREEBA MALIK,12,AREEBA MALIK,AREEBA MALIK,AREEBA MALIK,areeba malik,0,0,1,0
+811,Shazia Ali,10,Shazia Ali,Shazia Ali,SHAZIA ALI,shazia ali,0,0,0,0
+812,Khalid Bhatti,13,Khalid Bhatti,Khalid Bhatti,KHALID BHATTI,khalid bhatti,0,0,0,0
+813,Nasir Warraich,14,Nasir Warraich,Nasir Warraich,NASIR WARRAICH,nasir warraich,0,0,0,0
+814,RABIA ASLAM,11,RABIA ASLAM,RABIA ASLAM,RABIA ASLAM,rabia aslam,0,0,1,0
+815,Zain Hussain,12,Zain Hussain,Zain Hussain,ZAIN HUSSAIN,zain hussain,0,0,0,0

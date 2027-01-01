@@ -1,0 +1,816 @@
+customer_id,email_raw,email_flat,email_local,email_domain,at_count,email_status,email_reason,email_clean,email_canonical
+1,faisaljaved@gmail.com,faisaljaved@gmail.com,faisaljaved,gmail.com,1,valid,ok,faisaljaved@gmail.com,faisaljaved@gmail.com
+2,IQRA.ANSARI@HOTMAIL.COM,iqra.ansari@hotmail.com,iqra.ansari,hotmail.com,1,fixed,ok,iqra.ansari@hotmail.com,iqra.ansari@hotmail.com
+3,,,,,0,missing,missing,,
+4,fatima.cheema@outlook.com,fatima.cheema@outlook.com,fatima.cheema,outlook.com,1,valid,ok,fatima.cheema@outlook.com,fatima.cheema@outlook.com
+5,  hira.javed@yahoo.com ,hira.javed@yahoo.com,hira.javed,yahoo.com,1,fixed,ok,hira.javed@yahoo.com,hira.javed@yahoo.com
+6,naveed.farooqui@outlook.com,naveed.farooqui@outlook.com,naveed.farooqui,outlook.com,1,valid,ok,naveed.farooqui@outlook.com,naveed.farooqui@outlook.com
+7,ARSLAN.SHAH@HOTMAIL.COM,arslan.shah@hotmail.com,arslan.shah,hotmail.com,1,fixed,ok,arslan.shah@hotmail.com,arslan.shah@hotmail.com
+8,SADIA.CHAUDHRY@HOTMAIL.COM,sadia.chaudhry@hotmail.com,sadia.chaudhry,hotmail.com,1,fixed,ok,sadia.chaudhry@hotmail.com,sadia.chaudhry@hotmail.com
+9,,,,,0,missing,missing,,
+10,,,,,0,missing,missing,,
+11,,,,,0,missing,missing,,
+12,ayesha.tariq@outlook.com,ayesha.tariq@outlook.com,ayesha.tariq,outlook.com,1,valid,ok,ayesha.tariq@outlook.com,ayesha.tariq@outlook.com
+13,areeba.ahmed169@gmail.com,areeba.ahmed169@gmail.com,areeba.ahmed169,gmail.com,1,valid,ok,areeba.ahmed169@gmail.com,areebaahmed169@gmail.com
+14,  tariq.farooqui+shop@gmail.com ,tariq.farooqui+shop@gmail.com,tariq.farooqui+shop,gmail.com,1,fixed,ok,tariq.farooqui+shop@gmail.com,tariqfarooqui@gmail.com
+15,waqas.warraich@outlook.com,waqas.warraich@outlook.com,waqas.warraich,outlook.com,1,valid,ok,waqas.warraich@outlook.com,waqas.warraich@outlook.com
+16,,,,,0,missing,missing,,
+17,SANA.IQBAL@OUTLOOK.COM,sana.iqbal@outlook.com,sana.iqbal,outlook.com,1,fixed,ok,sana.iqbal@outlook.com,sana.iqbal@outlook.com
+18,noor.anwar@gmail.com,noor.anwar@gmail.com,noor.anwar,gmail.com,1,valid,ok,noor.anwar@gmail.com,nooranwar@gmail.com
+19,danishfarooqui@hotmail.com,danishfarooqui@hotmail.com,danishfarooqui,hotmail.com,1,valid,ok,danishfarooqui@hotmail.com,danishfarooqui@hotmail.com
+20,zain.khalil@googlemail.com,zain.khalil@googlemail.com,zain.khalil,googlemail.com,1,valid,ok,zain.khalil@googlemail.com,zainkhalil@gmail.com
+21,HAFSA.SIDDIQUI@HOTMAIL.COM,hafsa.siddiqui@hotmail.com,hafsa.siddiqui,hotmail.com,1,fixed,ok,hafsa.siddiqui@hotmail.com,hafsa.siddiqui@hotmail.com
+22,imran.rahman@hotmail.com,imran.rahman@hotmail.com,imran.rahman,hotmail.com,1,valid,ok,imran.rahman@hotmail.com,imran.rahman@hotmail.com
+23,kiran.gillani@gmail.com,kiran.gillani@gmail.com,kiran.gillani,gmail.com,1,valid,ok,kiran.gillani@gmail.com,kirangillani@gmail.com
+24,  imran.sharif@gmail.com ,imran.sharif@gmail.com,imran.sharif,gmail.com,1,fixed,ok,imran.sharif@gmail.com,imransharif@gmail.com
+25,farah.javed137@gmail.com,farah.javed137@gmail.com,farah.javed137,gmail.com,1,valid,ok,farah.javed137@gmail.com,farahjaved137@gmail.com
+26,usman.khan@outlook.com,usman.khan@outlook.com,usman.khan,outlook.com,1,valid,ok,usman.khan@outlook.com,usman.khan@outlook.com
+27,  anum.bhatti@gmail.com ,anum.bhatti@gmail.com,anum.bhatti,gmail.com,1,fixed,ok,anum.bhatti@gmail.com,anumbhatti@gmail.com
+28,shahid.akhtar@gmail.com,shahid.akhtar@gmail.com,shahid.akhtar,gmail.com,1,valid,ok,shahid.akhtar@gmail.com,shahidakhtar@gmail.com
+29,mahnoor.ahmed@gmail.com,mahnoor.ahmed@gmail.com,mahnoor.ahmed,gmail.com,1,valid,ok,mahnoor.ahmed@gmail.com,mahnoorahmed@gmail.com
+30,zain.malik@yahoo.com,zain.malik@yahoo.com,zain.malik,yahoo.com,1,valid,ok,zain.malik@yahoo.com,zain.malik@yahoo.com
+31,ali.hussain@googlemail.com,ali.hussain@googlemail.com,ali.hussain,googlemail.com,1,valid,ok,ali.hussain@googlemail.com,alihussain@gmail.com
+32,rabia.raza@yahoo.com,rabia.raza@yahoo.com,rabia.raza,yahoo.com,1,valid,ok,rabia.raza@yahoo.com,rabia.raza@yahoo.com
+33,NOOR.WARRAICH@OUTLOOK.COM,noor.warraich@outlook.com,noor.warraich,outlook.com,1,fixed,ok,noor.warraich@outlook.com,noor.warraich@outlook.com
+34,EMAN.CHEEMA@GOOGLEMAIL.COM,eman.cheema@googlemail.com,eman.cheema,googlemail.com,1,fixed,ok,eman.cheema@googlemail.com,emancheema@gmail.com
+35,imran.hashmi@outlook.com,imran.hashmi@outlook.com,imran.hashmi,outlook.com,1,valid,ok,imran.hashmi@outlook.com,imran.hashmi@outlook.com
+36,sajid.mehmood @ yahoo.com,sajid.mehmood@yahoo.com,sajid.mehmood,yahoo.com,1,fixed,ok,sajid.mehmood@yahoo.com,sajid.mehmood@yahoo.com
+37,.talha.malik@gmail.com,.talha.malik@gmail.com,.talha.malik,gmail.com,1,invalid,local_dot_edge,,
+38,ZOYA.JAVED+SHOP@HOTMAIL.COM,zoya.javed+shop@hotmail.com,zoya.javed+shop,hotmail.com,1,fixed,ok,zoya.javed+shop@hotmail.com,zoya.javed@hotmail.com
+39,tariq.anwar@gmail.com,tariq.anwar@gmail.com,tariq.anwar,gmail.com,1,valid,ok,tariq.anwar@gmail.com,tariqanwar@gmail.com
+40,ali.aziz@yahoo.com,ali.aziz@yahoo.com,ali.aziz,yahoo.com,1,valid,ok,ali.aziz@yahoo.com,ali.aziz@yahoo.com
+41,fatima.javed@gmail.com,fatima.javed@gmail.com,fatima.javed,gmail.com,1,valid,ok,fatima.javed@gmail.com,fatimajaved@gmail.com
+42,  khalid.warraich@yahoo.com ,khalid.warraich@yahoo.com,khalid.warraich,yahoo.com,1,fixed,ok,khalid.warraich@yahoo.com,khalid.warraich@yahoo.com
+43,amina.hashmi@hotmail.com,amina.hashmi@hotmail.com,amina.hashmi,hotmail.com,1,valid,ok,amina.hashmi@hotmail.com,amina.hashmi@hotmail.com
+44,  faisal.akhtar@gmail.com ,faisal.akhtar@gmail.com,faisal.akhtar,gmail.com,1,fixed,ok,faisal.akhtar@gmail.com,faisalakhtar@gmail.com
+45,AREEBA.AHMED@GMAIL.COM,areeba.ahmed@gmail.com,areeba.ahmed,gmail.com,1,fixed,ok,areeba.ahmed@gmail.com,areebaahmed@gmail.com
+46,amnabutt@outlook.com,amnabutt@outlook.com,amnabutt,outlook.com,1,valid,ok,amnabutt@outlook.com,amnabutt@outlook.com
+47,omar.ansari@gmail.com,omar.ansari@gmail.com,omar.ansari,gmail.com,1,valid,ok,omar.ansari@gmail.com,omaransari@gmail.com
+48,shazia.warraich@yahoo.com,shazia.warraich@yahoo.com,shazia.warraich,yahoo.com,1,valid,ok,shazia.warraich@yahoo.com,shazia.warraich@yahoo.com
+49,talha.bhatti@outlook.com,talha.bhatti@outlook.com,talha.bhatti,outlook.com,1,valid,ok,talha.bhatti@outlook.com,talha.bhatti@outlook.com
+50,yusuf.qureshi887@gmail.com,yusuf.qureshi887@gmail.com,yusuf.qureshi887,gmail.com,1,valid,ok,yusuf.qureshi887@gmail.com,yusufqureshi887@gmail.com
+51,tariq.warraich@gmail.com,tariq.warraich@gmail.com,tariq.warraich,gmail.com,1,valid,ok,tariq.warraich@gmail.com,tariqwarraich@gmail.com
+52,hafsa.aslam+shop@yahoo.com,hafsa.aslam+shop@yahoo.com,hafsa.aslam+shop,yahoo.com,1,valid,ok,hafsa.aslam+shop@yahoo.com,hafsa.aslam@yahoo.com
+53,ayesharaza@yahoo.com,ayesharaza@yahoo.com,ayesharaza,yahoo.com,1,valid,ok,ayesharaza@yahoo.com,ayesharaza@yahoo.com
+54,LAIBA.AKHTAR199@OUTLOOK.COM,laiba.akhtar199@outlook.com,laiba.akhtar199,outlook.com,1,fixed,ok,laiba.akhtar199@outlook.com,laiba.akhtar199@outlook.com
+55,areeba.hussain@gmail.com,areeba.hussain@gmail.com,areeba.hussain,gmail.com,1,valid,ok,areeba.hussain@gmail.com,areebahussain@gmail.com
+56,danish.chaudhry@yahoo.com,danish.chaudhry@yahoo.com,danish.chaudhry,yahoo.com,1,valid,ok,danish.chaudhry@yahoo.com,danish.chaudhry@yahoo.com
+57,hassan.javed@outlook.com,hassan.javed@outlook.com,hassan.javed,outlook.com,1,valid,ok,hassan.javed@outlook.com,hassan.javed@outlook.com
+58,yusuf.qureshi@gmail.com,yusuf.qureshi@gmail.com,yusuf.qureshi,gmail.com,1,valid,ok,yusuf.qureshi@gmail.com,yusufqureshi@gmail.com
+59,alibutt@yahoo.com,alibutt@yahoo.com,alibutt,yahoo.com,1,valid,ok,alibutt@yahoo.com,alibutt@yahoo.com
+60,mehwish.mehmood@gmail.com,mehwish.mehmood@gmail.com,mehwish.mehmood,gmail.com,1,valid,ok,mehwish.mehmood@gmail.com,mehwishmehmood@gmail.com
+61,,,,,0,missing,missing,,
+62,usman.ali@outlook.com,usman.ali@outlook.com,usman.ali,outlook.com,1,valid,ok,usman.ali@outlook.com,usman.ali@outlook.com
+63,muhammad.farooqui @ hotmail.com,muhammad.farooqui@hotmail.com,muhammad.farooqui,hotmail.com,1,fixed,ok,muhammad.farooqui@hotmail.com,muhammad.farooqui@hotmail.com
+64,IBRAHIM.GILLANI@YAHOO.COM,ibrahim.gillani@yahoo.com,ibrahim.gillani,yahoo.com,1,fixed,ok,ibrahim.gillani@yahoo.com,ibrahim.gillani@yahoo.com
+65,  eman.rafiq@googlemail.com ,eman.rafiq@googlemail.com,eman.rafiq,googlemail.com,1,fixed,ok,eman.rafiq@googlemail.com,emanrafiq@gmail.com
+66,,,,,0,missing,missing,,
+67,,,,,0,missing,missing,,
+68,zain.ali@hotmail.com,zain.ali@hotmail.com,zain.ali,hotmail.com,1,valid,ok,zain.ali@hotmail.com,zain.ali@hotmail.com
+69,arslan.warraich@hotmail.com,arslan.warraich@hotmail.com,arslan.warraich,hotmail.com,1,valid,ok,arslan.warraich@hotmail.com,arslan.warraich@hotmail.com
+70,muhammad.khalil@hotmail.com,muhammad.khalil@hotmail.com,muhammad.khalil,hotmail.com,1,valid,ok,muhammad.khalil@hotmail.com,muhammad.khalil@hotmail.com
+71,rabia.aslam@outlook.com,rabia.aslam@outlook.com,rabia.aslam,outlook.com,1,valid,ok,rabia.aslam@outlook.com,rabia.aslam@outlook.com
+72,  farah.hashmi@gmail.com ,farah.hashmi@gmail.com,farah.hashmi,gmail.com,1,fixed,ok,farah.hashmi@gmail.com,farahhashmi@gmail.com
+73,hafsa.farooqui@googlemail.com,hafsa.farooqui@googlemail.com,hafsa.farooqui,googlemail.com,1,valid,ok,hafsa.farooqui@googlemail.com,hafsafarooqui@gmail.com
+74,sadia.bhatti@yahoo.com,sadia.bhatti@yahoo.com,sadia.bhatti,yahoo.com,1,valid,ok,sadia.bhatti@yahoo.com,sadia.bhatti@yahoo.com
+75,areeba.mehmood@outlook.com,areeba.mehmood@outlook.com,areeba.mehmood,outlook.com,1,valid,ok,areeba.mehmood@outlook.com,areeba.mehmood@outlook.com
+76,MUHAMMAD.NAWAZ@OUTLOOK.COM,muhammad.nawaz@outlook.com,muhammad.nawaz,outlook.com,1,fixed,ok,muhammad.nawaz@outlook.com,muhammad.nawaz@outlook.com
+77,hamza.nawaz@gmail.com,hamza.nawaz@gmail.com,hamza.nawaz,gmail.com,1,valid,ok,hamza.nawaz@gmail.com,hamzanawaz@gmail.com
+78,waqas.siddiqui@gmail.com,waqas.siddiqui@gmail.com,waqas.siddiqui,gmail.com,1,valid,ok,waqas.siddiqui@gmail.com,waqassiddiqui@gmail.com
+79,noor.shah@gmail.com,noor.shah@gmail.com,noor.shah,gmail.com,1,valid,ok,noor.shah@gmail.com,noorshah@gmail.com
+80,OMAR.RAHMAN@GMAIL.COM,omar.rahman@gmail.com,omar.rahman,gmail.com,1,fixed,ok,omar.rahman@gmail.com,omarrahman@gmail.com
+81,eman.saleem@@gmail.com,eman.saleem@@gmail.com,eman.saleem,@gmail.com,2,invalid,multiple_at_signs,,
+82,rizwanansari@gmail.com,rizwanansari@gmail.com,rizwanansari,gmail.com,1,valid,ok,rizwanansari@gmail.com,rizwanansari@gmail.com
+83,,,,,0,missing,missing,,
+84,khalid.ali@yahoo.com,khalid.ali@yahoo.com,khalid.ali,yahoo.com,1,valid,ok,khalid.ali@yahoo.com,khalid.ali@yahoo.com
+85,rabia.gillani@gmail.com,rabia.gillani@gmail.com,rabia.gillani,gmail.com,1,valid,ok,rabia.gillani@gmail.com,rabiagillani@gmail.com
+86,SADIA.RAFIQ@HOTMAIL.COM,sadia.rafiq@hotmail.com,sadia.rafiq,hotmail.com,1,fixed,ok,sadia.rafiq@hotmail.com,sadia.rafiq@hotmail.com
+87,areeba.javed @ gmail.com,areeba.javed@gmail.com,areeba.javed,gmail.com,1,fixed,ok,areeba.javed@gmail.com,areebajaved@gmail.com
+88,  faisal.ali@hotmail.com ,faisal.ali@hotmail.com,faisal.ali,hotmail.com,1,fixed,ok,faisal.ali@hotmail.com,faisal.ali@hotmail.com
+89,imran.aziz@hotmail.com,imran.aziz@hotmail.com,imran.aziz,hotmail.com,1,valid,ok,imran.aziz@hotmail.com,imran.aziz@hotmail.com
+90,danish.gillani@googlemail.com,danish.gillani@googlemail.com,danish.gillani,googlemail.com,1,valid,ok,danish.gillani@googlemail.com,danishgillani@gmail.com
+91,naveed.qureshi@yahoo.com,naveed.qureshi@yahoo.com,naveed.qureshi,yahoo.com,1,valid,ok,naveed.qureshi@yahoo.com,naveed.qureshi@yahoo.com
+92,  mahnoor.anwar@gmail.com ,mahnoor.anwar@gmail.com,mahnoor.anwar,gmail.com,1,fixed,ok,mahnoor.anwar@gmail.com,mahnooranwar@gmail.com
+93,,,,,0,missing,missing,,
+94,KHADIJA.CHAUDHRY@GMAIL.COM,khadija.chaudhry@gmail.com,khadija.chaudhry,gmail.com,1,fixed,ok,khadija.chaudhry@gmail.com,khadijachaudhry@gmail.com
+95,ayesha.hashmi@yahoo.com,ayesha.hashmi@yahoo.com,ayesha.hashmi,yahoo.com,1,valid,ok,ayesha.hashmi@yahoo.com,ayesha.hashmi@yahoo.com
+96,,,,,0,missing,missing,,
+97,anum.khalil@gmail.com,anum.khalil@gmail.com,anum.khalil,gmail.com,1,valid,ok,anum.khalil@gmail.com,anumkhalil@gmail.com
+98,shaziaakhtar@yahoo.com,shaziaakhtar@yahoo.com,shaziaakhtar,yahoo.com,1,valid,ok,shaziaakhtar@yahoo.com,shaziaakhtar@yahoo.com
+99,ahmed.rahman @ yahoo.com,ahmed.rahman@yahoo.com,ahmed.rahman,yahoo.com,1,fixed,ok,ahmed.rahman@yahoo.com,ahmed.rahman@yahoo.com
+100,mahnoor.saleem@outlook.com,mahnoor.saleem@outlook.com,mahnoor.saleem,outlook.com,1,valid,ok,mahnoor.saleem@outlook.com,mahnoor.saleem@outlook.com
+101,zain.malik@hotmail.com,zain.malik@hotmail.com,zain.malik,hotmail.com,1,valid,ok,zain.malik@hotmail.com,zain.malik@hotmail.com
+102,talhanawaz@googlemail.com,talhanawaz@googlemail.com,talhanawaz,googlemail.com,1,valid,ok,talhanawaz@googlemail.com,talhanawaz@gmail.com
+103,AMNA.GILLANI@HOTMAIL.COM,amna.gillani@hotmail.com,amna.gillani,hotmail.com,1,fixed,ok,amna.gillani@hotmail.com,amna.gillani@hotmail.com
+104,sana.aziz@googlemail.com,sana.aziz@googlemail.com,sana.aziz,googlemail.com,1,valid,ok,sana.aziz@googlemail.com,sanaaziz@gmail.com
+105,,,,,0,missing,missing,,
+106,,,,,0,missing,missing,,
+107,,,,,0,missing,missing,,
+108,  abdullah.mehmood@gmail.com ,abdullah.mehmood@gmail.com,abdullah.mehmood,gmail.com,1,fixed,ok,abdullah.mehmood@gmail.com,abdullahmehmood@gmail.com
+109,  talha.ansari@gmail.com ,talha.ansari@gmail.com,talha.ansari,gmail.com,1,fixed,ok,talha.ansari@gmail.com,talhaansari@gmail.com
+110,,,,,0,missing,missing,,
+111,,,,,0,missing,missing,,
+112,laiba.ahmed@gmail.com,laiba.ahmed@gmail.com,laiba.ahmed,gmail.com,1,valid,ok,laiba.ahmed@gmail.com,laibaahmed@gmail.com
+113,FARAH.JAVED@GMAIL.COM,farah.javed@gmail.com,farah.javed,gmail.com,1,fixed,ok,farah.javed@gmail.com,farahjaved@gmail.com
+114,EMAN.SIDDIQUI@HOTMAIL.COM,eman.siddiqui@hotmail.com,eman.siddiqui,hotmail.com,1,fixed,ok,eman.siddiqui@hotmail.com,eman.siddiqui@hotmail.com
+115,ASIF.WARRAICH@GMAIL.COM,asif.warraich@gmail.com,asif.warraich,gmail.com,1,fixed,ok,asif.warraich@gmail.com,asifwarraich@gmail.com
+116,zainab.rahman@gmail.com,zainab.rahman@gmail.com,zainab.rahman,gmail.com,1,valid,ok,zainab.rahman@gmail.com,zainabrahman@gmail.com
+117,MAHNOOR.HASHMI@GMAIL.COM,mahnoor.hashmi@gmail.com,mahnoor.hashmi,gmail.com,1,fixed,ok,mahnoor.hashmi@gmail.com,mahnoorhashmi@gmail.com
+118,omar.warraich@hotmail.com,omar.warraich@hotmail.com,omar.warraich,hotmail.com,1,valid,ok,omar.warraich@hotmail.com,omar.warraich@hotmail.com
+119,FATIMA.JAVED@GMAIL.COM,fatima.javed@gmail.com,fatima.javed,gmail.com,1,fixed,ok,fatima.javed@gmail.com,fatimajaved@gmail.com
+120,kiran.siddiqui@gmail..com,kiran.siddiqui@gmail..com,kiran.siddiqui,gmail..com,1,invalid,double_dot,,
+121,FAISAL.QURESHI@GMAIL.COM,faisal.qureshi@gmail.com,faisal.qureshi,gmail.com,1,fixed,ok,faisal.qureshi@gmail.com,faisalqureshi@gmail.com
+122,ahmed.javed@outlook.com,ahmed.javed@outlook.com,ahmed.javed,outlook.com,1,valid,ok,ahmed.javed@outlook.com,ahmed.javed@outlook.com
+123,,,,,0,missing,missing,,
+124,farah.khalil@hotmail.com,farah.khalil@hotmail.com,farah.khalil,hotmail.com,1,valid,ok,farah.khalil@hotmail.com,farah.khalil@hotmail.com
+125,  ibrahim.qureshi@gmail.com ,ibrahim.qureshi@gmail.com,ibrahim.qureshi,gmail.com,1,fixed,ok,ibrahim.qureshi@gmail.com,ibrahimqureshi@gmail.com
+126,HARIS.SHEIKH@HOTMAIL.COM,haris.sheikh@hotmail.com,haris.sheikh,hotmail.com,1,fixed,ok,haris.sheikh@hotmail.com,haris.sheikh@hotmail.com
+127,hamza.saleem@gmail.com,hamza.saleem@gmail.com,hamza.saleem,gmail.com,1,valid,ok,hamza.saleem@gmail.com,hamzasaleem@gmail.com
+128,ZAINAB.WARRAICH@GMAIL.COM,zainab.warraich@gmail.com,zainab.warraich,gmail.com,1,fixed,ok,zainab.warraich@gmail.com,zainabwarraich@gmail.com
+129,mahnoor.saleem@gmail.com,mahnoor.saleem@gmail.com,mahnoor.saleem,gmail.com,1,valid,ok,mahnoor.saleem@gmail.com,mahnoorsaleem@gmail.com
+130,SHAZIA.SHAH@HOTMAIL.COM,shazia.shah@hotmail.com,shazia.shah,hotmail.com,1,fixed,ok,shazia.shah@hotmail.com,shazia.shah@hotmail.com
+131,sajid.sharif@googlemail.com,sajid.sharif@googlemail.com,sajid.sharif,googlemail.com,1,valid,ok,sajid.sharif@googlemail.com,sajidsharif@gmail.com
+132,ayesha.bhatti@outlook.com,ayesha.bhatti@outlook.com,ayesha.bhatti,outlook.com,1,valid,ok,ayesha.bhatti@outlook.com,ayesha.bhatti@outlook.com
+133,laibaqureshi@outlook.com,laibaqureshi@outlook.com,laibaqureshi,outlook.com,1,valid,ok,laibaqureshi@outlook.com,laibaqureshi@outlook.com
+134,RABIA.CHEEMA@YAHOO.COM,rabia.cheema@yahoo.com,rabia.cheema,yahoo.com,1,fixed,ok,rabia.cheema@yahoo.com,rabia.cheema@yahoo.com
+135,OMAR.CHAUDHRY@YAHOO.COM,omar.chaudhry@yahoo.com,omar.chaudhry,yahoo.com,1,fixed,ok,omar.chaudhry@yahoo.com,omar.chaudhry@yahoo.com
+136,fatima.ahmed @ outlook.com,fatima.ahmed@outlook.com,fatima.ahmed,outlook.com,1,fixed,ok,fatima.ahmed@outlook.com,fatima.ahmed@outlook.com
+137,iqra.shah@gmail.com,iqra.shah@gmail.com,iqra.shah,gmail.com,1,valid,ok,iqra.shah@gmail.com,iqrashah@gmail.com
+138,arslan.mehmood@googlemail.com,arslan.mehmood@googlemail.com,arslan.mehmood,googlemail.com,1,valid,ok,arslan.mehmood@googlemail.com,arslanmehmood@gmail.com
+139,hamza.hashmi@outlook.com,hamza.hashmi@outlook.com,hamza.hashmi,outlook.com,1,valid,ok,hamza.hashmi@outlook.com,hamza.hashmi@outlook.com
+140,sajid.warraich@googlemail.com,sajid.warraich@googlemail.com,sajid.warraich,googlemail.com,1,valid,ok,sajid.warraich@googlemail.com,sajidwarraich@gmail.com
+141,tariq.gillani@gmail.com,tariq.gillani@gmail.com,tariq.gillani,gmail.com,1,valid,ok,tariq.gillani@gmail.com,tariqgillani@gmail.com
+142,ibrahim.hussain@yahoo.com,ibrahim.hussain@yahoo.com,ibrahim.hussain,yahoo.com,1,valid,ok,ibrahim.hussain@yahoo.com,ibrahim.hussain@yahoo.com
+143,RIZWAN.GILLANI77@GMAIL.COM,rizwan.gillani77@gmail.com,rizwan.gillani77,gmail.com,1,fixed,ok,rizwan.gillani77@gmail.com,rizwangillani77@gmail.com
+144,WAQAS.HUSSAIN@YAHOO.COM,waqas.hussain@yahoo.com,waqas.hussain,yahoo.com,1,fixed,ok,waqas.hussain@yahoo.com,waqas.hussain@yahoo.com
+145,eman.sheikh@gmail.com,eman.sheikh@gmail.com,eman.sheikh,gmail.com,1,valid,ok,eman.sheikh@gmail.com,emansheikh@gmail.com
+146,  ayesha.rafiq@hotmail.com ,ayesha.rafiq@hotmail.com,ayesha.rafiq,hotmail.com,1,fixed,ok,ayesha.rafiq@hotmail.com,ayesha.rafiq@hotmail.com
+147,abdullah.iqbal@hotmail.com,abdullah.iqbal@hotmail.com,abdullah.iqbal,hotmail.com,1,valid,ok,abdullah.iqbal@hotmail.com,abdullah.iqbal@hotmail.com
+148,tariq.warraich@outlook.com,tariq.warraich@outlook.com,tariq.warraich,outlook.com,1,valid,ok,tariq.warraich@outlook.com,tariq.warraich@outlook.com
+149,yusuf.javed@gmail.com,yusuf.javed@gmail.com,yusuf.javed,gmail.com,1,valid,ok,yusuf.javed@gmail.com,yusufjaved@gmail.com
+150,fatima.ali@yahoo.com,fatima.ali@yahoo.com,fatima.ali,yahoo.com,1,valid,ok,fatima.ali@yahoo.com,fatima.ali@yahoo.com
+151,hafsa.aslam@gmail.com,hafsa.aslam@gmail.com,hafsa.aslam,gmail.com,1,valid,ok,hafsa.aslam@gmail.com,hafsaaslam@gmail.com
+152,shahid.hashmi@gmail.com,shahid.hashmi@gmail.com,shahid.hashmi,gmail.com,1,valid,ok,shahid.hashmi@gmail.com,shahidhashmi@gmail.com
+153,  yusuf.siddiqui@hotmail.com ,yusuf.siddiqui@hotmail.com,yusuf.siddiqui,hotmail.com,1,fixed,ok,yusuf.siddiqui@hotmail.com,yusuf.siddiqui@hotmail.com
+154,mahnoorsheikh@gmail.com,mahnoorsheikh@gmail.com,mahnoorsheikh,gmail.com,1,valid,ok,mahnoorsheikh@gmail.com,mahnoorsheikh@gmail.com
+155,bilalbhatti@outlook.com,bilalbhatti@outlook.com,bilalbhatti,outlook.com,1,valid,ok,bilalbhatti@outlook.com,bilalbhatti@outlook.com
+156,kiran.chaudhry@@gmail.com,kiran.chaudhry@@gmail.com,kiran.chaudhry,@gmail.com,2,invalid,multiple_at_signs,,
+157,  hafsa.javed@gmail.com ,hafsa.javed@gmail.com,hafsa.javed,gmail.com,1,fixed,ok,hafsa.javed@gmail.com,hafsajaved@gmail.com
+158,ZAIN.RAZA@HOTMAIL.COM,zain.raza@hotmail.com,zain.raza,hotmail.com,1,fixed,ok,zain.raza@hotmail.com,zain.raza@hotmail.com
+159,fatima.nawaz@gmail.com,fatima.nawaz@gmail.com,fatima.nawaz,gmail.com,1,valid,ok,fatima.nawaz@gmail.com,fatimanawaz@gmail.com
+160,AMINA.SIDDIQUI@GMAIL.COM,amina.siddiqui@gmail.com,amina.siddiqui,gmail.com,1,fixed,ok,amina.siddiqui@gmail.com,aminasiddiqui@gmail.com
+161,MUHAMMAD.TARIQ@GMAIL.COM,muhammad.tariq@gmail.com,muhammad.tariq,gmail.com,1,fixed,ok,muhammad.tariq@gmail.com,muhammadtariq@gmail.com
+162,iqraahmed@yahoo.com,iqraahmed@yahoo.com,iqraahmed,yahoo.com,1,valid,ok,iqraahmed@yahoo.com,iqraahmed@yahoo.com
+163,NASIR.GILLANI+SHOP@HOTMAIL.COM,nasir.gillani+shop@hotmail.com,nasir.gillani+shop,hotmail.com,1,fixed,ok,nasir.gillani+shop@hotmail.com,nasir.gillani@hotmail.com
+164,kamran.aziz@gmail.com,kamran.aziz@gmail.com,kamran.aziz,gmail.com,1,valid,ok,kamran.aziz@gmail.com,kamranaziz@gmail.com
+165,rabia.aslam@gmail.com,rabia.aslam@gmail.com,rabia.aslam,gmail.com,1,valid,ok,rabia.aslam@gmail.com,rabiaaslam@gmail.com
+166,arslan.ansari@gmail,arslan.ansari@gmail,arslan.ansari,gmail,1,invalid,no_tld,,
+167,mahnoor.shah@gmail.com,mahnoor.shah@gmail.com,mahnoor.shah,gmail.com,1,valid,ok,mahnoor.shah@gmail.com,mahnoorshah@gmail.com
+168,  khadija.malik@outlook.com ,khadija.malik@outlook.com,khadija.malik,outlook.com,1,fixed,ok,khadija.malik@outlook.com,khadija.malik@outlook.com
+169,sajid.siddiqui@outlook.com,sajid.siddiqui@outlook.com,sajid.siddiqui,outlook.com,1,valid,ok,sajid.siddiqui@outlook.com,sajid.siddiqui@outlook.com
+170,TALHA.AZIZ@GMAIL.COM,talha.aziz@gmail.com,talha.aziz,gmail.com,1,fixed,ok,talha.aziz@gmail.com,talhaaziz@gmail.com
+171,khadija.malik@outlook.com,khadija.malik@outlook.com,khadija.malik,outlook.com,1,valid,ok,khadija.malik@outlook.com,khadija.malik@outlook.com
+172,,,,,0,missing,missing,,
+173,shahid.rafiq@yahoo.com,shahid.rafiq@yahoo.com,shahid.rafiq,yahoo.com,1,valid,ok,shahid.rafiq@yahoo.com,shahid.rafiq@yahoo.com
+174,eman.malik@gmail.com,eman.malik@gmail.com,eman.malik,gmail.com,1,valid,ok,eman.malik@gmail.com,emanmalik@gmail.com
+175,nasir.akhtar @ gmail.com,nasir.akhtar@gmail.com,nasir.akhtar,gmail.com,1,fixed,ok,nasir.akhtar@gmail.com,nasirakhtar@gmail.com
+176,ANUM.SHAH@GMAIL.COM,anum.shah@gmail.com,anum.shah,gmail.com,1,fixed,ok,anum.shah@gmail.com,anumshah@gmail.com
+177,AHMED.BHATTI+SHOP@HOTMAIL.COM,ahmed.bhatti+shop@hotmail.com,ahmed.bhatti+shop,hotmail.com,1,fixed,ok,ahmed.bhatti+shop@hotmail.com,ahmed.bhatti@hotmail.com
+178,amna.javed@gmail.com,amna.javed@gmail.com,amna.javed,gmail.com,1,valid,ok,amna.javed@gmail.com,amnajaved@gmail.com
+179,.nadia.sharif@gmail.com,.nadia.sharif@gmail.com,.nadia.sharif,gmail.com,1,invalid,local_dot_edge,,
+180,asifmehmood@googlemail.com,asifmehmood@googlemail.com,asifmehmood,googlemail.com,1,valid,ok,asifmehmood@googlemail.com,asifmehmood@gmail.com
+181,,,,,0,missing,missing,,
+182,AYESHA.RAFIQ@HOTMAIL.COM,ayesha.rafiq@hotmail.com,ayesha.rafiq,hotmail.com,1,fixed,ok,ayesha.rafiq@hotmail.com,ayesha.rafiq@hotmail.com
+183,abdullah.sharif746@hotmail.com,abdullah.sharif746@hotmail.com,abdullah.sharif746,hotmail.com,1,valid,ok,abdullah.sharif746@hotmail.com,abdullah.sharif746@hotmail.com
+184,,,,,0,missing,missing,,
+185,omar.ahmed@yahoo.com,omar.ahmed@yahoo.com,omar.ahmed,yahoo.com,1,valid,ok,omar.ahmed@yahoo.com,omar.ahmed@yahoo.com
+186,MEHWISH.AHMED@OUTLOOK.COM,mehwish.ahmed@outlook.com,mehwish.ahmed,outlook.com,1,fixed,ok,mehwish.ahmed@outlook.com,mehwish.ahmed@outlook.com
+187,  mahnoor.sheikh@yahoo.com ,mahnoor.sheikh@yahoo.com,mahnoor.sheikh,yahoo.com,1,fixed,ok,mahnoor.sheikh@yahoo.com,mahnoor.sheikh@yahoo.com
+188,FAISAL.AWAN+HOME@OUTLOOK.COM,faisal.awan+home@outlook.com,faisal.awan+home,outlook.com,1,fixed,ok,faisal.awan+home@outlook.com,faisal.awan@outlook.com
+189,abdullah.nawaz@yahoo.com,abdullah.nawaz@yahoo.com,abdullah.nawaz,yahoo.com,1,valid,ok,abdullah.nawaz@yahoo.com,abdullah.nawaz@yahoo.com
+190,AREEBA.MEHMOOD+ORDERS@OUTLOOK.COM,areeba.mehmood+orders@outlook.com,areeba.mehmood+orders,outlook.com,1,fixed,ok,areeba.mehmood+orders@outlook.com,areeba.mehmood@outlook.com
+191,LAIBA.AKHTAR199@OUTLOOK.COM,laiba.akhtar199@outlook.com,laiba.akhtar199,outlook.com,1,fixed,ok,laiba.akhtar199@outlook.com,laiba.akhtar199@outlook.com
+192,,,,,0,missing,missing,,
+193,omar.sheikh@outlook.com,omar.sheikh@outlook.com,omar.sheikh,outlook.com,1,valid,ok,omar.sheikh@outlook.com,omar.sheikh@outlook.com
+194,hafsa.malik@googlemail.com,hafsa.malik@googlemail.com,hafsa.malik,googlemail.com,1,valid,ok,hafsa.malik@googlemail.com,hafsamalik@gmail.com
+195,haris.hussain@gmail.com,haris.hussain@gmail.com,haris.hussain,gmail.com,1,valid,ok,haris.hussain@gmail.com,harishussain@gmail.com
+196,usman.aslam@gmail.com,usman.aslam@gmail.com,usman.aslam,gmail.com,1,valid,ok,usman.aslam@gmail.com,usmanaslam@gmail.com
+197,saad.shah@yahoo.com,saad.shah@yahoo.com,saad.shah,yahoo.com,1,valid,ok,saad.shah@yahoo.com,saad.shah@yahoo.com
+198,SADIA.CHAUDHRY@GMAIL.COM,sadia.chaudhry@gmail.com,sadia.chaudhry,gmail.com,1,fixed,ok,sadia.chaudhry@gmail.com,sadiachaudhry@gmail.com
+199,muhammad.butt@hotmail.com,muhammad.butt@hotmail.com,muhammad.butt,hotmail.com,1,valid,ok,muhammad.butt@hotmail.com,muhammad.butt@hotmail.com
+200,muhammad.sharif @ gmail.com,muhammad.sharif@gmail.com,muhammad.sharif,gmail.com,1,fixed,ok,muhammad.sharif@gmail.com,muhammadsharif@gmail.com
+201,hafsa.siddiquigmail.com,hafsa.siddiquigmail.com,,,0,invalid,missing_at_sign,,
+202,hira.ansari@outlook.com,hira.ansari@outlook.com,hira.ansari,outlook.com,1,valid,ok,hira.ansari@outlook.com,hira.ansari@outlook.com
+203,rabia.cheema@yahoo.com,rabia.cheema@yahoo.com,rabia.cheema,yahoo.com,1,valid,ok,rabia.cheema@yahoo.com,rabia.cheema@yahoo.com
+204,AMINA.SIDDIQUI@HOTMAIL.COM,amina.siddiqui@hotmail.com,amina.siddiqui,hotmail.com,1,fixed,ok,amina.siddiqui@hotmail.com,amina.siddiqui@hotmail.com
+205,hafsanawaz@yahoo.com,hafsanawaz@yahoo.com,hafsanawaz,yahoo.com,1,valid,ok,hafsanawaz@yahoo.com,hafsanawaz@yahoo.com
+206,yusuf.mehmood@outlook.com,yusuf.mehmood@outlook.com,yusuf.mehmood,outlook.com,1,valid,ok,yusuf.mehmood@outlook.com,yusuf.mehmood@outlook.com
+207,ARSLAN.AHMED@YAHOO.COM,arslan.ahmed@yahoo.com,arslan.ahmed,yahoo.com,1,fixed,ok,arslan.ahmed@yahoo.com,arslan.ahmed@yahoo.com
+208,,,,,0,missing,missing,,
+209,talha.javed@outlook.com,talha.javed@outlook.com,talha.javed,outlook.com,1,valid,ok,talha.javed@outlook.com,talha.javed@outlook.com
+210,hafsa.rahman834@gmail.com,hafsa.rahman834@gmail.com,hafsa.rahman834,gmail.com,1,valid,ok,hafsa.rahman834@gmail.com,hafsarahman834@gmail.com
+211,hira.hussain@yahoo.com,hira.hussain@yahoo.com,hira.hussain,yahoo.com,1,valid,ok,hira.hussain@yahoo.com,hira.hussain@yahoo.com
+212,hafsa.tariq@googlemail.com,hafsa.tariq@googlemail.com,hafsa.tariq,googlemail.com,1,valid,ok,hafsa.tariq@googlemail.com,hafsatariq@gmail.com
+213,EMAN.WARRAICH@GMAIL.COM,eman.warraich@gmail.com,eman.warraich,gmail.com,1,fixed,ok,eman.warraich@gmail.com,emanwarraich@gmail.com
+214,arslan.qureshi+home@hotmail.com,arslan.qureshi+home@hotmail.com,arslan.qureshi+home,hotmail.com,1,valid,ok,arslan.qureshi+home@hotmail.com,arslan.qureshi@hotmail.com
+215,  asif.butt@gmail.com ,asif.butt@gmail.com,asif.butt,gmail.com,1,fixed,ok,asif.butt@gmail.com,asifbutt@gmail.com
+216,asif.qureshi@outlook.com,asif.qureshi@outlook.com,asif.qureshi,outlook.com,1,valid,ok,asif.qureshi@outlook.com,asif.qureshi@outlook.com
+217,amina.mehmoodgmail.com,amina.mehmoodgmail.com,,,0,invalid,missing_at_sign,,
+218,,,,,0,missing,missing,,
+219,RABIA.CHEEMA@YAHOO.COM,rabia.cheema@yahoo.com,rabia.cheema,yahoo.com,1,fixed,ok,rabia.cheema@yahoo.com,rabia.cheema@yahoo.com
+220,rabia.ali@gmail.com,rabia.ali@gmail.com,rabia.ali,gmail.com,1,valid,ok,rabia.ali@gmail.com,rabiaali@gmail.com
+221,NAVEED.TARIQ@HOTMAIL.COM,naveed.tariq@hotmail.com,naveed.tariq,hotmail.com,1,fixed,ok,naveed.tariq@hotmail.com,naveed.tariq@hotmail.com
+222,khadija.tariq@gmail.com,khadija.tariq@gmail.com,khadija.tariq,gmail.com,1,valid,ok,khadija.tariq@gmail.com,khadijatariq@gmail.com
+223,USMAN.MALIK@HOTMAIL.COM,usman.malik@hotmail.com,usman.malik,hotmail.com,1,fixed,ok,usman.malik@hotmail.com,usman.malik@hotmail.com
+224,asif.bhatti@gmail.com,asif.bhatti@gmail.com,asif.bhatti,gmail.com,1,valid,ok,asif.bhatti@gmail.com,asifbhatti@gmail.com
+225,SADIA.NAWAZ@GMAIL.COM,sadia.nawaz@gmail.com,sadia.nawaz,gmail.com,1,fixed,ok,sadia.nawaz@gmail.com,sadianawaz@gmail.com
+226,bilal.sheikh@gmail.com,bilal.sheikh@gmail.com,bilal.sheikh,gmail.com,1,valid,ok,bilal.sheikh@gmail.com,bilalsheikh@gmail.com
+227,sadia.ali@gmail.com,sadia.ali@gmail.com,sadia.ali,gmail.com,1,valid,ok,sadia.ali@gmail.com,sadiaali@gmail.com
+228,,,,,0,missing,missing,,
+229,omar.tariq+shop@yahoo.com,omar.tariq+shop@yahoo.com,omar.tariq+shop,yahoo.com,1,valid,ok,omar.tariq+shop@yahoo.com,omar.tariq@yahoo.com
+230,ayeshaahmed@outlook.com,ayeshaahmed@outlook.com,ayeshaahmed,outlook.com,1,valid,ok,ayeshaahmed@outlook.com,ayeshaahmed@outlook.com
+231,bilal.khan@gmail.com,bilal.khan@gmail.com,bilal.khan,gmail.com,1,valid,ok,bilal.khan@gmail.com,bilalkhan@gmail.com
+232,tariq.malik @ yahoo.com,tariq.malik@yahoo.com,tariq.malik,yahoo.com,1,fixed,ok,tariq.malik@yahoo.com,tariq.malik@yahoo.com
+233,tariq.rahman+shop@gmail.com,tariq.rahman+shop@gmail.com,tariq.rahman+shop,gmail.com,1,valid,ok,tariq.rahman+shop@gmail.com,tariqrahman@gmail.com
+234,fatima.ansari@yahoo.com,fatima.ansari@yahoo.com,fatima.ansari,yahoo.com,1,valid,ok,fatima.ansari@yahoo.com,fatima.ansari@yahoo.com
+235,sanaiqbal@outlook.com,sanaiqbal@outlook.com,sanaiqbal,outlook.com,1,valid,ok,sanaiqbal@outlook.com,sanaiqbal@outlook.com
+236,  sana.mehmood@gmail.com ,sana.mehmood@gmail.com,sana.mehmood,gmail.com,1,fixed,ok,sana.mehmood@gmail.com,sanamehmood@gmail.com
+237,hafsa.farooqui289@hotmail.com,hafsa.farooqui289@hotmail.com,hafsa.farooqui289,hotmail.com,1,valid,ok,hafsa.farooqui289@hotmail.com,hafsa.farooqui289@hotmail.com
+238,bilal.farooqui@gmail.com,bilal.farooqui@gmail.com,bilal.farooqui,gmail.com,1,valid,ok,bilal.farooqui@gmail.com,bilalfarooqui@gmail.com
+239,,,,,0,missing,missing,,
+240,waqas.siddiqui+home@outlook.com,waqas.siddiqui+home@outlook.com,waqas.siddiqui+home,outlook.com,1,valid,ok,waqas.siddiqui+home@outlook.com,waqas.siddiqui@outlook.com
+241,naveed.malik@googlemail.com,naveed.malik@googlemail.com,naveed.malik,googlemail.com,1,valid,ok,naveed.malik@googlemail.com,naveedmalik@gmail.com
+242,ahmed.raza@outlook.com,ahmed.raza@outlook.com,ahmed.raza,outlook.com,1,valid,ok,ahmed.raza@outlook.com,ahmed.raza@outlook.com
+243,  talha.raza@gmail.com ,talha.raza@gmail.com,talha.raza,gmail.com,1,fixed,ok,talha.raza@gmail.com,talharaza@gmail.com
+244,HIRA.ALI@GOOGLEMAIL.COM,hira.ali@googlemail.com,hira.ali,googlemail.com,1,fixed,ok,hira.ali@googlemail.com,hiraali@gmail.com
+245,naveedkhan+shop@yahoo.com,naveedkhan+shop@yahoo.com,naveedkhan+shop,yahoo.com,1,valid,ok,naveedkhan+shop@yahoo.com,naveedkhan@yahoo.com
+246,yusuf.ahmed@yahoo.com,yusuf.ahmed@yahoo.com,yusuf.ahmed,yahoo.com,1,valid,ok,yusuf.ahmed@yahoo.com,yusuf.ahmed@yahoo.com
+247,zainabfarooqui@gmail.com,zainabfarooqui@gmail.com,zainabfarooqui,gmail.com,1,valid,ok,zainabfarooqui@gmail.com,zainabfarooqui@gmail.com
+248,FATIMA.AZIZ@GOOGLEMAIL.COM,fatima.aziz@googlemail.com,fatima.aziz,googlemail.com,1,fixed,ok,fatima.aziz@googlemail.com,fatimaaziz@gmail.com
+249,khalid.bhatti@yahoo.com,khalid.bhatti@yahoo.com,khalid.bhatti,yahoo.com,1,valid,ok,khalid.bhatti@yahoo.com,khalid.bhatti@yahoo.com
+250,haris.bhatti@outlook.com,haris.bhatti@outlook.com,haris.bhatti,outlook.com,1,valid,ok,haris.bhatti@outlook.com,haris.bhatti@outlook.com
+251,mehwish.khalil@gmail.com,mehwish.khalil@gmail.com,mehwish.khalil,gmail.com,1,valid,ok,mehwish.khalil@gmail.com,mehwishkhalil@gmail.com
+252,hira.raza@gmail.com,hira.raza@gmail.com,hira.raza,gmail.com,1,valid,ok,hira.raza@gmail.com,hiraraza@gmail.com
+253,fatima.hussain@yahoo.com,fatima.hussain@yahoo.com,fatima.hussain,yahoo.com,1,valid,ok,fatima.hussain@yahoo.com,fatima.hussain@yahoo.com
+254,.asif.rafiq@gmail.com,.asif.rafiq@gmail.com,.asif.rafiq,gmail.com,1,invalid,local_dot_edge,,
+255,,,,,0,missing,missing,,
+256,asif.bhatti+shop@gmail.com,asif.bhatti+shop@gmail.com,asif.bhatti+shop,gmail.com,1,valid,ok,asif.bhatti+shop@gmail.com,asifbhatti@gmail.com
+257,mahnoor.farooqui @ yahoo.com,mahnoor.farooqui@yahoo.com,mahnoor.farooqui,yahoo.com,1,fixed,ok,mahnoor.farooqui@yahoo.com,mahnoor.farooqui@yahoo.com
+258,laiba.bhatti@gmail,laiba.bhatti@gmail,laiba.bhatti,gmail,1,invalid,no_tld,,
+259,ahmed.siddiqui@gmail.com,ahmed.siddiqui@gmail.com,ahmed.siddiqui,gmail.com,1,valid,ok,ahmed.siddiqui@gmail.com,ahmedsiddiqui@gmail.com
+260,,,,,0,missing,missing,,
+261,IMRAN.HASHMI@YAHOO.COM,imran.hashmi@yahoo.com,imran.hashmi,yahoo.com,1,fixed,ok,imran.hashmi@yahoo.com,imran.hashmi@yahoo.com
+262,laiba.gillani@outlook.com,laiba.gillani@outlook.com,laiba.gillani,outlook.com,1,valid,ok,laiba.gillani@outlook.com,laiba.gillani@outlook.com
+263,omar.gillanigmail.com,omar.gillanigmail.com,,,0,invalid,missing_at_sign,,
+264,AREEBA.AKHTAR@GMAIL.COM,areeba.akhtar@gmail.com,areeba.akhtar,gmail.com,1,fixed,ok,areeba.akhtar@gmail.com,areebaakhtar@gmail.com
+265,adnan.siddiqui@gmail.com,adnan.siddiqui@gmail.com,adnan.siddiqui,gmail.com,1,valid,ok,adnan.siddiqui@gmail.com,adnansiddiqui@gmail.com
+266,tariq.shah@gmail.com,tariq.shah@gmail.com,tariq.shah,gmail.com,1,valid,ok,tariq.shah@gmail.com,tariqshah@gmail.com
+267,haris.khalil@gmail.com,haris.khalil@gmail.com,haris.khalil,gmail.com,1,valid,ok,haris.khalil@gmail.com,hariskhalil@gmail.com
+268,ahmed.rahman286@yahoo.com,ahmed.rahman286@yahoo.com,ahmed.rahman286,yahoo.com,1,valid,ok,ahmed.rahman286@yahoo.com,ahmed.rahman286@yahoo.com
+269,SANA.BHATTI@YAHOO.COM,sana.bhatti@yahoo.com,sana.bhatti,yahoo.com,1,fixed,ok,sana.bhatti@yahoo.com,sana.bhatti@yahoo.com
+270,khadija.hashmi324@gmail.com,khadija.hashmi324@gmail.com,khadija.hashmi324,gmail.com,1,valid,ok,khadija.hashmi324@gmail.com,khadijahashmi324@gmail.com
+271,  faisal.ansari@gmail.com ,faisal.ansari@gmail.com,faisal.ansari,gmail.com,1,fixed,ok,faisal.ansari@gmail.com,faisalansari@gmail.com
+272,ibrahim.ansarigmail.com,ibrahim.ansarigmail.com,,,0,invalid,missing_at_sign,,
+273,hamza.warraich@hotmail.com,hamza.warraich@hotmail.com,hamza.warraich,hotmail.com,1,valid,ok,hamza.warraich@hotmail.com,hamza.warraich@hotmail.com
+274,AMINA.HASHMI@HOTMAIL.COM,amina.hashmi@hotmail.com,amina.hashmi,hotmail.com,1,fixed,ok,amina.hashmi@hotmail.com,amina.hashmi@hotmail.com
+275,BILAL.KHALIL@GMAIL.COM,bilal.khalil@gmail.com,bilal.khalil,gmail.com,1,fixed,ok,bilal.khalil@gmail.com,bilalkhalil@gmail.com
+276,muhammad.hussain@hotmail.com,muhammad.hussain@hotmail.com,muhammad.hussain,hotmail.com,1,valid,ok,muhammad.hussain@hotmail.com,muhammad.hussain@hotmail.com
+277,yusuf.awan@outlook.com,yusuf.awan@outlook.com,yusuf.awan,outlook.com,1,valid,ok,yusuf.awan@outlook.com,yusuf.awan@outlook.com
+278,,,,,0,missing,missing,,
+279,shazia.chaudhry@outlook.com,shazia.chaudhry@outlook.com,shazia.chaudhry,outlook.com,1,valid,ok,shazia.chaudhry@outlook.com,shazia.chaudhry@outlook.com
+280,hamza.farooqui@yahoo.com,hamza.farooqui@yahoo.com,hamza.farooqui,yahoo.com,1,valid,ok,hamza.farooqui@yahoo.com,hamza.farooqui@yahoo.com
+281,KHADIJA.QURESHI@OUTLOOK.COM,khadija.qureshi@outlook.com,khadija.qureshi,outlook.com,1,fixed,ok,khadija.qureshi@outlook.com,khadija.qureshi@outlook.com
+282,shazia.tariq@gmail.com,shazia.tariq@gmail.com,shazia.tariq,gmail.com,1,valid,ok,shazia.tariq@gmail.com,shaziatariq@gmail.com
+283,DANISH.GILLANI@GMAIL.COM,danish.gillani@gmail.com,danish.gillani,gmail.com,1,fixed,ok,danish.gillani@gmail.com,danishgillani@gmail.com
+284,nadia.aziz@gmail.com,nadia.aziz@gmail.com,nadia.aziz,gmail.com,1,valid,ok,nadia.aziz@gmail.com,nadiaaziz@gmail.com
+285,  yusuf.warraich@hotmail.com ,yusuf.warraich@hotmail.com,yusuf.warraich,hotmail.com,1,fixed,ok,yusuf.warraich@hotmail.com,yusuf.warraich@hotmail.com
+286,yusuf.mehmood@yahoo.com,yusuf.mehmood@yahoo.com,yusuf.mehmood,yahoo.com,1,valid,ok,yusuf.mehmood@yahoo.com,yusuf.mehmood@yahoo.com
+287,imran.sharif@hotmail.com,imran.sharif@hotmail.com,imran.sharif,hotmail.com,1,valid,ok,imran.sharif@hotmail.com,imran.sharif@hotmail.com
+288,areebaali@gmail.com,areebaali@gmail.com,areebaali,gmail.com,1,valid,ok,areebaali@gmail.com,areebaali@gmail.com
+289,sajidmalik@googlemail.com,sajidmalik@googlemail.com,sajidmalik,googlemail.com,1,valid,ok,sajidmalik@googlemail.com,sajidmalik@gmail.com
+290,HAFSA.CHEEMA@GOOGLEMAIL.COM,hafsa.cheema@googlemail.com,hafsa.cheema,googlemail.com,1,fixed,ok,hafsa.cheema@googlemail.com,hafsacheema@gmail.com
+291,tariq.farooqui@gmail.com,tariq.farooqui@gmail.com,tariq.farooqui,gmail.com,1,valid,ok,tariq.farooqui@gmail.com,tariqfarooqui@gmail.com
+292,,,,,0,missing,missing,,
+293,YUSUF.ANWAR@OUTLOOK.COM,yusuf.anwar@outlook.com,yusuf.anwar,outlook.com,1,fixed,ok,yusuf.anwar@outlook.com,yusuf.anwar@outlook.com
+294,,,,,0,missing,missing,,
+295,mahnoor.farooqui@yahoo.com,mahnoor.farooqui@yahoo.com,mahnoor.farooqui,yahoo.com,1,valid,ok,mahnoor.farooqui@yahoo.com,mahnoor.farooqui@yahoo.com
+296,saad.saleem@@gmail.com,saad.saleem@@gmail.com,saad.saleem,@gmail.com,2,invalid,multiple_at_signs,,
+297,yusuf.khalil@gmail.com,yusuf.khalil@gmail.com,yusuf.khalil,gmail.com,1,valid,ok,yusuf.khalil@gmail.com,yusufkhalil@gmail.com
+298,usman.ahmed@hotmail.com,usman.ahmed@hotmail.com,usman.ahmed,hotmail.com,1,valid,ok,usman.ahmed@hotmail.com,usman.ahmed@hotmail.com
+299,waqas.siddiqui@outlook.com,waqas.siddiqui@outlook.com,waqas.siddiqui,outlook.com,1,valid,ok,waqas.siddiqui@outlook.com,waqas.siddiqui@outlook.com
+300,waqas.ali@gmail.com,waqas.ali@gmail.com,waqas.ali,gmail.com,1,valid,ok,waqas.ali@gmail.com,waqasali@gmail.com
+301,rabia.cheema@yahoo.com,rabia.cheema@yahoo.com,rabia.cheema,yahoo.com,1,valid,ok,rabia.cheema@yahoo.com,rabia.cheema@yahoo.com
+302,,,,,0,missing,missing,,
+303,MAHNOOR.SHARIF@OUTLOOK.COM,mahnoor.sharif@outlook.com,mahnoor.sharif,outlook.com,1,fixed,ok,mahnoor.sharif@outlook.com,mahnoor.sharif@outlook.com
+304,haris.aslam@hotmail.com,haris.aslam@hotmail.com,haris.aslam,hotmail.com,1,valid,ok,haris.aslam@hotmail.com,haris.aslam@hotmail.com
+305,BILAL.AWAN@OUTLOOK.COM,bilal.awan@outlook.com,bilal.awan,outlook.com,1,fixed,ok,bilal.awan@outlook.com,bilal.awan@outlook.com
+306,ASIF.AHMED@GMAIL.COM,asif.ahmed@gmail.com,asif.ahmed,gmail.com,1,fixed,ok,asif.ahmed@gmail.com,asifahmed@gmail.com
+307,hafsa.rahman@gmail.com,hafsa.rahman@gmail.com,hafsa.rahman,gmail.com,1,valid,ok,hafsa.rahman@gmail.com,hafsarahman@gmail.com
+308,sajid.aslam@hotmail.com,sajid.aslam@hotmail.com,sajid.aslam,hotmail.com,1,valid,ok,sajid.aslam@hotmail.com,sajid.aslam@hotmail.com
+309,sajid.farooqui@yahoo.com,sajid.farooqui@yahoo.com,sajid.farooqui,yahoo.com,1,valid,ok,sajid.farooqui@yahoo.com,sajid.farooqui@yahoo.com
+310,hassan.akhtar@gmail.com,hassan.akhtar@gmail.com,hassan.akhtar,gmail.com,1,valid,ok,hassan.akhtar@gmail.com,hassanakhtar@gmail.com
+311,ayesha.shah@hotmail.com,ayesha.shah@hotmail.com,ayesha.shah,hotmail.com,1,valid,ok,ayesha.shah@hotmail.com,ayesha.shah@hotmail.com
+312,,,,,0,missing,missing,,
+313,AMNA.IQBAL+HOME@YAHOO.COM,amna.iqbal+home@yahoo.com,amna.iqbal+home,yahoo.com,1,fixed,ok,amna.iqbal+home@yahoo.com,amna.iqbal@yahoo.com
+314,noor.shah@gmail.com,noor.shah@gmail.com,noor.shah,gmail.com,1,valid,ok,noor.shah@gmail.com,noorshah@gmail.com
+315,AREEBA.QURESHI@OUTLOOK.COM,areeba.qureshi@outlook.com,areeba.qureshi,outlook.com,1,fixed,ok,areeba.qureshi@outlook.com,areeba.qureshi@outlook.com
+316,anum.nawaz@hotmail.com,anum.nawaz@hotmail.com,anum.nawaz,hotmail.com,1,valid,ok,anum.nawaz@hotmail.com,anum.nawaz@hotmail.com
+317,ayesha.butt457@hotmail.com,ayesha.butt457@hotmail.com,ayesha.butt457,hotmail.com,1,valid,ok,ayesha.butt457@hotmail.com,ayesha.butt457@hotmail.com
+318,,,,,0,missing,missing,,
+319,shahid.rafiq@gmail.com,shahid.rafiq@gmail.com,shahid.rafiq,gmail.com,1,valid,ok,shahid.rafiq@gmail.com,shahidrafiq@gmail.com
+320,zain.chaudhry@gmail.com,zain.chaudhry@gmail.com,zain.chaudhry,gmail.com,1,valid,ok,zain.chaudhry@gmail.com,zainchaudhry@gmail.com
+321,iqra.tariq@yahoo.com,iqra.tariq@yahoo.com,iqra.tariq,yahoo.com,1,valid,ok,iqra.tariq@yahoo.com,iqra.tariq@yahoo.com
+322,,,,,0,missing,missing,,
+323,  kamran.aslam@gmail.com ,kamran.aslam@gmail.com,kamran.aslam,gmail.com,1,fixed,ok,kamran.aslam@gmail.com,kamranaslam@gmail.com
+324,usman.rafiq@gmail.com,usman.rafiq@gmail.com,usman.rafiq,gmail.com,1,valid,ok,usman.rafiq@gmail.com,usmanrafiq@gmail.com
+325,abdullah.sharif@hotmail.com,abdullah.sharif@hotmail.com,abdullah.sharif,hotmail.com,1,valid,ok,abdullah.sharif@hotmail.com,abdullah.sharif@hotmail.com
+326,farah.nawaz@gmail.com,farah.nawaz@gmail.com,farah.nawaz,gmail.com,1,valid,ok,farah.nawaz@gmail.com,farahnawaz@gmail.com
+327,khalid.warraich@yahoo.com,khalid.warraich@yahoo.com,khalid.warraich,yahoo.com,1,valid,ok,khalid.warraich@yahoo.com,khalid.warraich@yahoo.com
+328,adnan.gillani @ gmail.com,adnan.gillani@gmail.com,adnan.gillani,gmail.com,1,fixed,ok,adnan.gillani@gmail.com,adnangillani@gmail.com
+329,sana.aziz@outlook.com,sana.aziz@outlook.com,sana.aziz,outlook.com,1,valid,ok,sana.aziz@outlook.com,sana.aziz@outlook.com
+330,amina.ahmed@outlook.com,amina.ahmed@outlook.com,amina.ahmed,outlook.com,1,valid,ok,amina.ahmed@outlook.com,amina.ahmed@outlook.com
+331,RABIA.SHEIKH@GMAIL.COM,rabia.sheikh@gmail.com,rabia.sheikh,gmail.com,1,fixed,ok,rabia.sheikh@gmail.com,rabiasheikh@gmail.com
+332,,,,,0,missing,missing,,
+333,zainab.awan@googlemail.com,zainab.awan@googlemail.com,zainab.awan,googlemail.com,1,valid,ok,zainab.awan@googlemail.com,zainabawan@gmail.com
+334,,,,,0,missing,missing,,
+335,  saad.sharif@yahoo.com ,saad.sharif@yahoo.com,saad.sharif,yahoo.com,1,fixed,ok,saad.sharif@yahoo.com,saad.sharif@yahoo.com
+336,hamza.saleem@gmail,hamza.saleem@gmail,hamza.saleem,gmail,1,invalid,no_tld,,
+337,ali.nawaz@gmail.com,ali.nawaz@gmail.com,ali.nawaz,gmail.com,1,valid,ok,ali.nawaz@gmail.com,alinawaz@gmail.com
+338,,,,,0,missing,missing,,
+339,ayesha.raza@yahoo.com,ayesha.raza@yahoo.com,ayesha.raza,yahoo.com,1,valid,ok,ayesha.raza@yahoo.com,ayesha.raza@yahoo.com
+340,tariq.ansari@yahoo.com,tariq.ansari@yahoo.com,tariq.ansari,yahoo.com,1,valid,ok,tariq.ansari@yahoo.com,tariq.ansari@yahoo.com
+341,NADIA.KHAN@GOOGLEMAIL.COM,nadia.khan@googlemail.com,nadia.khan,googlemail.com,1,fixed,ok,nadia.khan@googlemail.com,nadiakhan@gmail.com
+342,RABIA.AZIZ@OUTLOOK.COM,rabia.aziz@outlook.com,rabia.aziz,outlook.com,1,fixed,ok,rabia.aziz@outlook.com,rabia.aziz@outlook.com
+343,IBRAHIM.KHALIL@HOTMAIL.COM,ibrahim.khalil@hotmail.com,ibrahim.khalil,hotmail.com,1,fixed,ok,ibrahim.khalil@hotmail.com,ibrahim.khalil@hotmail.com
+344,rizwan.tariq@outlook.com,rizwan.tariq@outlook.com,rizwan.tariq,outlook.com,1,valid,ok,rizwan.tariq@outlook.com,rizwan.tariq@outlook.com
+345,nasir.javed@gmail.com,nasir.javed@gmail.com,nasir.javed,gmail.com,1,valid,ok,nasir.javed@gmail.com,nasirjaved@gmail.com
+346,ASIF.AHMED373@GMAIL.COM,asif.ahmed373@gmail.com,asif.ahmed373,gmail.com,1,fixed,ok,asif.ahmed373@gmail.com,asifahmed373@gmail.com
+347,LAIBA.CHAUDHRY@GMAIL.COM,laiba.chaudhry@gmail.com,laiba.chaudhry,gmail.com,1,fixed,ok,laiba.chaudhry@gmail.com,laibachaudhry@gmail.com
+348,sajid.malik290@gmail.com,sajid.malik290@gmail.com,sajid.malik290,gmail.com,1,valid,ok,sajid.malik290@gmail.com,sajidmalik290@gmail.com
+349,talha.warraich@outlook.com,talha.warraich@outlook.com,talha.warraich,outlook.com,1,valid,ok,talha.warraich@outlook.com,talha.warraich@outlook.com
+350,talha.khalil@outlook.com,talha.khalil@outlook.com,talha.khalil,outlook.com,1,valid,ok,talha.khalil@outlook.com,talha.khalil@outlook.com
+351,KHALID.TARIQ@YAHOO.COM,khalid.tariq@yahoo.com,khalid.tariq,yahoo.com,1,fixed,ok,khalid.tariq@yahoo.com,khalid.tariq@yahoo.com
+352,areeba.ahmed@yahoo.com,areeba.ahmed@yahoo.com,areeba.ahmed,yahoo.com,1,valid,ok,areeba.ahmed@yahoo.com,areeba.ahmed@yahoo.com
+353,mahnoor.cheema@gmail.com,mahnoor.cheema@gmail.com,mahnoor.cheema,gmail.com,1,valid,ok,mahnoor.cheema@gmail.com,mahnoorcheema@gmail.com
+354,muhammad.tariq@gmail.com,muhammad.tariq@gmail.com,muhammad.tariq,gmail.com,1,valid,ok,muhammad.tariq@gmail.com,muhammadtariq@gmail.com
+355,hafsa.nawaz+orders@yahoo.com,hafsa.nawaz+orders@yahoo.com,hafsa.nawaz+orders,yahoo.com,1,valid,ok,hafsa.nawaz+orders@yahoo.com,hafsa.nawaz@yahoo.com
+356,farah.gillani@gmail,farah.gillani@gmail,farah.gillani,gmail,1,invalid,no_tld,,
+357,LAIBA.AHMED@GMAIL.COM,laiba.ahmed@gmail.com,laiba.ahmed,gmail.com,1,fixed,ok,laiba.ahmed@gmail.com,laibaahmed@gmail.com
+358,,,,,0,missing,missing,,
+359,khalid.hussain@googlemail.com,khalid.hussain@googlemail.com,khalid.hussain,googlemail.com,1,valid,ok,khalid.hussain@googlemail.com,khalidhussain@gmail.com
+360,hafsa.rahman+home@gmail.com,hafsa.rahman+home@gmail.com,hafsa.rahman+home,gmail.com,1,valid,ok,hafsa.rahman+home@gmail.com,hafsarahman@gmail.com
+361,sajidcheema@gmail.com,sajidcheema@gmail.com,sajidcheema,gmail.com,1,valid,ok,sajidcheema@gmail.com,sajidcheema@gmail.com
+362,,,,,0,missing,missing,,
+363,AMINA.SHARIF@OUTLOOK.COM,amina.sharif@outlook.com,amina.sharif,outlook.com,1,fixed,ok,amina.sharif@outlook.com,amina.sharif@outlook.com
+364,,,,,0,missing,missing,,
+365,ayesha.cheema@hotmail.com,ayesha.cheema@hotmail.com,ayesha.cheema,hotmail.com,1,valid,ok,ayesha.cheema@hotmail.com,ayesha.cheema@hotmail.com
+366,aminaraza@yahoo.com,aminaraza@yahoo.com,aminaraza,yahoo.com,1,valid,ok,aminaraza@yahoo.com,aminaraza@yahoo.com
+367,iqra.hussain@hotmail.com,iqra.hussain@hotmail.com,iqra.hussain,hotmail.com,1,valid,ok,iqra.hussain@hotmail.com,iqra.hussain@hotmail.com
+368,  nadia.khan487@gmail.com ,nadia.khan487@gmail.com,nadia.khan487,gmail.com,1,fixed,ok,nadia.khan487@gmail.com,nadiakhan487@gmail.com
+369,khalid.javed@yahoo.com,khalid.javed@yahoo.com,khalid.javed,yahoo.com,1,valid,ok,khalid.javed@yahoo.com,khalid.javed@yahoo.com
+370,KHALID.ANWAR@OUTLOOK.COM,khalid.anwar@outlook.com,khalid.anwar,outlook.com,1,fixed,ok,khalid.anwar@outlook.com,khalid.anwar@outlook.com
+371,AMNA.CHAUDHRY@GOOGLEMAIL.COM,amna.chaudhry@googlemail.com,amna.chaudhry,googlemail.com,1,fixed,ok,amna.chaudhry@googlemail.com,amnachaudhry@gmail.com
+372,ALI@EXAMPLE.COM,ali@example.com,ali,example.com,1,fixed,ok,ali@example.com,ali@example.com
+373,faisalwarraich@yahoo.com,faisalwarraich@yahoo.com,faisalwarraich,yahoo.com,1,valid,ok,faisalwarraich@yahoo.com,faisalwarraich@yahoo.com
+374,TALHA.ASLAM@GMAIL.COM,talha.aslam@gmail.com,talha.aslam,gmail.com,1,fixed,ok,talha.aslam@gmail.com,talhaaslam@gmail.com
+375,  nasir.chaudhry@yahoo.com ,nasir.chaudhry@yahoo.com,nasir.chaudhry,yahoo.com,1,fixed,ok,nasir.chaudhry@yahoo.com,nasir.chaudhry@yahoo.com
+376,hassan.bhatti@@gmail.com,hassan.bhatti@@gmail.com,hassan.bhatti,@gmail.com,2,invalid,multiple_at_signs,,
+377,yusuf.aziz@gmail.com,yusuf.aziz@gmail.com,yusuf.aziz,gmail.com,1,valid,ok,yusuf.aziz@gmail.com,yusufaziz@gmail.com
+378,  omar.nawaz@gmail.com ,omar.nawaz@gmail.com,omar.nawaz,gmail.com,1,fixed,ok,omar.nawaz@gmail.com,omarnawaz@gmail.com
+379,HAFSA.RAZA@GMAIL.COM,hafsa.raza@gmail.com,hafsa.raza,gmail.com,1,fixed,ok,hafsa.raza@gmail.com,hafsaraza@gmail.com
+380,rizwan.hussain@outlook.com,rizwan.hussain@outlook.com,rizwan.hussain,outlook.com,1,valid,ok,rizwan.hussain@outlook.com,rizwan.hussain@outlook.com
+381,  muhammad.awan@gmail.com ,muhammad.awan@gmail.com,muhammad.awan,gmail.com,1,fixed,ok,muhammad.awan@gmail.com,muhammadawan@gmail.com
+382,ahmed.javed@outlook.com,ahmed.javed@outlook.com,ahmed.javed,outlook.com,1,valid,ok,ahmed.javed@outlook.com,ahmed.javed@outlook.com
+383,HASSAN.TARIQ@GMAIL.COM,hassan.tariq@gmail.com,hassan.tariq,gmail.com,1,fixed,ok,hassan.tariq@gmail.com,hassantariq@gmail.com
+384,,,,,0,missing,missing,,
+385,hira.anwar@hotmail.com,hira.anwar@hotmail.com,hira.anwar,hotmail.com,1,valid,ok,hira.anwar@hotmail.com,hira.anwar@hotmail.com
+386,ayesha.awan+home@yahoo.com,ayesha.awan+home@yahoo.com,ayesha.awan+home,yahoo.com,1,valid,ok,ayesha.awan+home@yahoo.com,ayesha.awan@yahoo.com
+387,rabia.aslam+shop@outlook.com,rabia.aslam+shop@outlook.com,rabia.aslam+shop,outlook.com,1,valid,ok,rabia.aslam+shop@outlook.com,rabia.aslam@outlook.com
+388,abdullah.sharif@outlook.com,abdullah.sharif@outlook.com,abdullah.sharif,outlook.com,1,valid,ok,abdullah.sharif@outlook.com,abdullah.sharif@outlook.com
+389,danish.chaudhry901@yahoo.com,danish.chaudhry901@yahoo.com,danish.chaudhry901,yahoo.com,1,valid,ok,danish.chaudhry901@yahoo.com,danish.chaudhry901@yahoo.com
+390,mehwish.qureshi@gmail.com,mehwish.qureshi@gmail.com,mehwish.qureshi,gmail.com,1,valid,ok,mehwish.qureshi@gmail.com,mehwishqureshi@gmail.com
+391,,,,,0,missing,missing,,
+392,zain.cheema@gmail.com,zain.cheema@gmail.com,zain.cheema,gmail.com,1,valid,ok,zain.cheema@gmail.com,zaincheema@gmail.com
+393,AYESHA.RAHMAN@GMAIL.COM,ayesha.rahman@gmail.com,ayesha.rahman,gmail.com,1,fixed,ok,ayesha.rahman@gmail.com,ayesharahman@gmail.com
+394,imran.hashmi@yahoo.com,imran.hashmi@yahoo.com,imran.hashmi,yahoo.com,1,valid,ok,imran.hashmi@yahoo.com,imran.hashmi@yahoo.com
+395,nasir.warraich@gmail.com,nasir.warraich@gmail.com,nasir.warraich,gmail.com,1,valid,ok,nasir.warraich@gmail.com,nasirwarraich@gmail.com
+396,,,,,0,missing,missing,,
+397,khalid.sheikh@gmail.com,khalid.sheikh@gmail.com,khalid.sheikh,gmail.com,1,valid,ok,khalid.sheikh@gmail.com,khalidsheikh@gmail.com
+398,MAHNOOR.AHMED@GMAIL.COM,mahnoor.ahmed@gmail.com,mahnoor.ahmed,gmail.com,1,fixed,ok,mahnoor.ahmed@gmail.com,mahnoorahmed@gmail.com
+399,AMNA.SHAH@GOOGLEMAIL.COM,amna.shah@googlemail.com,amna.shah,googlemail.com,1,fixed,ok,amna.shah@googlemail.com,amnashah@gmail.com
+400,maryam.iqbal@gmail.com,maryam.iqbal@gmail.com,maryam.iqbal,gmail.com,1,valid,ok,maryam.iqbal@gmail.com,maryamiqbal@gmail.com
+401,danish.ali@googlemail.com,danish.ali@googlemail.com,danish.ali,googlemail.com,1,valid,ok,danish.ali@googlemail.com,danishali@gmail.com
+402,anum.khalil@yahoo.com,anum.khalil@yahoo.com,anum.khalil,yahoo.com,1,valid,ok,anum.khalil@yahoo.com,anum.khalil@yahoo.com
+403,  amina.khalil+orders@gmail.com ,amina.khalil+orders@gmail.com,amina.khalil+orders,gmail.com,1,fixed,ok,amina.khalil+orders@gmail.com,aminakhalil@gmail.com
+404,farah.cheema@yahoo.com,farah.cheema@yahoo.com,farah.cheema,yahoo.com,1,valid,ok,farah.cheema@yahoo.com,farah.cheema@yahoo.com
+405,waqas.siddiqui@googlemail.com,waqas.siddiqui@googlemail.com,waqas.siddiqui,googlemail.com,1,valid,ok,waqas.siddiqui@googlemail.com,waqassiddiqui@gmail.com
+406,,,,,0,missing,missing,,
+407,bilal.sharif@hotmail.com,bilal.sharif@hotmail.com,bilal.sharif,hotmail.com,1,valid,ok,bilal.sharif@hotmail.com,bilal.sharif@hotmail.com
+408,ABDULLAH.SHARIF746@HOTMAIL.COM,abdullah.sharif746@hotmail.com,abdullah.sharif746,hotmail.com,1,fixed,ok,abdullah.sharif746@hotmail.com,abdullah.sharif746@hotmail.com
+409,adnan.ahmed@yahoo.com,adnan.ahmed@yahoo.com,adnan.ahmed,yahoo.com,1,valid,ok,adnan.ahmed@yahoo.com,adnan.ahmed@yahoo.com
+410,danish.malik@googlemail.com,danish.malik@googlemail.com,danish.malik,googlemail.com,1,valid,ok,danish.malik@googlemail.com,danishmalik@gmail.com
+411,kamran.aslam@googlemail.com,kamran.aslam@googlemail.com,kamran.aslam,googlemail.com,1,valid,ok,kamran.aslam@googlemail.com,kamranaslam@gmail.com
+412,farah.akhtar@googlemail.com,farah.akhtar@googlemail.com,farah.akhtar,googlemail.com,1,valid,ok,farah.akhtar@googlemail.com,farahakhtar@gmail.com
+413,farah.bhatti@gmail.com,farah.bhatti@gmail.com,farah.bhatti,gmail.com,1,valid,ok,farah.bhatti@gmail.com,farahbhatti@gmail.com
+414,khadija.awangmail.com,khadija.awangmail.com,,,0,invalid,missing_at_sign,,
+415,areeba.javed+home@googlemail.com,areeba.javed+home@googlemail.com,areeba.javed+home,googlemail.com,1,valid,ok,areeba.javed+home@googlemail.com,areebajaved@gmail.com
+416,arslan.qureshi@hotmail.com,arslan.qureshi@hotmail.com,arslan.qureshi,hotmail.com,1,valid,ok,arslan.qureshi@hotmail.com,arslan.qureshi@hotmail.com
+417,adnanahmed@yahoo.com,adnanahmed@yahoo.com,adnanahmed,yahoo.com,1,valid,ok,adnanahmed@yahoo.com,adnanahmed@yahoo.com
+418,hamza.ahmed@@gmail.com,hamza.ahmed@@gmail.com,hamza.ahmed,@gmail.com,2,invalid,multiple_at_signs,,
+419,yusuf.javed@gmail.com,yusuf.javed@gmail.com,yusuf.javed,gmail.com,1,valid,ok,yusuf.javed@gmail.com,yusufjaved@gmail.com
+420,ali.warraich@hotmail.com,ali.warraich@hotmail.com,ali.warraich,hotmail.com,1,valid,ok,ali.warraich@hotmail.com,ali.warraich@hotmail.com
+421,anum.hussain@outlook.com,anum.hussain@outlook.com,anum.hussain,outlook.com,1,valid,ok,anum.hussain@outlook.com,anum.hussain@outlook.com
+422,khadija.rafiqgmail.com,khadija.rafiqgmail.com,,,0,invalid,missing_at_sign,,
+423,,,,,0,missing,missing,,
+424,KAMRAN.ANSARI@GMAIL.COM,kamran.ansari@gmail.com,kamran.ansari,gmail.com,1,fixed,ok,kamran.ansari@gmail.com,kamranansari@gmail.com
+425,  khadija.hussain+orders@gmail.com ,khadija.hussain+orders@gmail.com,khadija.hussain+orders,gmail.com,1,fixed,ok,khadija.hussain+orders@gmail.com,khadijahussain@gmail.com
+426,rizwan.hussain@outlook.com,rizwan.hussain@outlook.com,rizwan.hussain,outlook.com,1,valid,ok,rizwan.hussain@outlook.com,rizwan.hussain@outlook.com
+427,ayesha.gillani@gmail.com,ayesha.gillani@gmail.com,ayesha.gillani,gmail.com,1,valid,ok,ayesha.gillani@gmail.com,ayeshagillani@gmail.com
+428,,,,,0,missing,missing,,
+429,eman.tariq@outlook.com,eman.tariq@outlook.com,eman.tariq,outlook.com,1,valid,ok,eman.tariq@outlook.com,eman.tariq@outlook.com
+430,  asif.qureshi@googlemail.com ,asif.qureshi@googlemail.com,asif.qureshi,googlemail.com,1,fixed,ok,asif.qureshi@googlemail.com,asifqureshi@gmail.com
+431,areeba.butt@yahoo.com,areeba.butt@yahoo.com,areeba.butt,yahoo.com,1,valid,ok,areeba.butt@yahoo.com,areeba.butt@yahoo.com
+432,DANISH.AWAN@GMAIL.COM,danish.awan@gmail.com,danish.awan,gmail.com,1,fixed,ok,danish.awan@gmail.com,danishawan@gmail.com
+433,  waqas.raza@hotmail.com ,waqas.raza@hotmail.com,waqas.raza,hotmail.com,1,fixed,ok,waqas.raza@hotmail.com,waqas.raza@hotmail.com
+434,FARAH.KHAN@GMAIL.COM,farah.khan@gmail.com,farah.khan,gmail.com,1,fixed,ok,farah.khan@gmail.com,farahkhan@gmail.com
+435,faisal.ahmed@gmail.com,faisal.ahmed@gmail.com,faisal.ahmed,gmail.com,1,valid,ok,faisal.ahmed@gmail.com,faisalahmed@gmail.com
+436,yusuf.qureshi887@googlemail.com,yusuf.qureshi887@googlemail.com,yusuf.qureshi887,googlemail.com,1,valid,ok,yusuf.qureshi887@googlemail.com,yusufqureshi887@gmail.com
+437,sadia.rafiq@hotmail.com,sadia.rafiq@hotmail.com,sadia.rafiq,hotmail.com,1,valid,ok,sadia.rafiq@hotmail.com,sadia.rafiq@hotmail.com
+438,kiran.siddiqui@hotmail.com,kiran.siddiqui@hotmail.com,kiran.siddiqui,hotmail.com,1,valid,ok,kiran.siddiqui@hotmail.com,kiran.siddiqui@hotmail.com
+439,   ,,,,0,missing,missing,,
+440,danish.farooqui+home@gmail.com,danish.farooqui+home@gmail.com,danish.farooqui+home,gmail.com,1,valid,ok,danish.farooqui+home@gmail.com,danishfarooqui@gmail.com
+441,DANISH.FAROOQUI@GMAIL.COM,danish.farooqui@gmail.com,danish.farooqui,gmail.com,1,fixed,ok,danish.farooqui@gmail.com,danishfarooqui@gmail.com
+442,naveed.khan@yahoo.com,naveed.khan@yahoo.com,naveed.khan,yahoo.com,1,valid,ok,naveed.khan@yahoo.com,naveed.khan@yahoo.com
+443,mahnoor.javed@yahoo.com,mahnoor.javed@yahoo.com,mahnoor.javed,yahoo.com,1,valid,ok,mahnoor.javed@yahoo.com,mahnoor.javed@yahoo.com
+444,areeba.ahmed@yahoo.com,areeba.ahmed@yahoo.com,areeba.ahmed,yahoo.com,1,valid,ok,areeba.ahmed@yahoo.com,areeba.ahmed@yahoo.com
+445,,,,,0,missing,missing,,
+446,bilal.warraich@hotmail.com,bilal.warraich@hotmail.com,bilal.warraich,hotmail.com,1,valid,ok,bilal.warraich@hotmail.com,bilal.warraich@hotmail.com
+447,farah.malik@gmail..com,farah.malik@gmail..com,farah.malik,gmail..com,1,invalid,double_dot,,
+448,nadia.khan@gmail.com,nadia.khan@gmail.com,nadia.khan,gmail.com,1,valid,ok,nadia.khan@gmail.com,nadiakhan@gmail.com
+449,omar.khan@gmail.com,omar.khan@gmail.com,omar.khan,gmail.com,1,valid,ok,omar.khan@gmail.com,omarkhan@gmail.com
+450,,,,,0,missing,missing,,
+451,iqra.sharif@outlook.com,iqra.sharif@outlook.com,iqra.sharif,outlook.com,1,valid,ok,iqra.sharif@outlook.com,iqra.sharif@outlook.com
+452,zoya.javed @ hotmail.com,zoya.javed@hotmail.com,zoya.javed,hotmail.com,1,fixed,ok,zoya.javed@hotmail.com,zoya.javed@hotmail.com
+453,bilal.hashmi@outlook.com,bilal.hashmi@outlook.com,bilal.hashmi,outlook.com,1,valid,ok,bilal.hashmi@outlook.com,bilal.hashmi@outlook.com
+454,zainab.farooqui@gmail.com,zainab.farooqui@gmail.com,zainab.farooqui,gmail.com,1,valid,ok,zainab.farooqui@gmail.com,zainabfarooqui@gmail.com
+455,faisal.bhatti@gmail,faisal.bhatti@gmail,faisal.bhatti,gmail,1,invalid,no_tld,,
+456,areeba.ahmed@yahoo.com,areeba.ahmed@yahoo.com,areeba.ahmed,yahoo.com,1,valid,ok,areeba.ahmed@yahoo.com,areeba.ahmed@yahoo.com
+457,,,,,0,missing,missing,,
+458,arslan.warraich@hotmail.com,arslan.warraich@hotmail.com,arslan.warraich,hotmail.com,1,valid,ok,arslan.warraich@hotmail.com,arslan.warraich@hotmail.com
+459,  amna.ali@yahoo.com ,amna.ali@yahoo.com,amna.ali,yahoo.com,1,fixed,ok,amna.ali@yahoo.com,amna.ali@yahoo.com
+460,,,,,0,missing,missing,,
+461,kamran.saleem+orders @ googlemail.com,kamran.saleem+orders@googlemail.com,kamran.saleem+orders,googlemail.com,1,fixed,ok,kamran.saleem+orders@googlemail.com,kamransaleem@gmail.com
+462,eman.saleem@gmail.com,eman.saleem@gmail.com,eman.saleem,gmail.com,1,valid,ok,eman.saleem@gmail.com,emansaleem@gmail.com
+463,NAVEED.TARIQ@GMAIL.COM,naveed.tariq@gmail.com,naveed.tariq,gmail.com,1,fixed,ok,naveed.tariq@gmail.com,naveedtariq@gmail.com
+464,OMAR.AWAN@GMAIL.COM,omar.awan@gmail.com,omar.awan,gmail.com,1,fixed,ok,omar.awan@gmail.com,omarawan@gmail.com
+465,,,,,0,missing,missing,,
+466,muhammadakhtar@yahoo.com,muhammadakhtar@yahoo.com,muhammadakhtar,yahoo.com,1,valid,ok,muhammadakhtar@yahoo.com,muhammadakhtar@yahoo.com
+467,,,,,0,missing,missing,,
+468,,,,,0,missing,missing,,
+469,eman.rafiq579@googlemail.com,eman.rafiq579@googlemail.com,eman.rafiq579,googlemail.com,1,valid,ok,eman.rafiq579@googlemail.com,emanrafiq579@gmail.com
+470,AYESHA.BUTT@HOTMAIL.COM,ayesha.butt@hotmail.com,ayesha.butt,hotmail.com,1,fixed,ok,ayesha.butt@hotmail.com,ayesha.butt@hotmail.com
+471,nasir.saleem@googlemail.com,nasir.saleem@googlemail.com,nasir.saleem,googlemail.com,1,valid,ok,nasir.saleem@googlemail.com,nasirsaleem@gmail.com
+472,hassan.gillani@yahoo.com,hassan.gillani@yahoo.com,hassan.gillani,yahoo.com,1,valid,ok,hassan.gillani@yahoo.com,hassan.gillani@yahoo.com
+473,khadijahashmi@gmail.com,khadijahashmi@gmail.com,khadijahashmi,gmail.com,1,valid,ok,khadijahashmi@gmail.com,khadijahashmi@gmail.com
+474,usman.hussain @ outlook.com,usman.hussain@outlook.com,usman.hussain,outlook.com,1,fixed,ok,usman.hussain@outlook.com,usman.hussain@outlook.com
+475,iqra.sheikh@googlemail.com,iqra.sheikh@googlemail.com,iqra.sheikh,googlemail.com,1,valid,ok,iqra.sheikh@googlemail.com,iqrasheikh@gmail.com
+476,noor.malik@outlook.com,noor.malik@outlook.com,noor.malik,outlook.com,1,valid,ok,noor.malik@outlook.com,noor.malik@outlook.com
+477,  naveed.rafiq@outlook.com ,naveed.rafiq@outlook.com,naveed.rafiq,outlook.com,1,fixed,ok,naveed.rafiq@outlook.com,naveed.rafiq@outlook.com
+478,ibrahim.qureshi@gmail.com,ibrahim.qureshi@gmail.com,ibrahim.qureshi,gmail.com,1,valid,ok,ibrahim.qureshi@gmail.com,ibrahimqureshi@gmail.com
+479,khadija.ansari@gmail.com,khadija.ansari@gmail.com,khadija.ansari,gmail.com,1,valid,ok,khadija.ansari@gmail.com,khadijaansari@gmail.com
+480,  zainab.butt@yahoo.com ,zainab.butt@yahoo.com,zainab.butt,yahoo.com,1,fixed,ok,zainab.butt@yahoo.com,zainab.butt@yahoo.com
+481,,,,,0,missing,missing,,
+482,khadija.warraich@hotmail.com,khadija.warraich@hotmail.com,khadija.warraich,hotmail.com,1,valid,ok,khadija.warraich@hotmail.com,khadija.warraich@hotmail.com
+483,abdullah.ali22 @ googlemail.com,abdullah.ali22@googlemail.com,abdullah.ali22,googlemail.com,1,fixed,ok,abdullah.ali22@googlemail.com,abdullahali22@gmail.com
+484,shahid.sheikh@hotmail.com,shahid.sheikh@hotmail.com,shahid.sheikh,hotmail.com,1,valid,ok,shahid.sheikh@hotmail.com,shahid.sheikh@hotmail.com
+485,AHMED.ANSARI@YAHOO.COM,ahmed.ansari@yahoo.com,ahmed.ansari,yahoo.com,1,fixed,ok,ahmed.ansari@yahoo.com,ahmed.ansari@yahoo.com
+486,mahnoor.rahman912@googlemail.com,mahnoor.rahman912@googlemail.com,mahnoor.rahman912,googlemail.com,1,valid,ok,mahnoor.rahman912@googlemail.com,mahnoorrahman912@gmail.com
+487,zoya.khan@outlook.com,zoya.khan@outlook.com,zoya.khan,outlook.com,1,valid,ok,zoya.khan@outlook.com,zoya.khan@outlook.com
+488,maryam.awan@googlemail.com,maryam.awan@googlemail.com,maryam.awan,googlemail.com,1,valid,ok,maryam.awan@googlemail.com,maryamawan@gmail.com
+489,ibrahim.sheikh@hotmail.com,ibrahim.sheikh@hotmail.com,ibrahim.sheikh,hotmail.com,1,valid,ok,ibrahim.sheikh@hotmail.com,ibrahim.sheikh@hotmail.com
+490,abdullah.ali@gmail.com,abdullah.ali@gmail.com,abdullah.ali,gmail.com,1,valid,ok,abdullah.ali@gmail.com,abdullahali@gmail.com
+491,saad.saleem@yahoo.com,saad.saleem@yahoo.com,saad.saleem,yahoo.com,1,valid,ok,saad.saleem@yahoo.com,saad.saleem@yahoo.com
+492,rabia.chaudhry@yahoo.com,rabia.chaudhry@yahoo.com,rabia.chaudhry,yahoo.com,1,valid,ok,rabia.chaudhry@yahoo.com,rabia.chaudhry@yahoo.com
+493,saad.sharif@googlemail.com,saad.sharif@googlemail.com,saad.sharif,googlemail.com,1,valid,ok,saad.sharif@googlemail.com,saadsharif@gmail.com
+494,hamzachaudhry@outlook.com,hamzachaudhry@outlook.com,hamzachaudhry,outlook.com,1,valid,ok,hamzachaudhry@outlook.com,hamzachaudhry@outlook.com
+495,hafsa.siddiqui@gmail.com,hafsa.siddiqui@gmail.com,hafsa.siddiqui,gmail.com,1,valid,ok,hafsa.siddiqui@gmail.com,hafsasiddiqui@gmail.com
+496,faisal.awan@outlook.com,faisal.awan@outlook.com,faisal.awan,outlook.com,1,valid,ok,faisal.awan@outlook.com,faisal.awan@outlook.com
+497,IMRAN.SIDDIQUI@GMAIL.COM,imran.siddiqui@gmail.com,imran.siddiqui,gmail.com,1,fixed,ok,imran.siddiqui@gmail.com,imransiddiqui@gmail.com
+498,saad.rahman@hotmail.com,saad.rahman@hotmail.com,saad.rahman,hotmail.com,1,valid,ok,saad.rahman@hotmail.com,saad.rahman@hotmail.com
+499,omar.siddiqui@googlemail.com,omar.siddiqui@googlemail.com,omar.siddiqui,googlemail.com,1,valid,ok,omar.siddiqui@googlemail.com,omarsiddiqui@gmail.com
+500,shazia.shah@hotmail.com,shazia.shah@hotmail.com,shazia.shah,hotmail.com,1,valid,ok,shazia.shah@hotmail.com,shazia.shah@hotmail.com
+501,kamran.butt@yahoo.com,kamran.butt@yahoo.com,kamran.butt,yahoo.com,1,valid,ok,kamran.butt@yahoo.com,kamran.butt@yahoo.com
+502,,,,,0,missing,missing,,
+503,hafsa.ansari@hotmail.com,hafsa.ansari@hotmail.com,hafsa.ansari,hotmail.com,1,valid,ok,hafsa.ansari@hotmail.com,hafsa.ansari@hotmail.com
+504,zainab.siddiqui @ gmail.com,zainab.siddiqui@gmail.com,zainab.siddiqui,gmail.com,1,fixed,ok,zainab.siddiqui@gmail.com,zainabsiddiqui@gmail.com
+505,naveed.sharif@googlemail.com,naveed.sharif@googlemail.com,naveed.sharif,googlemail.com,1,valid,ok,naveed.sharif@googlemail.com,naveedsharif@gmail.com
+506,ZOYA.NAWAZ@GMAIL.COM,zoya.nawaz@gmail.com,zoya.nawaz,gmail.com,1,fixed,ok,zoya.nawaz@gmail.com,zoyanawaz@gmail.com
+507,areeba.khan@yahoo.com,areeba.khan@yahoo.com,areeba.khan,yahoo.com,1,valid,ok,areeba.khan@yahoo.com,areeba.khan@yahoo.com
+508,nasir.akhtar@gmail.com,nasir.akhtar@gmail.com,nasir.akhtar,gmail.com,1,valid,ok,nasir.akhtar@gmail.com,nasirakhtar@gmail.com
+509,SHAHID.BHATTI@GMAIL.COM,shahid.bhatti@gmail.com,shahid.bhatti,gmail.com,1,fixed,ok,shahid.bhatti@gmail.com,shahidbhatti@gmail.com
+510,yusuf.akhtar@googlemail.com,yusuf.akhtar@googlemail.com,yusuf.akhtar,googlemail.com,1,valid,ok,yusuf.akhtar@googlemail.com,yusufakhtar@gmail.com
+511,laiba.butt@gmail.com,laiba.butt@gmail.com,laiba.butt,gmail.com,1,valid,ok,laiba.butt@gmail.com,laibabutt@gmail.com
+512,ayesha.saleem@hotmail.com,ayesha.saleem@hotmail.com,ayesha.saleem,hotmail.com,1,valid,ok,ayesha.saleem@hotmail.com,ayesha.saleem@hotmail.com
+513,hafsa.farooqui@hotmail.com,hafsa.farooqui@hotmail.com,hafsa.farooqui,hotmail.com,1,valid,ok,hafsa.farooqui@hotmail.com,hafsa.farooqui@hotmail.com
+514,sadiacheema@yahoo.com,sadiacheema@yahoo.com,sadiacheema,yahoo.com,1,valid,ok,sadiacheema@yahoo.com,sadiacheema@yahoo.com
+515,KAMRAN.SALEEM@GMAIL.COM,kamran.saleem@gmail.com,kamran.saleem,gmail.com,1,fixed,ok,kamran.saleem@gmail.com,kamransaleem@gmail.com
+516,  sana.shah@yahoo.com ,sana.shah@yahoo.com,sana.shah,yahoo.com,1,fixed,ok,sana.shah@yahoo.com,sana.shah@yahoo.com
+517,rabia.azizgmail.com,rabia.azizgmail.com,,,0,invalid,missing_at_sign,,
+518,farah.rafiq@yahoo.com,farah.rafiq@yahoo.com,farah.rafiq,yahoo.com,1,valid,ok,farah.rafiq@yahoo.com,farah.rafiq@yahoo.com
+519,hafsa.aslam@yahoo.com,hafsa.aslam@yahoo.com,hafsa.aslam,yahoo.com,1,valid,ok,hafsa.aslam@yahoo.com,hafsa.aslam@yahoo.com
+520,muhammad.saleem@yahoo.com,muhammad.saleem@yahoo.com,muhammad.saleem,yahoo.com,1,valid,ok,muhammad.saleem@yahoo.com,muhammad.saleem@yahoo.com
+521,MUHAMMAD.AWAN@HOTMAIL.COM,muhammad.awan@hotmail.com,muhammad.awan,hotmail.com,1,fixed,ok,muhammad.awan@hotmail.com,muhammad.awan@hotmail.com
+522,omar.tariq@yahoo.com,omar.tariq@yahoo.com,omar.tariq,yahoo.com,1,valid,ok,omar.tariq@yahoo.com,omar.tariq@yahoo.com
+523,haris.ali@gmail.com,haris.ali@gmail.com,haris.ali,gmail.com,1,valid,ok,haris.ali@gmail.com,harisali@gmail.com
+524,zoya.rafiq@yahoo.com,zoya.rafiq@yahoo.com,zoya.rafiq,yahoo.com,1,valid,ok,zoya.rafiq@yahoo.com,zoya.rafiq@yahoo.com
+525,hira.saleem@gmail.com,hira.saleem@gmail.com,hira.saleem,gmail.com,1,valid,ok,hira.saleem@gmail.com,hirasaleem@gmail.com
+526,usman.hashmigmail.com,usman.hashmigmail.com,,,0,invalid,missing_at_sign,,
+527,,,,,0,missing,missing,,
+528,asif.anwar@yahoo.com,asif.anwar@yahoo.com,asif.anwar,yahoo.com,1,valid,ok,asif.anwar@yahoo.com,asif.anwar@yahoo.com
+529,nasir.malik@hotmail.com,nasir.malik@hotmail.com,nasir.malik,hotmail.com,1,valid,ok,nasir.malik@hotmail.com,nasir.malik@hotmail.com
+530,NAVEED.AWAN@HOTMAIL.COM,naveed.awan@hotmail.com,naveed.awan,hotmail.com,1,fixed,ok,naveed.awan@hotmail.com,naveed.awan@hotmail.com
+531,FARAH.JAVED758@GMAIL.COM,farah.javed758@gmail.com,farah.javed758,gmail.com,1,fixed,ok,farah.javed758@gmail.com,farahjaved758@gmail.com
+532,zainab.farooqui@gmail.com,zainab.farooqui@gmail.com,zainab.farooqui,gmail.com,1,valid,ok,zainab.farooqui@gmail.com,zainabfarooqui@gmail.com
+533,IBRAHIM.HUSSAIN@YAHOO.COM,ibrahim.hussain@yahoo.com,ibrahim.hussain,yahoo.com,1,fixed,ok,ibrahim.hussain@yahoo.com,ibrahim.hussain@yahoo.com
+534,,,,,0,missing,missing,,
+535,adnan.nawaz@gmail.com,adnan.nawaz@gmail.com,adnan.nawaz,gmail.com,1,valid,ok,adnan.nawaz@gmail.com,adnannawaz@gmail.com
+536,,,,,0,missing,missing,,
+537,saad.javed@hotmail.com,saad.javed@hotmail.com,saad.javed,hotmail.com,1,valid,ok,saad.javed@hotmail.com,saad.javed@hotmail.com
+538,,,,,0,missing,missing,,
+539,mehwish.ahmed@hotmail.com,mehwish.ahmed@hotmail.com,mehwish.ahmed,hotmail.com,1,valid,ok,mehwish.ahmed@hotmail.com,mehwish.ahmed@hotmail.com
+540,IQRA.JAVED@OUTLOOK.COM,iqra.javed@outlook.com,iqra.javed,outlook.com,1,fixed,ok,iqra.javed@outlook.com,iqra.javed@outlook.com
+541,ibrahim.farooqui@gmail.com,ibrahim.farooqui@gmail.com,ibrahim.farooqui,gmail.com,1,valid,ok,ibrahim.farooqui@gmail.com,ibrahimfarooqui@gmail.com
+542,  noor.qureshi@outlook.com ,noor.qureshi@outlook.com,noor.qureshi,outlook.com,1,fixed,ok,noor.qureshi@outlook.com,noor.qureshi@outlook.com
+543,muhammad.shah@googlemail.com,muhammad.shah@googlemail.com,muhammad.shah,googlemail.com,1,valid,ok,muhammad.shah@googlemail.com,muhammadshah@gmail.com
+544,saad.hussain@gmail.com,saad.hussain@gmail.com,saad.hussain,gmail.com,1,valid,ok,saad.hussain@gmail.com,saadhussain@gmail.com
+545,SHAZIA.WARRAICH@YAHOO.COM,shazia.warraich@yahoo.com,shazia.warraich,yahoo.com,1,fixed,ok,shazia.warraich@yahoo.com,shazia.warraich@yahoo.com
+546,ahmed.bhatti@gmail.com,ahmed.bhatti@gmail.com,ahmed.bhatti,gmail.com,1,valid,ok,ahmed.bhatti@gmail.com,ahmedbhatti@gmail.com
+547,  shahid.siddiqui@outlook.com ,shahid.siddiqui@outlook.com,shahid.siddiqui,outlook.com,1,fixed,ok,shahid.siddiqui@outlook.com,shahid.siddiqui@outlook.com
+548,,,,,0,missing,missing,,
+549,hamza.saleem@gmail..com,hamza.saleem@gmail..com,hamza.saleem,gmail..com,1,invalid,double_dot,,
+550,KHALID.ANWAR@OUTLOOK.COM,khalid.anwar@outlook.com,khalid.anwar,outlook.com,1,fixed,ok,khalid.anwar@outlook.com,khalid.anwar@outlook.com
+551,hassan.anwar@@gmail.com,hassan.anwar@@gmail.com,hassan.anwar,@gmail.com,2,invalid,multiple_at_signs,,
+552,,,,,0,missing,missing,,
+553,anum.rafiq@gmail.com,anum.rafiq@gmail.com,anum.rafiq,gmail.com,1,valid,ok,anum.rafiq@gmail.com,anumrafiq@gmail.com
+554,faisal.ahmed@gmail.com,faisal.ahmed@gmail.com,faisal.ahmed,gmail.com,1,valid,ok,faisal.ahmed@gmail.com,faisalahmed@gmail.com
+555,abdullah.ansari@gmail.com,abdullah.ansari@gmail.com,abdullah.ansari,gmail.com,1,valid,ok,abdullah.ansari@gmail.com,abdullahansari@gmail.com
+556,,,,,0,missing,missing,,
+557,ALI.CHEEMA@OUTLOOK.COM,ali.cheema@outlook.com,ali.cheema,outlook.com,1,fixed,ok,ali.cheema@outlook.com,ali.cheema@outlook.com
+558,kamran.anwar@hotmail.com,kamran.anwar@hotmail.com,kamran.anwar,hotmail.com,1,valid,ok,kamran.anwar@hotmail.com,kamran.anwar@hotmail.com
+559,WAQAS.KHAN@OUTLOOK.COM,waqas.khan@outlook.com,waqas.khan,outlook.com,1,fixed,ok,waqas.khan@outlook.com,waqas.khan@outlook.com
+560,imran.shah@hotmail.com,imran.shah@hotmail.com,imran.shah,hotmail.com,1,valid,ok,imran.shah@hotmail.com,imran.shah@hotmail.com
+561,FATIMA.NAWAZ+ORDERS@GMAIL.COM,fatima.nawaz+orders@gmail.com,fatima.nawaz+orders,gmail.com,1,fixed,ok,fatima.nawaz+orders@gmail.com,fatimanawaz@gmail.com
+562,sana.malik@hotmail.com,sana.malik@hotmail.com,sana.malik,hotmail.com,1,valid,ok,sana.malik@hotmail.com,sana.malik@hotmail.com
+563,ibrahim.khalil@outlook.com,ibrahim.khalil@outlook.com,ibrahim.khalil,outlook.com,1,valid,ok,ibrahim.khalil@outlook.com,ibrahim.khalil@outlook.com
+564,talha.javed+shop@outlook.com,talha.javed+shop@outlook.com,talha.javed+shop,outlook.com,1,valid,ok,talha.javed+shop@outlook.com,talha.javed@outlook.com
+565,hafsa.aslam846@gmail.com,hafsa.aslam846@gmail.com,hafsa.aslam846,gmail.com,1,valid,ok,hafsa.aslam846@gmail.com,hafsaaslam846@gmail.com
+566,  rabia.saleem@googlemail.com ,rabia.saleem@googlemail.com,rabia.saleem,googlemail.com,1,fixed,ok,rabia.saleem@googlemail.com,rabiasaleem@gmail.com
+567,omar.mehmood@hotmail.com,omar.mehmood@hotmail.com,omar.mehmood,hotmail.com,1,valid,ok,omar.mehmood@hotmail.com,omar.mehmood@hotmail.com
+568,shazia.chaudhry@gmail.com,shazia.chaudhry@gmail.com,shazia.chaudhry,gmail.com,1,valid,ok,shazia.chaudhry@gmail.com,shaziachaudhry@gmail.com
+569,eman.javed@gmail.com,eman.javed@gmail.com,eman.javed,gmail.com,1,valid,ok,eman.javed@gmail.com,emanjaved@gmail.com
+570,farah.bhatti771@gmail.com,farah.bhatti771@gmail.com,farah.bhatti771,gmail.com,1,valid,ok,farah.bhatti771@gmail.com,farahbhatti771@gmail.com
+571,FAISAL.ALI@HOTMAIL.COM,faisal.ali@hotmail.com,faisal.ali,hotmail.com,1,fixed,ok,faisal.ali@hotmail.com,faisal.ali@hotmail.com
+572,noor.iqbal@hotmail.com,noor.iqbal@hotmail.com,noor.iqbal,hotmail.com,1,valid,ok,noor.iqbal@hotmail.com,noor.iqbal@hotmail.com
+573,naveedrafiq@hotmail.com,naveedrafiq@hotmail.com,naveedrafiq,hotmail.com,1,valid,ok,naveedrafiq@hotmail.com,naveedrafiq@hotmail.com
+574,faisal.iqbal@outlook.com,faisal.iqbal@outlook.com,faisal.iqbal,outlook.com,1,valid,ok,faisal.iqbal@outlook.com,faisal.iqbal@outlook.com
+575,,,,,0,missing,missing,,
+576,danish.farooqui@hotmail.com,danish.farooqui@hotmail.com,danish.farooqui,hotmail.com,1,valid,ok,danish.farooqui@hotmail.com,danish.farooqui@hotmail.com
+577,,,,,0,missing,missing,,
+578,SHAZIA.GILLANI@GMAIL.COM,shazia.gillani@gmail.com,shazia.gillani,gmail.com,1,fixed,ok,shazia.gillani@gmail.com,shaziagillani@gmail.com
+579,,,,,0,missing,missing,,
+580,muhammad.raza@gmail.com,muhammad.raza@gmail.com,muhammad.raza,gmail.com,1,valid,ok,muhammad.raza@gmail.com,muhammadraza@gmail.com
+581,,,,,0,missing,missing,,
+582,LAIBA.SHARIF@HOTMAIL.COM,laiba.sharif@hotmail.com,laiba.sharif,hotmail.com,1,fixed,ok,laiba.sharif@hotmail.com,laiba.sharif@hotmail.com
+583,maryam.ali@hotmail.com,maryam.ali@hotmail.com,maryam.ali,hotmail.com,1,valid,ok,maryam.ali@hotmail.com,maryam.ali@hotmail.com
+584,amina.shah @ gmail.com,amina.shah@gmail.com,amina.shah,gmail.com,1,fixed,ok,amina.shah@gmail.com,aminashah@gmail.com
+585,rabia.sheikh@yahoo.com,rabia.sheikh@yahoo.com,rabia.sheikh,yahoo.com,1,valid,ok,rabia.sheikh@yahoo.com,rabia.sheikh@yahoo.com
+586,hafsa.tariq@gmail.com,hafsa.tariq@gmail.com,hafsa.tariq,gmail.com,1,valid,ok,hafsa.tariq@gmail.com,hafsatariq@gmail.com
+587,,,,,0,missing,missing,,
+588,nadia.iqbal@gmail.com,nadia.iqbal@gmail.com,nadia.iqbal,gmail.com,1,valid,ok,nadia.iqbal@gmail.com,nadiaiqbal@gmail.com
+589,SAJID.KHAN@GMAIL.COM,sajid.khan@gmail.com,sajid.khan,gmail.com,1,fixed,ok,sajid.khan@gmail.com,sajidkhan@gmail.com
+590,arslan.cheema@gmail.com,arslan.cheema@gmail.com,arslan.cheema,gmail.com,1,valid,ok,arslan.cheema@gmail.com,arslancheema@gmail.com
+591,iqra.sharif@gmail.com,iqra.sharif@gmail.com,iqra.sharif,gmail.com,1,valid,ok,iqra.sharif@gmail.com,iqrasharif@gmail.com
+592,ibrahim.rahman@gmail.com,ibrahim.rahman@gmail.com,ibrahim.rahman,gmail.com,1,valid,ok,ibrahim.rahman@gmail.com,ibrahimrahman@gmail.com
+593,nadia.awan@outlook.com,nadia.awan@outlook.com,nadia.awan,outlook.com,1,valid,ok,nadia.awan@outlook.com,nadia.awan@outlook.com
+594,USMAN.CHAUDHRY@GMAIL.COM,usman.chaudhry@gmail.com,usman.chaudhry,gmail.com,1,fixed,ok,usman.chaudhry@gmail.com,usmanchaudhry@gmail.com
+595,bilal.farooqui @ yahoo.com,bilal.farooqui@yahoo.com,bilal.farooqui,yahoo.com,1,fixed,ok,bilal.farooqui@yahoo.com,bilal.farooqui@yahoo.com
+596,ASIF.MEHMOOD@GMAIL.COM,asif.mehmood@gmail.com,asif.mehmood,gmail.com,1,fixed,ok,asif.mehmood@gmail.com,asifmehmood@gmail.com
+597,rabia.hashmi@gmail.com,rabia.hashmi@gmail.com,rabia.hashmi,gmail.com,1,valid,ok,rabia.hashmi@gmail.com,rabiahashmi@gmail.com
+598,naveed.hashmi@yahoo.com,naveed.hashmi@yahoo.com,naveed.hashmi,yahoo.com,1,valid,ok,naveed.hashmi@yahoo.com,naveed.hashmi@yahoo.com
+599,kamran.chaudhry@gmail.com,kamran.chaudhry@gmail.com,kamran.chaudhry,gmail.com,1,valid,ok,kamran.chaudhry@gmail.com,kamranchaudhry@gmail.com
+600,ABDULLAH.ASLAM@HOTMAIL.COM,abdullah.aslam@hotmail.com,abdullah.aslam,hotmail.com,1,fixed,ok,abdullah.aslam@hotmail.com,abdullah.aslam@hotmail.com
+601,SHAZIA.CHEEMA@GMAIL.COM,shazia.cheema@gmail.com,shazia.cheema,gmail.com,1,fixed,ok,shazia.cheema@gmail.com,shaziacheema@gmail.com
+602,,,,,0,missing,missing,,
+603,SAJID.KHAN307@GMAIL.COM,sajid.khan307@gmail.com,sajid.khan307,gmail.com,1,fixed,ok,sajid.khan307@gmail.com,sajidkhan307@gmail.com
+604,hira.raza@gmail.com,hira.raza@gmail.com,hira.raza,gmail.com,1,valid,ok,hira.raza@gmail.com,hiraraza@gmail.com
+605,,,,,0,missing,missing,,
+606,adnan.tariq@gmail.com,adnan.tariq@gmail.com,adnan.tariq,gmail.com,1,valid,ok,adnan.tariq@gmail.com,adnantariq@gmail.com
+607,,,,,0,missing,missing,,
+608,naveed.malik@googlemail.com,naveed.malik@googlemail.com,naveed.malik,googlemail.com,1,valid,ok,naveed.malik@googlemail.com,naveedmalik@gmail.com
+609,hamza.aziz@hotmail.com,hamza.aziz@hotmail.com,hamza.aziz,hotmail.com,1,valid,ok,hamza.aziz@hotmail.com,hamza.aziz@hotmail.com
+610,ibrahim.khalil@outlook.com,ibrahim.khalil@outlook.com,ibrahim.khalil,outlook.com,1,valid,ok,ibrahim.khalil@outlook.com,ibrahim.khalil@outlook.com
+611,KHADIJA.HUSSAIN@GMAIL.COM,khadija.hussain@gmail.com,khadija.hussain,gmail.com,1,fixed,ok,khadija.hussain@gmail.com,khadijahussain@gmail.com
+612,sadia.tariq325@yahoo.com,sadia.tariq325@yahoo.com,sadia.tariq325,yahoo.com,1,valid,ok,sadia.tariq325@yahoo.com,sadia.tariq325@yahoo.com
+613,shahid.cheema@gmail.com,shahid.cheema@gmail.com,shahid.cheema,gmail.com,1,valid,ok,shahid.cheema@gmail.com,shahidcheema@gmail.com
+614,arslan.ansari@yahoo.com,arslan.ansari@yahoo.com,arslan.ansari,yahoo.com,1,valid,ok,arslan.ansari@yahoo.com,arslan.ansari@yahoo.com
+615,,,,,0,missing,missing,,
+616,tariq.butt@outlook.com,tariq.butt@outlook.com,tariq.butt,outlook.com,1,valid,ok,tariq.butt@outlook.com,tariq.butt@outlook.com
+617,kamran.hashmi@outlook.com,kamran.hashmi@outlook.com,kamran.hashmi,outlook.com,1,valid,ok,kamran.hashmi@outlook.com,kamran.hashmi@outlook.com
+618,HASSAN.ALI@YAHOO.COM,hassan.ali@yahoo.com,hassan.ali,yahoo.com,1,fixed,ok,hassan.ali@yahoo.com,hassan.ali@yahoo.com
+619,asif.shah@outlook.com,asif.shah@outlook.com,asif.shah,outlook.com,1,valid,ok,asif.shah@outlook.com,asif.shah@outlook.com
+620,bilal.rahman@gmail.com,bilal.rahman@gmail.com,bilal.rahman,gmail.com,1,valid,ok,bilal.rahman@gmail.com,bilalrahman@gmail.com
+621,nadia.saleem@gmail.com,nadia.saleem@gmail.com,nadia.saleem,gmail.com,1,valid,ok,nadia.saleem@gmail.com,nadiasaleem@gmail.com
+622,,,,,0,missing,missing,,
+623,mehwish.tariq@gmail.com,mehwish.tariq@gmail.com,mehwish.tariq,gmail.com,1,valid,ok,mehwish.tariq@gmail.com,mehwishtariq@gmail.com
+624,saad.hashmi @ outlook.com,saad.hashmi@outlook.com,saad.hashmi,outlook.com,1,fixed,ok,saad.hashmi@outlook.com,saad.hashmi@outlook.com
+625,ANUM.BHATTI@GOOGLEMAIL.COM,anum.bhatti@googlemail.com,anum.bhatti,googlemail.com,1,fixed,ok,anum.bhatti@googlemail.com,anumbhatti@gmail.com
+626,SAAD.TARIQ@GMAIL.COM,saad.tariq@gmail.com,saad.tariq,gmail.com,1,fixed,ok,saad.tariq@gmail.com,saadtariq@gmail.com
+627,ZAINAB.JAVED@HOTMAIL.COM,zainab.javed@hotmail.com,zainab.javed,hotmail.com,1,fixed,ok,zainab.javed@hotmail.com,zainab.javed@hotmail.com
+628,maryam.rafiq+shop@outlook.com,maryam.rafiq+shop@outlook.com,maryam.rafiq+shop,outlook.com,1,valid,ok,maryam.rafiq+shop@outlook.com,maryam.rafiq@outlook.com
+629,KHADIJA.ANSARI943@GMAIL.COM,khadija.ansari943@gmail.com,khadija.ansari943,gmail.com,1,fixed,ok,khadija.ansari943@gmail.com,khadijaansari943@gmail.com
+630,noor.aslam@outlook.com,noor.aslam@outlook.com,noor.aslam,outlook.com,1,valid,ok,noor.aslam@outlook.com,noor.aslam@outlook.com
+631,tariq.malik@yahoo.com,tariq.malik@yahoo.com,tariq.malik,yahoo.com,1,valid,ok,tariq.malik@yahoo.com,tariq.malik@yahoo.com
+632,nasir.awan@gmail.com,nasir.awan@gmail.com,nasir.awan,gmail.com,1,valid,ok,nasir.awan@gmail.com,nasirawan@gmail.com
+633,maryam.tariq@gmail.com,maryam.tariq@gmail.com,maryam.tariq,gmail.com,1,valid,ok,maryam.tariq@gmail.com,maryamtariq@gmail.com
+634,talha.bhatti@gmail.com,talha.bhatti@gmail.com,talha.bhatti,gmail.com,1,valid,ok,talha.bhatti@gmail.com,talhabhatti@gmail.com
+635,eman.cheema@yahoo.com,eman.cheema@yahoo.com,eman.cheema,yahoo.com,1,valid,ok,eman.cheema@yahoo.com,eman.cheema@yahoo.com
+636,ahmed.butt@yahoo.com,ahmed.butt@yahoo.com,ahmed.butt,yahoo.com,1,valid,ok,ahmed.butt@yahoo.com,ahmed.butt@yahoo.com
+637,muhammad.iqbal@gmail.com,muhammad.iqbal@gmail.com,muhammad.iqbal,gmail.com,1,valid,ok,muhammad.iqbal@gmail.com,muhammadiqbal@gmail.com
+638,,,,,0,missing,missing,,
+639,fatima.warraich@gmail.com,fatima.warraich@gmail.com,fatima.warraich,gmail.com,1,valid,ok,fatima.warraich@gmail.com,fatimawarraich@gmail.com
+640,sajid.butt@yahoo.com,sajid.butt@yahoo.com,sajid.butt,yahoo.com,1,valid,ok,sajid.butt@yahoo.com,sajid.butt@yahoo.com
+641,rabia.khan@gmail.com,rabia.khan@gmail.com,rabia.khan,gmail.com,1,valid,ok,rabia.khan@gmail.com,rabiakhan@gmail.com
+642,zoya.khalil@outlook.com,zoya.khalil@outlook.com,zoya.khalil,outlook.com,1,valid,ok,zoya.khalil@outlook.com,zoya.khalil@outlook.com
+643,nasir.akhtar@hotmail.com,nasir.akhtar@hotmail.com,nasir.akhtar,hotmail.com,1,valid,ok,nasir.akhtar@hotmail.com,nasir.akhtar@hotmail.com
+644,danish.cheema@hotmail.com,danish.cheema@hotmail.com,danish.cheema,hotmail.com,1,valid,ok,danish.cheema@hotmail.com,danish.cheema@hotmail.com
+645,  talha.anwar@yahoo.com ,talha.anwar@yahoo.com,talha.anwar,yahoo.com,1,fixed,ok,talha.anwar@yahoo.com,talha.anwar@yahoo.com
+646,danish.aligmail.com,danish.aligmail.com,,,0,invalid,missing_at_sign,,
+647,maryam.anwar@yahoo.com,maryam.anwar@yahoo.com,maryam.anwar,yahoo.com,1,valid,ok,maryam.anwar@yahoo.com,maryam.anwar@yahoo.com
+648,maryam.rafiq@outlook.com,maryam.rafiq@outlook.com,maryam.rafiq,outlook.com,1,valid,ok,maryam.rafiq@outlook.com,maryam.rafiq@outlook.com
+649,imran.awan@gmail.com,imran.awan@gmail.com,imran.awan,gmail.com,1,valid,ok,imran.awan@gmail.com,imranawan@gmail.com
+650,naveed.malik@gmail.com,naveed.malik@gmail.com,naveed.malik,gmail.com,1,valid,ok,naveed.malik@gmail.com,naveedmalik@gmail.com
+651,muhammad.siddiqui@yahoo.com,muhammad.siddiqui@yahoo.com,muhammad.siddiqui,yahoo.com,1,valid,ok,muhammad.siddiqui@yahoo.com,muhammad.siddiqui@yahoo.com
+652,khalid.bhatti@yahoo.com,khalid.bhatti@yahoo.com,khalid.bhatti,yahoo.com,1,valid,ok,khalid.bhatti@yahoo.com,khalid.bhatti@yahoo.com
+653,asifkhan@hotmail.com,asifkhan@hotmail.com,asifkhan,hotmail.com,1,valid,ok,asifkhan@hotmail.com,asifkhan@hotmail.com
+654,,,,,0,missing,missing,,
+655,hassan.hussain@gmail.com,hassan.hussain@gmail.com,hassan.hussain,gmail.com,1,valid,ok,hassan.hussain@gmail.com,hassanhussain@gmail.com
+656,kiran.siddiqui@gmail.com,kiran.siddiqui@gmail.com,kiran.siddiqui,gmail.com,1,valid,ok,kiran.siddiqui@gmail.com,kiransiddiqui@gmail.com
+657,nadia.ahmed@gmail..com,nadia.ahmed@gmail..com,nadia.ahmed,gmail..com,1,invalid,double_dot,,
+658,waqas.awan@gmail.com,waqas.awan@gmail.com,waqas.awan,gmail.com,1,valid,ok,waqas.awan@gmail.com,waqasawan@gmail.com
+659,shazia.warraich@gmail.com,shazia.warraich@gmail.com,shazia.warraich,gmail.com,1,valid,ok,shazia.warraich@gmail.com,shaziawarraich@gmail.com
+660,TARIQ.RAHMAN@GOOGLEMAIL.COM,tariq.rahman@googlemail.com,tariq.rahman,googlemail.com,1,fixed,ok,tariq.rahman@googlemail.com,tariqrahman@gmail.com
+661,talha.iqbal@yahoo.com,talha.iqbal@yahoo.com,talha.iqbal,yahoo.com,1,valid,ok,talha.iqbal@yahoo.com,talha.iqbal@yahoo.com
+662,hafsa.nawaz@yahoo.com,hafsa.nawaz@yahoo.com,hafsa.nawaz,yahoo.com,1,valid,ok,hafsa.nawaz@yahoo.com,hafsa.nawaz@yahoo.com
+663,OMAR.SIDDIQUI@OUTLOOK.COM,omar.siddiqui@outlook.com,omar.siddiqui,outlook.com,1,fixed,ok,omar.siddiqui@outlook.com,omar.siddiqui@outlook.com
+664,khalid.rahman+home@gmail.com,khalid.rahman+home@gmail.com,khalid.rahman+home,gmail.com,1,valid,ok,khalid.rahman+home@gmail.com,khalidrahman@gmail.com
+665,,,,,0,missing,missing,,
+666,,,,,0,missing,missing,,
+667,  sajid.rafiq@gmail.com ,sajid.rafiq@gmail.com,sajid.rafiq,gmail.com,1,fixed,ok,sajid.rafiq@gmail.com,sajidrafiq@gmail.com
+668,sajid.anwar@hotmail.com,sajid.anwar@hotmail.com,sajid.anwar,hotmail.com,1,valid,ok,sajid.anwar@hotmail.com,sajid.anwar@hotmail.com
+669,usman.sheikh@gmail.com,usman.sheikh@gmail.com,usman.sheikh,gmail.com,1,valid,ok,usman.sheikh@gmail.com,usmansheikh@gmail.com
+670,AHMED.ALI@GMAIL.COM,ahmed.ali@gmail.com,ahmed.ali,gmail.com,1,fixed,ok,ahmed.ali@gmail.com,ahmedali@gmail.com
+671,madonna@example.com,madonna@example.com,madonna,example.com,1,valid,ok,madonna@example.com,madonna@example.com
+672,asif.akhtar@yahoo.com,asif.akhtar@yahoo.com,asif.akhtar,yahoo.com,1,valid,ok,asif.akhtar@yahoo.com,asif.akhtar@yahoo.com
+673,kiran.iqbal@hotmail.com,kiran.iqbal@hotmail.com,kiran.iqbal,hotmail.com,1,valid,ok,kiran.iqbal@hotmail.com,kiran.iqbal@hotmail.com
+674,ahmed.farooqui @ hotmail.com,ahmed.farooqui@hotmail.com,ahmed.farooqui,hotmail.com,1,fixed,ok,ahmed.farooqui@hotmail.com,ahmed.farooqui@hotmail.com
+675,,,,,0,missing,missing,,
+676,  iqra.ali@yahoo.com ,iqra.ali@yahoo.com,iqra.ali,yahoo.com,1,fixed,ok,iqra.ali@yahoo.com,iqra.ali@yahoo.com
+677,haris.shah@gmail.com,haris.shah@gmail.com,haris.shah,gmail.com,1,valid,ok,haris.shah@gmail.com,harisshah@gmail.com
+678,faisal.warraich @ yahoo.com,faisal.warraich@yahoo.com,faisal.warraich,yahoo.com,1,fixed,ok,faisal.warraich@yahoo.com,faisal.warraich@yahoo.com
+679,saad.tariq833@googlemail.com,saad.tariq833@googlemail.com,saad.tariq833,googlemail.com,1,valid,ok,saad.tariq833@googlemail.com,saadtariq833@gmail.com
+680,eman.rafiq579@gmail.com,eman.rafiq579@gmail.com,eman.rafiq579,gmail.com,1,valid,ok,eman.rafiq579@gmail.com,emanrafiq579@gmail.com
+681,asif.shah @ hotmail.com,asif.shah@hotmail.com,asif.shah,hotmail.com,1,fixed,ok,asif.shah@hotmail.com,asif.shah@hotmail.com
+682,hafsa.akhtar@gmail.com,hafsa.akhtar@gmail.com,hafsa.akhtar,gmail.com,1,valid,ok,hafsa.akhtar@gmail.com,hafsaakhtar@gmail.com
+683,anum.ali@yahoo.com,anum.ali@yahoo.com,anum.ali,yahoo.com,1,valid,ok,anum.ali@yahoo.com,anum.ali@yahoo.com
+684,,,,,0,missing,missing,,
+685,talha.siddiqui@gmail.com,talha.siddiqui@gmail.com,talha.siddiqui,gmail.com,1,valid,ok,talha.siddiqui@gmail.com,talhasiddiqui@gmail.com
+686,FARAH.KHAN@GMAIL.COM,farah.khan@gmail.com,farah.khan,gmail.com,1,fixed,ok,farah.khan@gmail.com,farahkhan@gmail.com
+687,ayesha.awan@yahoo.com,ayesha.awan@yahoo.com,ayesha.awan,yahoo.com,1,valid,ok,ayesha.awan@yahoo.com,ayesha.awan@yahoo.com
+688,ali.anwar@@gmail.com,ali.anwar@@gmail.com,ali.anwar,@gmail.com,2,invalid,multiple_at_signs,,
+689,iqra.sharif+shop@outlook.com,iqra.sharif+shop@outlook.com,iqra.sharif+shop,outlook.com,1,valid,ok,iqra.sharif+shop@outlook.com,iqra.sharif@outlook.com
+690,omar.aslam@hotmail.com,omar.aslam@hotmail.com,omar.aslam,hotmail.com,1,valid,ok,omar.aslam@hotmail.com,omar.aslam@hotmail.com
+691,tariq.javed@gmail.com,tariq.javed@gmail.com,tariq.javed,gmail.com,1,valid,ok,tariq.javed@gmail.com,tariqjaved@gmail.com
+692,  iqra.gillani@gmail.com ,iqra.gillani@gmail.com,iqra.gillani,gmail.com,1,fixed,ok,iqra.gillani@gmail.com,iqragillani@gmail.com
+693,  areeba.hashmi@outlook.com ,areeba.hashmi@outlook.com,areeba.hashmi,outlook.com,1,fixed,ok,areeba.hashmi@outlook.com,areeba.hashmi@outlook.com
+694,  omar.tariq@googlemail.com ,omar.tariq@googlemail.com,omar.tariq,googlemail.com,1,fixed,ok,omar.tariq@googlemail.com,omartariq@gmail.com
+695,  omar.bhatti@gmail.com ,omar.bhatti@gmail.com,omar.bhatti,gmail.com,1,fixed,ok,omar.bhatti@gmail.com,omarbhatti@gmail.com
+696,sajid.malik290+home@gmail.com,sajid.malik290+home@gmail.com,sajid.malik290+home,gmail.com,1,valid,ok,sajid.malik290+home@gmail.com,sajidmalik290@gmail.com
+697,  amna.tariq@gmail.com ,amna.tariq@gmail.com,amna.tariq,gmail.com,1,fixed,ok,amna.tariq@gmail.com,amnatariq@gmail.com
+698,nadia.ansari@gmail.com,nadia.ansari@gmail.com,nadia.ansari,gmail.com,1,valid,ok,nadia.ansari@gmail.com,nadiaansari@gmail.com
+699,eman.mehmood@gmail.com,eman.mehmood@gmail.com,eman.mehmood,gmail.com,1,valid,ok,eman.mehmood@gmail.com,emanmehmood@gmail.com
+700,AREEBA.IQBAL@HOTMAIL.COM,areeba.iqbal@hotmail.com,areeba.iqbal,hotmail.com,1,fixed,ok,areeba.iqbal@hotmail.com,areeba.iqbal@hotmail.com
+701,mahnoor.butt+shop@gmail.com,mahnoor.butt+shop@gmail.com,mahnoor.butt+shop,gmail.com,1,valid,ok,mahnoor.butt+shop@gmail.com,mahnoorbutt@gmail.com
+702,khadija.hussain@gmail.com,khadija.hussain@gmail.com,khadija.hussain,gmail.com,1,valid,ok,khadija.hussain@gmail.com,khadijahussain@gmail.com
+703,zoya.javed@hotmail.com,zoya.javed@hotmail.com,zoya.javed,hotmail.com,1,valid,ok,zoya.javed@hotmail.com,zoya.javed@hotmail.com
+704,rabia.nawaz@outlook.com,rabia.nawaz@outlook.com,rabia.nawaz,outlook.com,1,valid,ok,rabia.nawaz@outlook.com,rabia.nawaz@outlook.com
+705,khadija.ali@gmail.com,khadija.ali@gmail.com,khadija.ali,gmail.com,1,valid,ok,khadija.ali@gmail.com,khadijaali@gmail.com
+706,  ayesha.raza@yahoo.com ,ayesha.raza@yahoo.com,ayesha.raza,yahoo.com,1,fixed,ok,ayesha.raza@yahoo.com,ayesha.raza@yahoo.com
+707,farah.bhatti771@gmail.com,farah.bhatti771@gmail.com,farah.bhatti771,gmail.com,1,valid,ok,farah.bhatti771@gmail.com,farahbhatti771@gmail.com
+708,  laiba.warraich@hotmail.com ,laiba.warraich@hotmail.com,laiba.warraich,hotmail.com,1,fixed,ok,laiba.warraich@hotmail.com,laiba.warraich@hotmail.com
+709,hamza.bhatti@yahoo.com,hamza.bhatti@yahoo.com,hamza.bhatti,yahoo.com,1,valid,ok,hamza.bhatti@yahoo.com,hamza.bhatti@yahoo.com
+710,hassan.gillani@hotmail.com,hassan.gillani@hotmail.com,hassan.gillani,hotmail.com,1,valid,ok,hassan.gillani@hotmail.com,hassan.gillani@hotmail.com
+711,hassan.bhatti+orders@gmail.com,hassan.bhatti+orders@gmail.com,hassan.bhatti+orders,gmail.com,1,valid,ok,hassan.bhatti+orders@gmail.com,hassanbhatti@gmail.com
+712,amna.nawaz@hotmail.com,amna.nawaz@hotmail.com,amna.nawaz,hotmail.com,1,valid,ok,amna.nawaz@hotmail.com,amna.nawaz@hotmail.com
+713,arslan.warraichgmail.com,arslan.warraichgmail.com,,,0,invalid,missing_at_sign,,
+714,nasir.javed+home@gmail.com,nasir.javed+home@gmail.com,nasir.javed+home,gmail.com,1,valid,ok,nasir.javed+home@gmail.com,nasirjaved@gmail.com
+715,yusuf.aziz140@gmail.com,yusuf.aziz140@gmail.com,yusuf.aziz140,gmail.com,1,valid,ok,yusuf.aziz140@gmail.com,yusufaziz140@gmail.com
+716,  zoya.sharif@yahoo.com ,zoya.sharif@yahoo.com,zoya.sharif,yahoo.com,1,fixed,ok,zoya.sharif@yahoo.com,zoya.sharif@yahoo.com
+717,bilal.warraich @ hotmail.com,bilal.warraich@hotmail.com,bilal.warraich,hotmail.com,1,fixed,ok,bilal.warraich@hotmail.com,bilal.warraich@hotmail.com
+718,amna.mehmood@googlemail.com,amna.mehmood@googlemail.com,amna.mehmood,googlemail.com,1,valid,ok,amna.mehmood@googlemail.com,amnamehmood@gmail.com
+719,omar.malik@yahoo.com,omar.malik@yahoo.com,omar.malik,yahoo.com,1,valid,ok,omar.malik@yahoo.com,omar.malik@yahoo.com
+720,DANISH.FAROOQUI@HOTMAIL.COM,danish.farooqui@hotmail.com,danish.farooqui,hotmail.com,1,fixed,ok,danish.farooqui@hotmail.com,danish.farooqui@hotmail.com
+721,AMINA.KHALIL@GMAIL.COM,amina.khalil@gmail.com,amina.khalil,gmail.com,1,fixed,ok,amina.khalil@gmail.com,aminakhalil@gmail.com
+722,  bilal.chaudhry@hotmail.com ,bilal.chaudhry@hotmail.com,bilal.chaudhry,hotmail.com,1,fixed,ok,bilal.chaudhry@hotmail.com,bilal.chaudhry@hotmail.com
+723,zoya.cheema@googlemail.com,zoya.cheema@googlemail.com,zoya.cheema,googlemail.com,1,valid,ok,zoya.cheema@googlemail.com,zoyacheema@gmail.com
+724,naveed.akhtar@hotmail.com,naveed.akhtar@hotmail.com,naveed.akhtar,hotmail.com,1,valid,ok,naveed.akhtar@hotmail.com,naveed.akhtar@hotmail.com
+725,,,,,0,missing,missing,,
+726,KHALID.SHARIF@OUTLOOK.COM,khalid.sharif@outlook.com,khalid.sharif,outlook.com,1,fixed,ok,khalid.sharif@outlook.com,khalid.sharif@outlook.com
+727,SAAD.ALI@YAHOO.COM,saad.ali@yahoo.com,saad.ali,yahoo.com,1,fixed,ok,saad.ali@yahoo.com,saad.ali@yahoo.com
+728,,,,,0,missing,missing,,
+729,khadija.awan@outlook.com,khadija.awan@outlook.com,khadija.awan,outlook.com,1,valid,ok,khadija.awan@outlook.com,khadija.awan@outlook.com
+730,nadia.sheikh@gmail.com,nadia.sheikh@gmail.com,nadia.sheikh,gmail.com,1,valid,ok,nadia.sheikh@gmail.com,nadiasheikh@gmail.com
+731,,,,,0,missing,missing,,
+732,FARAH.AWAN@OUTLOOK.COM,farah.awan@outlook.com,farah.awan,outlook.com,1,fixed,ok,farah.awan@outlook.com,farah.awan@outlook.com
+733,usman.mehmood@yahoo.com,usman.mehmood@yahoo.com,usman.mehmood,yahoo.com,1,valid,ok,usman.mehmood@yahoo.com,usman.mehmood@yahoo.com
+734,danish.gillani@@gmail.com,danish.gillani@@gmail.com,danish.gillani,@gmail.com,2,invalid,multiple_at_signs,,
+735,yusuf.rafiq@gmail.com,yusuf.rafiq@gmail.com,yusuf.rafiq,gmail.com,1,valid,ok,yusuf.rafiq@gmail.com,yusufrafiq@gmail.com
+736,amna.khalil@outlook.com,amna.khalil@outlook.com,amna.khalil,outlook.com,1,valid,ok,amna.khalil@outlook.com,amna.khalil@outlook.com
+737,anum.butt@@gmail.com,anum.butt@@gmail.com,anum.butt,@gmail.com,2,invalid,multiple_at_signs,,
+738,zainab.warraich@hotmail.com,zainab.warraich@hotmail.com,zainab.warraich,hotmail.com,1,valid,ok,zainab.warraich@hotmail.com,zainab.warraich@hotmail.com
+739,.mahnoor.butt@gmail.com,.mahnoor.butt@gmail.com,.mahnoor.butt,gmail.com,1,invalid,local_dot_edge,,
+740,  sajid.sheikh@yahoo.com ,sajid.sheikh@yahoo.com,sajid.sheikh,yahoo.com,1,fixed,ok,sajid.sheikh@yahoo.com,sajid.sheikh@yahoo.com
+741,naveed.sheikh@gmail.com,naveed.sheikh@gmail.com,naveed.sheikh,gmail.com,1,valid,ok,naveed.sheikh@gmail.com,naveedsheikh@gmail.com
+742,ali.hussain@googlemail.com,ali.hussain@googlemail.com,ali.hussain,googlemail.com,1,valid,ok,ali.hussain@googlemail.com,alihussain@gmail.com
+743,,,,,0,missing,missing,,
+744,talha.raza@googlemail.com,talha.raza@googlemail.com,talha.raza,googlemail.com,1,valid,ok,talha.raza@googlemail.com,talharaza@gmail.com
+745,kamran.aziz+home@gmail.com,kamran.aziz+home@gmail.com,kamran.aziz+home,gmail.com,1,valid,ok,kamran.aziz+home@gmail.com,kamranaziz@gmail.com
+746,maryam.anwar+orders@yahoo.com,maryam.anwar+orders@yahoo.com,maryam.anwar+orders,yahoo.com,1,valid,ok,maryam.anwar+orders@yahoo.com,maryam.anwar@yahoo.com
+747,danish.farooqui@gmail..com,danish.farooqui@gmail..com,danish.farooqui,gmail..com,1,invalid,double_dot,,
+748,khadija.warraich@yahoo.com,khadija.warraich@yahoo.com,khadija.warraich,yahoo.com,1,valid,ok,khadija.warraich@yahoo.com,khadija.warraich@yahoo.com
+749,usmanhussain@outlook.com,usmanhussain@outlook.com,usmanhussain,outlook.com,1,valid,ok,usmanhussain@outlook.com,usmanhussain@outlook.com
+750,ANUM.ASLAM@YAHOO.COM,anum.aslam@yahoo.com,anum.aslam,yahoo.com,1,fixed,ok,anum.aslam@yahoo.com,anum.aslam@yahoo.com
+751,kiran.raza403@gmail.com,kiran.raza403@gmail.com,kiran.raza403,gmail.com,1,valid,ok,kiran.raza403@gmail.com,kiranraza403@gmail.com
+752,  hira.hussain@yahoo.com ,hira.hussain@yahoo.com,hira.hussain,yahoo.com,1,fixed,ok,hira.hussain@yahoo.com,hira.hussain@yahoo.com
+753,rizwan.rafiq@gmail.com,rizwan.rafiq@gmail.com,rizwan.rafiq,gmail.com,1,valid,ok,rizwan.rafiq@gmail.com,rizwanrafiq@gmail.com
+754,ali.anwar@yahoo.com,ali.anwar@yahoo.com,ali.anwar,yahoo.com,1,valid,ok,ali.anwar@yahoo.com,ali.anwar@yahoo.com
+755,,,,,0,missing,missing,,
+756,ali.farooqui@gmail.com,ali.farooqui@gmail.com,ali.farooqui,gmail.com,1,valid,ok,ali.farooqui@gmail.com,alifarooqui@gmail.com
+757,,,,,0,missing,missing,,
+758,asif.farooqui@googlemail.com,asif.farooqui@googlemail.com,asif.farooqui,googlemail.com,1,valid,ok,asif.farooqui@googlemail.com,asiffarooqui@gmail.com
+759,nasir.aziz@gmail.com,nasir.aziz@gmail.com,nasir.aziz,gmail.com,1,valid,ok,nasir.aziz@gmail.com,nasiraziz@gmail.com
+760,asif.hussain@yahoo.com,asif.hussain@yahoo.com,asif.hussain,yahoo.com,1,valid,ok,asif.hussain@yahoo.com,asif.hussain@yahoo.com
+761,adnan.saleem@gmail.com,adnan.saleem@gmail.com,adnan.saleem,gmail.com,1,valid,ok,adnan.saleem@gmail.com,adnansaleem@gmail.com
+762,iqragillani@gmail.com,iqragillani@gmail.com,iqragillani,gmail.com,1,valid,ok,iqragillani@gmail.com,iqragillani@gmail.com
+763,eman.tariq@hotmail.com,eman.tariq@hotmail.com,eman.tariq,hotmail.com,1,valid,ok,eman.tariq@hotmail.com,eman.tariq@hotmail.com
+764,farah.bhatti771+orders@gmail.com,farah.bhatti771+orders@gmail.com,farah.bhatti771+orders,gmail.com,1,valid,ok,farah.bhatti771+orders@gmail.com,farahbhatti771@gmail.com
+765,faisal.hashmi@hotmail.com,faisal.hashmi@hotmail.com,faisal.hashmi,hotmail.com,1,valid,ok,faisal.hashmi@hotmail.com,faisal.hashmi@hotmail.com
+766,hassan.shah@yahoo.com,hassan.shah@yahoo.com,hassan.shah,yahoo.com,1,valid,ok,hassan.shah@yahoo.com,hassan.shah@yahoo.com
+767,rizwan.gillani@googlemail.com,rizwan.gillani@googlemail.com,rizwan.gillani,googlemail.com,1,valid,ok,rizwan.gillani@googlemail.com,rizwangillani@gmail.com
+768,shazia.tariq+orders@gmail.com,shazia.tariq+orders@gmail.com,shazia.tariq+orders,gmail.com,1,valid,ok,shazia.tariq+orders@gmail.com,shaziatariq@gmail.com
+769,aligillani@outlook.com,aligillani@outlook.com,aligillani,outlook.com,1,valid,ok,aligillani@outlook.com,aligillani@outlook.com
+770,fatima.nawaz@googlemail.com,fatima.nawaz@googlemail.com,fatima.nawaz,googlemail.com,1,valid,ok,fatima.nawaz@googlemail.com,fatimanawaz@gmail.com
+771,zoya.khalil@outlook.com,zoya.khalil@outlook.com,zoya.khalil,outlook.com,1,valid,ok,zoya.khalil@outlook.com,zoya.khalil@outlook.com
+772,ZAIN.ANSARI@GMAIL.COM,zain.ansari@gmail.com,zain.ansari,gmail.com,1,fixed,ok,zain.ansari@gmail.com,zainansari@gmail.com
+773,usman.sharif @ gmail.com,usman.sharif@gmail.com,usman.sharif,gmail.com,1,fixed,ok,usman.sharif@gmail.com,usmansharif@gmail.com
+774,EMAN.TARIQ@HOTMAIL.COM,eman.tariq@hotmail.com,eman.tariq,hotmail.com,1,fixed,ok,eman.tariq@hotmail.com,eman.tariq@hotmail.com
+775,faisal.ali@hotmail.com,faisal.ali@hotmail.com,faisal.ali,hotmail.com,1,valid,ok,faisal.ali@hotmail.com,faisal.ali@hotmail.com
+776,eman.rahman @ yahoo.com,eman.rahman@yahoo.com,eman.rahman,yahoo.com,1,fixed,ok,eman.rahman@yahoo.com,eman.rahman@yahoo.com
+777,,,,,0,missing,missing,,
+778,sana.malik@outlook.com,sana.malik@outlook.com,sana.malik,outlook.com,1,valid,ok,sana.malik@outlook.com,sana.malik@outlook.com
+779,khalid.rahman@gmail.com,khalid.rahman@gmail.com,khalid.rahman,gmail.com,1,valid,ok,khalid.rahman@gmail.com,khalidrahman@gmail.com
+780,,,,,0,missing,missing,,
+781,ali.rafiq@gmail.com,ali.rafiq@gmail.com,ali.rafiq,gmail.com,1,valid,ok,ali.rafiq@gmail.com,alirafiq@gmail.com
+782,,,,,0,missing,missing,,
+783,mahnoor.iqbal@googlemail.com,mahnoor.iqbal@googlemail.com,mahnoor.iqbal,googlemail.com,1,valid,ok,mahnoor.iqbal@googlemail.com,mahnooriqbal@gmail.com
+784,nadia.sharif@yahoo.com,nadia.sharif@yahoo.com,nadia.sharif,yahoo.com,1,valid,ok,nadia.sharif@yahoo.com,nadia.sharif@yahoo.com
+785,nadia.awan@outlook.com,nadia.awan@outlook.com,nadia.awan,outlook.com,1,valid,ok,nadia.awan@outlook.com,nadia.awan@outlook.com
+786,OMAR.JAVED@GMAIL.COM,omar.javed@gmail.com,omar.javed,gmail.com,1,fixed,ok,omar.javed@gmail.com,omarjaved@gmail.com
+787,hira.butt@gmail,hira.butt@gmail,hira.butt,gmail,1,invalid,no_tld,,
+788,asif.akhtar+orders@yahoo.com,asif.akhtar+orders@yahoo.com,asif.akhtar+orders,yahoo.com,1,valid,ok,asif.akhtar+orders@yahoo.com,asif.akhtar@yahoo.com
+789,  tariq.anwar@gmail.com ,tariq.anwar@gmail.com,tariq.anwar,gmail.com,1,fixed,ok,tariq.anwar@gmail.com,tariqanwar@gmail.com
+790,mahnoor.rahman@gmail.com,mahnoor.rahman@gmail.com,mahnoor.rahman,gmail.com,1,valid,ok,mahnoor.rahman@gmail.com,mahnoorrahman@gmail.com
+791,nasir.gillani@hotmail.com,nasir.gillani@hotmail.com,nasir.gillani,hotmail.com,1,valid,ok,nasir.gillani@hotmail.com,nasir.gillani@hotmail.com
+792,hafsa.aslam846@gmail..com,hafsa.aslam846@gmail..com,hafsa.aslam846,gmail..com,1,invalid,double_dot,,
+793,HIRA.BUTT@OUTLOOK.COM,hira.butt@outlook.com,hira.butt,outlook.com,1,fixed,ok,hira.butt@outlook.com,hira.butt@outlook.com
+794,  muhammad.farooqui@hotmail.com ,muhammad.farooqui@hotmail.com,muhammad.farooqui,hotmail.com,1,fixed,ok,muhammad.farooqui@hotmail.com,muhammad.farooqui@hotmail.com
+795,yusuf.khalil@gmail.com,yusuf.khalil@gmail.com,yusuf.khalil,gmail.com,1,valid,ok,yusuf.khalil@gmail.com,yusufkhalil@gmail.com
+796,areeba.akhtar@yahoo.com,areeba.akhtar@yahoo.com,areeba.akhtar,yahoo.com,1,valid,ok,areeba.akhtar@yahoo.com,areeba.akhtar@yahoo.com
+797,hassan.malik@outlook.com,hassan.malik@outlook.com,hassan.malik,outlook.com,1,valid,ok,hassan.malik@outlook.com,hassan.malik@outlook.com
+798,SAAD.KHALIL@GMAIL.COM,saad.khalil@gmail.com,saad.khalil,gmail.com,1,fixed,ok,saad.khalil@gmail.com,saadkhalil@gmail.com
+799,sajid.mehmood@yahoo.com,sajid.mehmood@yahoo.com,sajid.mehmood,yahoo.com,1,valid,ok,sajid.mehmood@yahoo.com,sajid.mehmood@yahoo.com
+800,LAIBA.AKHTAR@OUTLOOK.COM,laiba.akhtar@outlook.com,laiba.akhtar,outlook.com,1,fixed,ok,laiba.akhtar@outlook.com,laiba.akhtar@outlook.com
+801,  yusuf.qureshi887+shop@gmail.com ,yusuf.qureshi887+shop@gmail.com,yusuf.qureshi887+shop,gmail.com,1,fixed,ok,yusuf.qureshi887+shop@gmail.com,yusufqureshi887@gmail.com
+802,anum.rafiq@gmail.com,anum.rafiq@gmail.com,anum.rafiq,gmail.com,1,valid,ok,anum.rafiq@gmail.com,anumrafiq@gmail.com
+803,,,,,0,missing,missing,,
+804,TARIQ.JAVED817@GOOGLEMAIL.COM,tariq.javed817@googlemail.com,tariq.javed817,googlemail.com,1,fixed,ok,tariq.javed817@googlemail.com,tariqjaved817@gmail.com
+805,shazia.cheema@hotmail.com,shazia.cheema@hotmail.com,shazia.cheema,hotmail.com,1,valid,ok,shazia.cheema@hotmail.com,shazia.cheema@hotmail.com
+806,SAAD.ASLAM@GMAIL.COM,saad.aslam@gmail.com,saad.aslam,gmail.com,1,fixed,ok,saad.aslam@gmail.com,saadaslam@gmail.com
+807,hira.aslam@hotmail.com,hira.aslam@hotmail.com,hira.aslam,hotmail.com,1,valid,ok,hira.aslam@hotmail.com,hira.aslam@hotmail.com
+808,AYESHA.KHALIL@GMAIL.COM,ayesha.khalil@gmail.com,ayesha.khalil,gmail.com,1,fixed,ok,ayesha.khalil@gmail.com,ayeshakhalil@gmail.com
+809,,,,,0,missing,missing,,
+810,areebamalik@yahoo.com,areebamalik@yahoo.com,areebamalik,yahoo.com,1,valid,ok,areebamalik@yahoo.com,areebamalik@yahoo.com
+811,  shazia.ali@outlook.com ,shazia.ali@outlook.com,shazia.ali,outlook.com,1,fixed,ok,shazia.ali@outlook.com,shazia.ali@outlook.com
+812,khalid.bhatti@yahoo.com,khalid.bhatti@yahoo.com,khalid.bhatti,yahoo.com,1,valid,ok,khalid.bhatti@yahoo.com,khalid.bhatti@yahoo.com
+813,NASIR.WARRAICH@HOTMAIL.COM,nasir.warraich@hotmail.com,nasir.warraich,hotmail.com,1,fixed,ok,nasir.warraich@hotmail.com,nasir.warraich@hotmail.com
+814,.rabia.aslam@gmail.com,.rabia.aslam@gmail.com,.rabia.aslam,gmail.com,1,invalid,local_dot_edge,,
+815,zain.hussain@gmail.com,zain.hussain@gmail.com,zain.hussain,gmail.com,1,valid,ok,zain.hussain@gmail.com,zainhussain@gmail.com

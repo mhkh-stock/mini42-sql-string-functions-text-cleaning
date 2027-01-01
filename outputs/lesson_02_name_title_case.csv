@@ -1,0 +1,816 @@
+customer_id,name_raw,name_clean,name_changed
+1,Faisal Javed,Faisal Javed,0
+2,  Iqra   Ansari ,Iqra Ansari,1
+3,"Qureshi, Bilal",Bilal Qureshi,1
+4,FATIMA CHEEMA,Fatima Cheema,1
+5,hira javed,Hira Javed,1
+6,naveed farooqui,Naveed Farooqui,1
+7,Arslan Shah,Arslan Shah,0
+8,SADIA CHAUDHRY,Sadia Chaudhry,1
+9,,,0
+10,Ali Ahmed,Ali Ahmed,0
+11,Sadia Ali,Sadia Ali,0
+12,ayesha tariq,Ayesha Tariq,1
+13,Areeba Ahmed,Areeba Ahmed,0
+14,"Farooqui, Tariq",Tariq Farooqui,1
+15,Waqas Warraich,Waqas Warraich,0
+16,KHADIJA GILLANI,Khadija Gillani,1
+17,Miss Sana Iqbal,Sana Iqbal,1
+18,Noor Anwar,Noor Anwar,0
+19,  Danish   Farooqui ,Danish Farooqui,1
+20,zain khalil,Zain Khalil,1
+21,Hafsa Siddiqi,Hafsa Siddiqi,0
+22,  Imran   Rahman ,Imran Rahman,1
+23,Kiran Gillani,Kiran Gillani,0
+24,IMRAN SHARIF,Imran Sharif,1
+25,FARAH JAVED,Farah Javed,1
+26,Usman Khan,Usman Khan,0
+27,Anum Bhatti,Anum Bhatti,0
+28,Shahid Akhtar,Shahid Akhtar,0
+29,MAHNOOR AHMED,Mahnoor Ahmed,1
+30,  Zain   Malik ,Zain Malik,1
+31,ali hussein,Ali Hussein,1
+32,Rabia Raza,Rabia Raza,0
+33,noor warraich,Noor Warraich,1
+34,eman cheema,Eman Cheema,1
+35,imran hashmi,Imran Hashmi,1
+36,Sajid Mahmood,Sajid Mahmood,0
+37,talha malik,Talha Malik,1
+38,Zoya Javed,Zoya Javed,0
+39,Tariq Anwar,Tariq Anwar,0
+40,Ali Aziz,Ali Aziz,0
+41,FATIMA JAVED,Fatima Javed,1
+42,Khalid Warraich,Khalid Warraich,0
+43,AMINA HASHMI,Amina Hashmi,1
+44,Dr. Faisal Akhtar,Faisal Akhtar,1
+45,areeba ahmed,Areeba Ahmed,1
+46,Amna Butt,Amna Butt,0
+47,Omar Ansari,Omar Ansari,0
+48,Shazia Warraich,Shazia Warraich,0
+49,talha bhatti,Talha Bhatti,1
+50,yusuf qureshi,Yusuf Qureshi,1
+51,  Tariq   Warraich ,Tariq Warraich,1
+52,Hafsa Aslam,Hafsa Aslam,0
+53,Ayesha Raza,Ayesha Raza,0
+54,Laiba Akhtar,Laiba Akhtar,0
+55,Areeba Hussain,Areeba Hussain,0
+56,Danish Chaudhry,Danish Chaudhry,0
+57,HASSAN JAVED,Hassan Javed,1
+58,  Yusuf   Qureshi ,Yusuf Qureshi,1
+59,Ali Butt,Ali Butt,0
+60,Mehwish Mehmood,Mehwish Mehmood,0
+61,FARAH AHMED,Farah Ahmed,1
+62,Usman Ali,Usman Ali,0
+63,Muhammad Farooqui,Muhammad Farooqui,0
+64,IBRAHIM GILLANI,Ibrahim Gillani,1
+65,  Eman   Rafiq ,Eman Rafiq,1
+66,arslan ahmed,Arslan Ahmed,1
+67,Asif Husain,Asif Husain,0
+68,Zain Ali,Zain Ali,0
+69,Arslan  Warraich,Arslan Warraich,1
+70,Muhammad Khalil,Muhammad Khalil,0
+71,rabia aslam,Rabia Aslam,1
+72,Farah Hashmi,Farah Hashmi,0
+73,Hafsa Farooqui,Hafsa Farooqui,0
+74,Sadia  Bhatti,Sadia Bhatti,1
+75,Areeba Mehmood,Areeba Mehmood,0
+76,Muhammad Nawaz,Muhammad Nawaz,0
+77,Hamza Nawaz,Hamza Nawaz,0
+78,waqas siddiqi,Waqas Siddiqi,1
+79,Noor Shah,Noor Shah,0
+80,OMAR RAHMAN,Omar Rahman,1
+81,Eman Saleem,Eman Saleem,0
+82,Rizwan Ansari,Rizwan Ansari,0
+83,Yousuf Siddiqi,Yousuf Siddiqi,0
+84,  Khalid   Ali ,Khalid Ali,1
+85,Rabia  Gillani,Rabia Gillani,1
+86,Sadia Rafiq,Sadia Rafiq,0
+87,AREEBA JAVED,Areeba Javed,1
+88,FAISAL ALI,Faisal Ali,1
+89,Imran Aziz,Imran Aziz,0
+90,  Danish   Gillani ,Danish Gillani,1
+91,Naveed Qureshi,Naveed Qureshi,0
+92,MAHNOOR ANWAR,Mahnoor Anwar,1
+93,SADIA TARIQ,Sadia Tariq,1
+94,Khadija Chaudhry,Khadija Chaudhry,0
+95,Ayesha Hashmi,Ayesha Hashmi,0
+96,HAFSA ANSARI,Hafsa Ansari,1
+97,Anum Khalil,Anum Khalil,0
+98,Shazia Shah,Shazia Shah,0
+99,  Ahmed   Rahman ,Ahmed Rahman,1
+100,Mahnoor Saleem,Mahnoor Saleem,0
+101,Mrs. Zain Malik,Zain Malik,1
+102,Talha Nawaz,Talha Nawaz,0
+103,AMNA GILLANI,Amna Gillani,1
+104,Sana Aziz,Sana Aziz,0
+105,Areeba Mahmood,Areeba Mahmood,0
+106,SHAHID RAFIQ,Shahid Rafiq,1
+107,Ayesha Ali,Ayesha Ali,0
+108,abdullah mehmood,Abdullah Mehmood,1
+109,talha ansari,Talha Ansari,1
+110,,,0
+111,Ayesha Ansari,Ayesha Ansari,0
+112,Miss Laiba Ahmad,Laiba Ahmad,1
+113,Farah Javed,Farah Javed,0
+114,Eman Siddiqui,Eman Siddiqui,0
+115,Asif Iqbal,Asif Iqbal,0
+116,zainab rahman,Zainab Rahman,1
+117,MAHNOOR HASHMI,Mahnoor Hashmi,1
+118,omar warraich,Omar Warraich,1
+119,Mrs. Fatimah Javed,Fatimah Javed,1
+120,Kiran Siddiqui,Kiran Siddiqui,0
+121,Faisal Qureshi,Faisal Qureshi,0
+122,  Ahmad   Javed ,Ahmad Javed,1
+123,mehwish ahmad,Mehwish Ahmad,1
+124,FARAH KHALIL,Farah Khalil,1
+125,Ibrahim Qureshi,Ibrahim Qureshi,0
+126,haris sheikh,Haris Sheikh,1
+127,Hamza Saleem,Hamza Saleem,0
+128,Zainab Warraich,Zainab Warraich,0
+129,MAHNOOR SALEEM,Mahnoor Saleem,1
+130,Shazia Shah,Shazia Shah,0
+131,Sajid Sharif,Sajid Sharif,0
+132,Ayesha Bhatti,Ayesha Bhatti,0
+133,Laiba Qureshi,Laiba Qureshi,0
+134,rabia cheema,Rabia Cheema,1
+135,  Omar   Chaudhry ,Omar Chaudhry,1
+136,  Fatima   Ahmed ,Fatima Ahmed,1
+137,  Iqra   Hussain ,Iqra Hussain,1
+138,arslan mehmood,Arslan Mehmood,1
+139,Hamza Hashmi,Hamza Hashmi,0
+140,Sajid Warraich,Sajid Warraich,0
+141,Tariq Gillani,Tariq Gillani,0
+142,Ibrahim Hussain,Ibrahim Hussain,0
+143,Rizwan Gillani,Rizwan Gillani,0
+144,Waqas Hussain,Waqas Hussain,0
+145,Eman Sheikh,Eman Sheikh,0
+146,Ayesha Rafiq,Ayesha Rafiq,0
+147,ABDULLAH IQBAL,Abdullah Iqbal,1
+148,Tariq Warraich,Tariq Warraich,0
+149,Yusuf Javed,Yusuf Javed,0
+150,FATIMA ALI,Fatima Ali,1
+151,Hafsa Aslam,Hafsa Aslam,0
+152,shahid hashmi,Shahid Hashmi,1
+153,Yusuf Siddiqui,Yusuf Siddiqui,0
+154,MAHNOOR SHEIKH,Mahnoor Sheikh,1
+155,Bilal Bhatti,Bilal Bhatti,0
+156,Kiran Chaudhry,Kiran Chaudhry,0
+157,  Hafsa   Javed ,Hafsa Javed,1
+158,zain raza,Zain Raza,1
+159,  Fatimah   Nawaz ,Fatimah Nawaz,1
+160,AMINA SIDDIQUI,Amina Siddiqui,1
+161,muhammad tariq,Muhammad Tariq,1
+162,  Iqra   Ahmed ,Iqra Ahmed,1
+163,  Nasir   Gillani ,Nasir Gillani,1
+164,KAMRAN AZIZ,Kamran Aziz,1
+165,Rabia Aslam,Rabia Aslam,0
+166,Arslan Ansari,Arslan Ansari,0
+167,Mahnoor Shah,Mahnoor Shah,0
+168,KHADIJA MALIK,Khadija Malik,1
+169,SAJID SIDDIQUI,Sajid Siddiqui,1
+170,talha aziz,Talha Aziz,1
+171,KHADIJA MALIK,Khadija Malik,1
+172,Anum Warraich,Anum Warraich,0
+173,Shahid Rafiq,Shahid Rafiq,0
+174,Eman Malik,Eman Malik,0
+175,NASIR AKHTAR,Nasir Akhtar,1
+176,  Anum   Shah ,Anum Shah,1
+177,ahmad bhatti,Ahmad Bhatti,1
+178,AMNA JAVED,Amna Javed,1
+179,NADIA SHARIF,Nadia Sharif,1
+180,ASIF MEHMOOD,Asif Mehmood,1
+181,Khalid Raza,Khalid Raza,0
+182,"Rafiq, Aisha",Aisha Rafiq,1
+183,Abdullah Sharif,Abdullah Sharif,0
+184,Usman Awan,Usman Awan,0
+185,Omar Ahmed,Omar Ahmed,0
+186,mehwish ahmed,Mehwish Ahmed,1
+187,Mahnoor Sheikh,Mahnoor Sheikh,0
+188,Faisal Awan,Faisal Awan,0
+189,Abdullah Nawaz,Abdullah Nawaz,0
+190,Areeba Mahmood,Areeba Mahmood,0
+191,Laiba Akhtar,Laiba Akhtar,0
+192,Mehwish  Farooqui,Mehwish Farooqui,1
+193,OMAR SHEIKH,Omar Sheikh,1
+194,HAFSA MALIK,Hafsa Malik,1
+195,haris hussain,Haris Hussain,1
+196,usman aslam,Usman Aslam,1
+197,Saad Shah,Saad Shah,0
+198,Sadia Chaudhry,Sadia Chaudhry,0
+199,Muhammad Butt,Muhammad Butt,0
+200,Mrs. Muhammad Sharif,Muhammad Sharif,1
+201,HAFSA SIDDIQUI,Hafsa Siddiqui,1
+202,HIRA ANSARI,Hira Ansari,1
+203,Rabia Cheema,Rabia Cheema,0
+204,Amina Siddiqui,Amina Siddiqui,0
+205,HAFSA NAWAZ,Hafsa Nawaz,1
+206,YUSUF MEHMOOD,Yusuf Mehmood,1
+207,Arslan Ahmed,Arslan Ahmed,0
+208,WAQAS SALEEM,Waqas Saleem,1
+209,"Javed, Talha",Talha Javed,1
+210,  Hafsa   Rahman ,Hafsa Rahman,1
+211,Hira Hussain,Hira Hussain,0
+212,Mr. Hafsa Tariq,Hafsa Tariq,1
+213,Eman Warraich,Eman Warraich,0
+214,arslan quraishi,Arslan Quraishi,1
+215,Asif Butt,Asif Butt,0
+216,Asif Qureshi,Asif Qureshi,0
+217,Amina  Mehmood,Amina Mehmood,1
+218,Dr. Kiran Sharif,Kiran Sharif,1
+219,RABIA CHEEMA,Rabia Cheema,1
+220,RABIA ALI,Rabia Ali,1
+221,  Naveed   Tariq ,Naveed Tariq,1
+222,Khadija Tariq,Khadija Tariq,0
+223,USMAN MALIK,Usman Malik,1
+224,asif bhatti,Asif Bhatti,1
+225,Sadia Nawaz,Sadia Nawaz,0
+226,Dr. Bilal Sheikh,Bilal Sheikh,1
+227,Sadia Ali,Sadia Ali,0
+228,Sajid Hashmi,Sajid Hashmi,0
+229,Omar Tariq,Omar Tariq,0
+230,Ayesha Ahmed,Ayesha Ahmed,0
+231,"Khan, Bilal",Bilal Khan,1
+232,Tariq Malik,Tariq Malik,0
+233,  Tariq   Rehman ,Tariq Rehman,1
+234,Fatima Ansari,Fatima Ansari,0
+235,Sana Iqbal,Sana Iqbal,0
+236,Sana Mehmood,Sana Mehmood,0
+237,HAFSA FAROOQUI,Hafsa Farooqui,1
+238,Bilal Farooqui,Bilal Farooqui,0
+239,Farah Gillani,Farah Gillani,0
+240,Waqas Siddiqi,Waqas Siddiqi,0
+241,Naveed Malik,Naveed Malik,0
+242,"Raza, Ahmed",Ahmed Raza,1
+243,TALHA RAZA,Talha Raza,1
+244,Hira Ali,Hira Ali,0
+245,NAVEED KHAN,Naveed Khan,1
+246,Yusuf Ahmed,Yusuf Ahmed,0
+247,Zaynab Farooqui,Zaynab Farooqui,0
+248,Fatima Aziz,Fatima Aziz,0
+249,Khalid Bhatti,Khalid Bhatti,0
+250,HARIS BHATTI,Haris Bhatti,1
+251,mehwish khalil,Mehwish Khalil,1
+252,Hira  Raza,Hira Raza,1
+253,Fatima Hussain,Fatima Hussain,0
+254,asif rafiq,Asif Rafiq,1
+255,HAFSA ANSARI,Hafsa Ansari,1
+256,Asif Bhatti,Asif Bhatti,0
+257,mahnoor farooqui,Mahnoor Farooqui,1
+258,LAIBA BHATTI,Laiba Bhatti,1
+259,Ahmed Siddiqui,Ahmed Siddiqui,0
+260,imran aslam,Imran Aslam,1
+261,imran hashmi,Imran Hashmi,1
+262,LAIBA GILLANI,Laiba Gillani,1
+263,Omar Gillani,Omar Gillani,0
+264,Areeba Akhtar,Areeba Akhtar,0
+265,  Adnan   Siddiqui ,Adnan Siddiqui,1
+266,TARIQ SHAH,Tariq Shah,1
+267,  Haris   Khalil ,Haris Khalil,1
+268,  Ahmed   Rahman ,Ahmed Rahman,1
+269,SANA BHATTI,Sana Bhatti,1
+270,Khadija Hashmi,Khadija Hashmi,0
+271,FAISAL ANSARI,Faisal Ansari,1
+272,Ibrahim  Ansari,Ibrahim Ansari,1
+273,hamza warraich,Hamza Warraich,1
+274,Amina Hashmi,Amina Hashmi,0
+275,Bilal Khalil,Bilal Khalil,0
+276,Muhammad Hussain,Muhammad Hussain,0
+277,YUSUF AWAN,Yusuf Awan,1
+278,Sajid Hashmi,Sajid Hashmi,0
+279,  Shazia   Chaudhry ,Shazia Chaudhry,1
+280,Hamza Farooqui,Hamza Farooqui,0
+281,khadija qureshi,Khadija Qureshi,1
+282,SHAZIA TARIQ,Shazia Tariq,1
+283,  Danish   Gillani ,Danish Gillani,1
+284,"Aziz, Nadia",Nadia Aziz,1
+285,Yusuf Warraich,Yusuf Warraich,0
+286,Yusuf Mehmood,Yusuf Mehmood,0
+287,Imran Sharif,Imran Sharif,0
+288,AREEBA ALI,Areeba Ali,1
+289,sajid malik,Sajid Malik,1
+290,Hafsa  Cheema,Hafsa Cheema,1
+291,TARIQ FAROOQUI,Tariq Farooqui,1
+292,Sana Bhatti,Sana Bhatti,0
+293,Yusuf  Anwar,Yusuf Anwar,1
+294,farah iqbal,Farah Iqbal,1
+295,MAHNOOR FAROOQUI,Mahnoor Farooqui,1
+296,saad saleem,Saad Saleem,1
+297,yusuf khalil,Yusuf Khalil,1
+298,Dr. Usman Ahmed,Usman Ahmed,1
+299,  Waqas   Siddiqui ,Waqas Siddiqui,1
+300,WAQAS ALI,Waqas Ali,1
+301,"Cheema, Rabia",Rabia Cheema,1
+302,Kamran Siddiqui,Kamran Siddiqui,0
+303,Mahnoor Sharif,Mahnoor Sharif,0
+304,HARIS ASLAM,Haris Aslam,1
+305,Bilal Awan,Bilal Awan,0
+306,Asif Ahmed,Asif Ahmed,0
+307,hafsa rahman,Hafsa Rahman,1
+308,Sajid Nawaz,Sajid Nawaz,0
+309,sajid farooqui,Sajid Farooqui,1
+310,Hassan Akhtar,Hassan Akhtar,0
+311,Ayesha  Shah,Ayesha Shah,1
+312,Arslan  Quraishi,Arslan Quraishi,1
+313,Amna Iqbal,Amna Iqbal,0
+314,  Noor   Shah ,Noor Shah,1
+315,Areeba Qureshi,Areeba Qureshi,0
+316,Anum Nawaz,Anum Nawaz,0
+317,Ayesha Butt,Ayesha Butt,0
+318,FAISAL WARRAICH,Faisal Warraich,1
+319,SHAHID RAFIQ,Shahid Rafiq,1
+320,Miss Zain Chaudhry,Zain Chaudhry,1
+321,  Iqra   Tariq ,Iqra Tariq,1
+322,  Arslan   Ansari ,Arslan Ansari,1
+323,Kamran  Aslam,Kamran Aslam,1
+324,usman rafiq,Usman Rafiq,1
+325,Abdullah Sharif,Abdullah Sharif,0
+326,farah nawaz,Farah Nawaz,1
+327,Khalid Warraich,Khalid Warraich,0
+328,Adnan Gillani,Adnan Gillani,0
+329,sana aziz,Sana Aziz,1
+330,  Amina   Ahmed ,Amina Ahmed,1
+331,RABIA SHEIKH,Rabia Sheikh,1
+332,Shahid Hashmi,Shahid Hashmi,0
+333,zainab awan,Zainab Awan,1
+334,RABIA RAZA,Rabia Raza,1
+335,Saad Sharif,Saad Sharif,0
+336,  Hamza   Saleem ,Hamza Saleem,1
+337,Ali Nawaz,Ali Nawaz,0
+338,Yusuf Bhatti,Yusuf Bhatti,0
+339,Aisha Raza,Aisha Raza,0
+340,Tariq Ansari,Tariq Ansari,0
+341,Nadia Khan,Nadia Khan,0
+342,Rabia  Aziz,Rabia Aziz,1
+343,Ibrahim Khalil,Ibrahim Khalil,0
+344,Rizwan Tariq,Rizwan Tariq,0
+345,"Javed, Nasir",Nasir Javed,1
+346,Dr. Asif Ahmed,Asif Ahmed,1
+347,Laiba Chaudhry,Laiba Chaudhry,0
+348,SAJID MALIK,Sajid Malik,1
+349,Talha Warraich,Talha Warraich,0
+350,Mrs. Talha Khalil,Talha Khalil,1
+351,Khalid Tariq,Khalid Tariq,0
+352,areeba ahmad,Areeba Ahmad,1
+353,mahnoor cheema,Mahnoor Cheema,1
+354,muhammad tariq,Muhammad Tariq,1
+355,HAFSA NAWAZ,Hafsa Nawaz,1
+356,Farah Gillani,Farah Gillani,0
+357,Laiba Ahmed,Laiba Ahmed,0
+358,MAHNOOR RAFIQ,Mahnoor Rafiq,1
+359,Khalid Hussain,Khalid Hussain,0
+360,Hafsa Rehman,Hafsa Rehman,0
+361,sajid cheema,Sajid Cheema,1
+362,naveed sharif,Naveed Sharif,1
+363,AMINA SHARIF,Amina Sharif,1
+364,ALI HUSSEIN,Ali Hussein,1
+365,Ayesha Cheema,Ayesha Cheema,0
+366,Mr. Amina Raza,Amina Raza,1
+367,"Hussain, Iqra",Iqra Hussain,1
+368,Nadia Khan,Nadia Khan,0
+369,Khalid Javed,Khalid Javed,0
+370,Khalid Anwar,Khalid Anwar,0
+371,Amna Chaudhry,Amna Chaudhry,0
+372,  ali  ,Ali,1
+373,  Faisal   Warraich ,Faisal Warraich,1
+374,Talha Aslam,Talha Aslam,0
+375,  Nasir   Chaudhry ,Nasir Chaudhry,1
+376,Hassan Bhatti,Hassan Bhatti,0
+377,yusuf aziz,Yusuf Aziz,1
+378,Omar Nawaz,Omar Nawaz,0
+379,Hafsa Raza,Hafsa Raza,0
+380,Rizwan Hussain,Rizwan Hussain,0
+381,Muhammad Awan,Muhammad Awan,0
+382,  Ahmed   Javed ,Ahmed Javed,1
+383,Hassan Tariq,Hassan Tariq,0
+384,Zainab Rafiq,Zainab Rafiq,0
+385,HIRA ANWAR,Hira Anwar,1
+386,aisha awan,Aisha Awan,1
+387,Rabia Aslam,Rabia Aslam,0
+388,"Sharif, Abdullah",Abdullah Sharif,1
+389,DANISH CHAUDHRY,Danish Chaudhry,1
+390,  Mehwish   Qureshi ,Mehwish Qureshi,1
+391,Sana Rahman,Sana Rahman,0
+392,Zain Cheema,Zain Cheema,0
+393,Ayesha Rahman,Ayesha Rahman,0
+394,imran hashmi,Imran Hashmi,1
+395,Nasir Warraich,Nasir Warraich,0
+396,laiba akhtar,Laiba Akhtar,1
+397,khalid sheikh,Khalid Sheikh,1
+398,MAHNOOR AHMAD,Mahnoor Ahmad,1
+399,Amna Shah,Amna Shah,0
+400,Maryam Iqbal,Maryam Iqbal,0
+401,Danish Ali,Danish Ali,0
+402,ANUM KHALIL,Anum Khalil,1
+403,Amina Khalil,Amina Khalil,0
+404,Farah Cheema,Farah Cheema,0
+405,WAQAS SIDDIQUI,Waqas Siddiqui,1
+406,adnan cheema,Adnan Cheema,1
+407,bilal sharif,Bilal Sharif,1
+408,Abdullah Sharif,Abdullah Sharif,0
+409,Adnan Ahmad,Adnan Ahmad,0
+410,Danish Malik,Danish Malik,0
+411,KAMRAN ASLAM,Kamran Aslam,1
+412,Mrs. Farah Akhtar,Farah Akhtar,1
+413,Miss Farah Bhatti,Farah Bhatti,1
+414,KHADIJA AWAN,Khadija Awan,1
+415,AREEBA JAVED,Areeba Javed,1
+416,Arslan Qureshi,Arslan Qureshi,0
+417,ADNAN AHMED,Adnan Ahmed,1
+418,Hamza Ahmed,Hamza Ahmed,0
+419,  Yousaf   Javed ,Yousaf Javed,1
+420,Ali Warraich,Ali Warraich,0
+421,Anum Hussain,Anum Hussain,0
+422,KHADIJA RAFIQ,Khadija Rafiq,1
+423,Kamran Butt,Kamran Butt,0
+424,Kamran Ansari,Kamran Ansari,0
+425,Khadija Hussein,Khadija Hussein,0
+426,Rizwan Hussain,Rizwan Hussain,0
+427,Ayesha Gillani,Ayesha Gillani,0
+428,Noor Aslam,Noor Aslam,0
+429,Eman Tariq,Eman Tariq,0
+430,Asif Qureshi,Asif Qureshi,0
+431,Mrs. Areeba Butt,Areeba Butt,1
+432,DANISH AWAN,Danish Awan,1
+433,WAQAS RAZA,Waqas Raza,1
+434,  Farah   Khan ,Farah Khan,1
+435,Faisal Ahmed,Faisal Ahmed,0
+436,Yousaf Quraishi,Yousaf Quraishi,0
+437,Sadia Rafiq,Sadia Rafiq,0
+438,KIRAN SIDDIQUI,Kiran Siddiqui,1
+439,   ,,1
+440,danish farooqui,Danish Farooqui,1
+441,  Danish   Farooqui ,Danish Farooqui,1
+442,Naveed Khan,Naveed Khan,0
+443,Mahnoor Javed,Mahnoor Javed,0
+444,Areeba  Ahmad,Areeba Ahmad,1
+445,Anum Warraich,Anum Warraich,0
+446,Bilaal Warraich,Bilaal Warraich,0
+447,FARAH MALIK,Farah Malik,1
+448,NADIA KHAN,Nadia Khan,1
+449,Omar Khan,Omar Khan,0
+450,"Javed, Zoya",Zoya Javed,1
+451,Iqra Sharif,Iqra Sharif,0
+452,Zoya Javed,Zoya Javed,0
+453,bilal hashmi,Bilal Hashmi,1
+454,Zaynab Farooqui,Zaynab Farooqui,0
+455,FAISAL BHATTI,Faisal Bhatti,1
+456,Areeba Ahmed,Areeba Ahmed,0
+457,Shazia Shah,Shazia Shah,0
+458,"Warraich, Arslan",Arslan Warraich,1
+459,Amna Ali,Amna Ali,0
+460,sadia ali,Sadia Ali,1
+461,Kamran Saleem,Kamran Saleem,0
+462,EMAN SALEEM,Eman Saleem,1
+463,  Naveed   Tariq ,Naveed Tariq,1
+464,Omar Awan,Omar Awan,0
+465,hira awan,Hira Awan,1
+466,  Muhammad   Akhtar ,Muhammad Akhtar,1
+467,DANISH AWAN,Danish Awan,1
+468,"Warraich, Ali",Ali Warraich,1
+469,"Rafiq, Eman",Eman Rafiq,1
+470,Ayesha Butt,Ayesha Butt,0
+471,Nasir Saleem,Nasir Saleem,0
+472,Hassan Gillani,Hassan Gillani,0
+473,KHADIJA HASHMI,Khadija Hashmi,1
+474,USMAN HUSAIN,Usman Husain,1
+475,"Sheikh, Iqra",Iqra Sheikh,1
+476,Noor Malik,Noor Malik,0
+477,"Rafiq, Naveed",Naveed Rafiq,1
+478,"Quraishi, Ibraheem",Ibraheem Quraishi,1
+479,Khadija  Ansari,Khadija Ansari,1
+480,zainab butt,Zainab Butt,1
+481,IBRAHIM TARIQ,Ibrahim Tariq,1
+482,KHADIJA WARRAICH,Khadija Warraich,1
+483,Abdullah Ali,Abdullah Ali,0
+484,"Sheikh, Shahid",Shahid Sheikh,1
+485,Ahmed Ansari,Ahmed Ansari,0
+486,Mahnoor Rahman,Mahnoor Rahman,0
+487,Zoya Khan,Zoya Khan,0
+488,Miss Maryam Awan,Maryam Awan,1
+489,IBRAHIM SHEIKH,Ibrahim Sheikh,1
+490,"Ali, Abdullah",Abdullah Ali,1
+491,Saad Saleem,Saad Saleem,0
+492,Rabia Chaudhry,Rabia Chaudhry,0
+493,Saad Sharif,Saad Sharif,0
+494,Hamza Chaudhry,Hamza Chaudhry,0
+495,Hafsa Siddiqui,Hafsa Siddiqui,0
+496,Faisal Awan,Faisal Awan,0
+497,Imran Siddiqui,Imran Siddiqui,0
+498,Saad Rahman,Saad Rahman,0
+499,Omar Siddiqui,Omar Siddiqui,0
+500,Shazia Shah,Shazia Shah,0
+501,kamran butt,Kamran Butt,1
+502,Khadija Siddiqui,Khadija Siddiqui,0
+503,Hafsa Ansari,Hafsa Ansari,0
+504,  Zainab   Siddiqui ,Zainab Siddiqui,1
+505,Dr. Naveed Sharif,Naveed Sharif,1
+506,ZOYA NAWAZ,Zoya Nawaz,1
+507,Areeba Khan,Areeba Khan,0
+508,Nasir Akhtar,Nasir Akhtar,0
+509,Mrs. Shahid Bhatti,Shahid Bhatti,1
+510,Yusuf Akhtar,Yusuf Akhtar,0
+511,"Butt, Laiba",Laiba Butt,1
+512,AYESHA SALEEM,Ayesha Saleem,1
+513,HAFSA FAROOQUI,Hafsa Farooqui,1
+514,Sadia Cheema,Sadia Cheema,0
+515,Kamran Saleem,Kamran Saleem,0
+516,Sana Shah,Sana Shah,0
+517,Rabia Aziz,Rabia Aziz,0
+518,Farah Rafiq,Farah Rafiq,0
+519,Hafsa Aslam,Hafsa Aslam,0
+520,Muhammad Saleem,Muhammad Saleem,0
+521,Muhammad  Awan,Muhammad Awan,1
+522,OMAR TARIQ,Omar Tariq,1
+523,Haris Ali,Haris Ali,0
+524,Zoya  Rafiq,Zoya Rafiq,1
+525,Hira Saleem,Hira Saleem,0
+526,USMAN HASHMI,Usman Hashmi,1
+527,Imran Awan,Imran Awan,0
+528,ASIF ANWAR,Asif Anwar,1
+529,  Nasir   Malik ,Nasir Malik,1
+530,"Awan, Naveed",Naveed Awan,1
+531,FARAH JAVED,Farah Javed,1
+532,Zainab Farooqui,Zainab Farooqui,0
+533,Ibrahim Husain,Ibrahim Husain,0
+534,"Chaudhary, Danish",Danish Chaudhary,1
+535,Adnan Nawaz,Adnan Nawaz,0
+536,Shazia Tariq,Shazia Tariq,0
+537,SAAD JAVED,Saad Javed,1
+538,IQRA JAVED,Iqra Javed,1
+539,Mehwish Ahmed,Mehwish Ahmed,0
+540,Iqra Javed,Iqra Javed,0
+541,IBRAHIM FAROOQUI,Ibrahim Farooqui,1
+542,noor qureshi,Noor Qureshi,1
+543,Muhammad Shah,Muhammad Shah,0
+544,Saad Hussain,Saad Hussain,0
+545,Shazia Warraich,Shazia Warraich,0
+546,AHMED BHATTI,Ahmed Bhatti,1
+547,Shahid Siddiqui,Shahid Siddiqui,0
+548,  Rabia   Cheema ,Rabia Cheema,1
+549,Hamza Saleem,Hamza Saleem,0
+550,Khalid Anwar,Khalid Anwar,0
+551,Hassan Anwar,Hassan Anwar,0
+552,Ahmed Bhatti,Ahmed Bhatti,0
+553,Anum Rafiq,Anum Rafiq,0
+554,Faisal Ahmad,Faisal Ahmad,0
+555,"Ansari, Abdullah",Abdullah Ansari,1
+556,TARIQ JAVED,Tariq Javed,1
+557,ali cheema,Ali Cheema,1
+558,  Kamran   Anwar ,Kamran Anwar,1
+559,Waqas Khan,Waqas Khan,0
+560,Imran Shah,Imran Shah,0
+561,Fatimah Nawaz,Fatimah Nawaz,0
+562,  Sana   Malik ,Sana Malik,1
+563,  Ibraheem   Khalil ,Ibraheem Khalil,1
+564,talha javed,Talha Javed,1
+565,"Aslam, Hafsa",Hafsa Aslam,1
+566,Rabia Saleem,Rabia Saleem,0
+567,omar mehmood,Omar Mehmood,1
+568,Shazia Chaudhry,Shazia Chaudhry,0
+569,Eman  Javed,Eman Javed,1
+570,FARAH BHATTI,Farah Bhatti,1
+571,Faisal  Ali,Faisal Ali,1
+572,Noor Iqbal,Noor Iqbal,0
+573,Naveed Rafiq,Naveed Rafiq,0
+574,Faisal Iqbal,Faisal Iqbal,0
+575,ali husain,Ali Husain,1
+576,Miss Danish Farooqui,Danish Farooqui,1
+577,Sadia Cheema,Sadia Cheema,0
+578,Shazia Gillani,Shazia Gillani,0
+579,Iqra Chaudhry,Iqra Chaudhry,0
+580,Muhammad Raza,Muhammad Raza,0
+581,Saad Hashmi,Saad Hashmi,0
+582,Laiba Sharif,Laiba Sharif,0
+583,Maryam Ali,Maryam Ali,0
+584,Amina Shah,Amina Shah,0
+585,RABIA SHEIKH,Rabia Sheikh,1
+586,HAFSA TARIQ,Hafsa Tariq,1
+587,Kiran Saleem,Kiran Saleem,0
+588,  Nadia   Iqbal ,Nadia Iqbal,1
+589,"Khan, Sajid",Sajid Khan,1
+590,Arslan Cheema,Arslan Cheema,0
+591,Iqra Sharif,Iqra Sharif,0
+592,Ibrahim Rahman,Ibrahim Rahman,0
+593,NADIA AWAN,Nadia Awan,1
+594,Usman Chaudhry,Usman Chaudhry,0
+595,BILAL FAROOQUI,Bilal Farooqui,1
+596,Asif Mahmood,Asif Mahmood,0
+597,  Rabia   Hashmi ,Rabia Hashmi,1
+598,Naveed Hashmi,Naveed Hashmi,0
+599,Kamran Chaudhry,Kamran Chaudhry,0
+600,Mrs. Abdullah Gillani,Abdullah Gillani,1
+601,Shazia Cheema,Shazia Cheema,0
+602,Amna Nawaz,Amna Nawaz,0
+603,  Sajid   Khan ,Sajid Khan,1
+604,Miss Hira Raza,Hira Raza,1
+605,Saad Javed,Saad Javed,0
+606,Mr. Adnan Tariq,Adnan Tariq,1
+607,"Khan, Amina",Amina Khan,1
+608,naveed malik,Naveed Malik,1
+609,HAMZA AZIZ,Hamza Aziz,1
+610,IBRAHIM KHALIL,Ibrahim Khalil,1
+611,Khadija Hussain,Khadija Hussain,0
+612,Mrs. Sadia Tariq,Sadia Tariq,1
+613,SHAHID CHEEMA,Shahid Cheema,1
+614,"Ansari, Arslan",Arslan Ansari,1
+615,  Mohammed   Hussein ,Mohammed Hussein,1
+616,TARIQ BUTT,Tariq Butt,1
+617,Kamran Hashmi,Kamran Hashmi,0
+618,Hassan Ali,Hassan Ali,0
+619,Mrs. Asif Shah,Asif Shah,1
+620,BILAL RAHMAN,Bilal Rahman,1
+621,nadia saleem,Nadia Saleem,1
+622,Imran  Hashmi,Imran Hashmi,1
+623,Mehwish Tariq,Mehwish Tariq,0
+624,saad hashmi,Saad Hashmi,1
+625,Anum Bhatti,Anum Bhatti,0
+626,  Saad   Tariq ,Saad Tariq,1
+627,Zainab Javed,Zainab Javed,0
+628,Mariam Rafiq,Mariam Rafiq,0
+629,khadija ansari,Khadija Ansari,1
+630,Noor Aslam,Noor Aslam,0
+631,Tariq  Malik,Tariq Malik,1
+632,NASIR AWAN,Nasir Awan,1
+633,Maryam Tariq,Maryam Tariq,0
+634,TALHA BHATTI,Talha Bhatti,1
+635,Eman Cheema,Eman Cheema,0
+636,Ahmed Butt,Ahmed Butt,0
+637,MUHAMMAD IQBAL,Muhammad Iqbal,1
+638,"Rehman, Zaynab",Zaynab Rehman,1
+639,Fatima Warraich,Fatima Warraich,0
+640,Sajid Butt,Sajid Butt,0
+641,RABIA KHAN,Rabia Khan,1
+642,zoya khalil,Zoya Khalil,1
+643,nasir akhtar,Nasir Akhtar,1
+644,Danish Cheema,Danish Cheema,0
+645,Talha Anwar,Talha Anwar,0
+646,DANISH ALI,Danish Ali,1
+647,Maryam  Anwar,Maryam Anwar,1
+648,Maryam Rafiq,Maryam Rafiq,0
+649,  Imran   Awan ,Imran Awan,1
+650,Naveed Malik,Naveed Malik,0
+651,Muhammad Siddiqui,Muhammad Siddiqui,0
+652,Khalid Bhatti,Khalid Bhatti,0
+653,Asif Khan,Asif Khan,0
+654,omar mahmood,Omar Mahmood,1
+655,Hassan Hussain,Hassan Hussain,0
+656,Kiran Siddiqui,Kiran Siddiqui,0
+657,NADIA AHMED,Nadia Ahmed,1
+658,Waqas Awan,Waqas Awan,0
+659,Shazia Warraich,Shazia Warraich,0
+660,Tariq Rahman,Tariq Rahman,0
+661,"Iqbal, Talha",Talha Iqbal,1
+662,HAFSA NAWAZ,Hafsa Nawaz,1
+663,Omar  Siddiqui,Omar Siddiqui,1
+664,KHALID RAHMAN,Khalid Rahman,1
+665,Kiran Raza,Kiran Raza,0
+666,  Mahnoor   Rafiq ,Mahnoor Rafiq,1
+667,SAJID RAFIQ,Sajid Rafiq,1
+668,sajid anwar,Sajid Anwar,1
+669,Usman Sheikh,Usman Sheikh,0
+670,Ahmed Ali,Ahmed Ali,0
+671,Madonna,Madonna,0
+672,ASIF AKHTAR,Asif Akhtar,1
+673,KIRAN IQBAL,Kiran Iqbal,1
+674,  Ahmed   Farooqui ,Ahmed Farooqui,1
+675,"Iqbal, Amna",Amna Iqbal,1
+676,Iqra Ali,Iqra Ali,0
+677,Haris Shah,Haris Shah,0
+678,  Faisal   Warraich ,Faisal Warraich,1
+679,Saad Tariq,Saad Tariq,0
+680,eman rafiq,Eman Rafiq,1
+681,ASIF SHAH,Asif Shah,1
+682,Hafsa Akhtar,Hafsa Akhtar,0
+683,anum ali,Anum Ali,1
+684,Adnan Gillani,Adnan Gillani,0
+685,Talha  Siddiqui,Talha Siddiqui,1
+686,farah khan,Farah Khan,1
+687,Ayesha Awan,Ayesha Awan,0
+688,ali anwar,Ali Anwar,1
+689,Mr. Iqra Sharif,Iqra Sharif,1
+690,Omar Aslam,Omar Aslam,0
+691,TARIQ JAVED,Tariq Javed,1
+692,Iqra Gillani,Iqra Gillani,0
+693,AREEBA HASHMI,Areeba Hashmi,1
+694,Omar Tariq,Omar Tariq,0
+695,OMAR BHATTI,Omar Bhatti,1
+696,Sajid Malik,Sajid Malik,0
+697,Amna Tariq,Amna Tariq,0
+698,Nadia Ansari,Nadia Ansari,0
+699,Eman Mehmood,Eman Mehmood,0
+700,AREEBA IQBAL,Areeba Iqbal,1
+701,  Mahnoor   Butt ,Mahnoor Butt,1
+702,"Hussain, Khadija",Khadija Hussain,1
+703,Zoya Javed,Zoya Javed,0
+704,Rabia Nawaz,Rabia Nawaz,0
+705,Khadija Ali,Khadija Ali,0
+706,AISHA RAZA,Aisha Raza,1
+707,  Farah   Bhatti ,Farah Bhatti,1
+708,Laiba Warraich,Laiba Warraich,0
+709,Hamza Bhatti,Hamza Bhatti,0
+710,HASSAN GILLANI,Hassan Gillani,1
+711,Hasan Bhatti,Hasan Bhatti,0
+712,amna nawaz,Amna Nawaz,1
+713,Arslan Warraich,Arslan Warraich,0
+714,NASIR JAVED,Nasir Javed,1
+715,Yusuf Aziz,Yusuf Aziz,0
+716,  Zoya   Sharif ,Zoya Sharif,1
+717,Mrs. Bilal Warraich,Bilal Warraich,1
+718,Amna Mehmood,Amna Mehmood,0
+719,Mrs. Omar Malik,Omar Malik,1
+720,Danish Farooqui,Danish Farooqui,0
+721,Amina Khalil,Amina Khalil,0
+722,bilal chaudhry,Bilal Chaudhry,1
+723,"Cheema, Zoya",Zoya Cheema,1
+724,Mr. Naveed Akhtar,Naveed Akhtar,1
+725,"Hussain, Laiba",Laiba Hussain,1
+726,KHALID SHARIF,Khalid Sharif,1
+727,saad ali,Saad Ali,1
+728,Shazia Iqbal,Shazia Iqbal,0
+729,KHADIJA AWAN,Khadija Awan,1
+730,Nadia Sheikh,Nadia Sheikh,0
+731,arslan farooqui,Arslan Farooqui,1
+732,FARAH AWAN,Farah Awan,1
+733,Miss Usman Mehmood,Usman Mehmood,1
+734,Danish Gillani,Danish Gillani,0
+735,yusuf rafiq,Yusuf Rafiq,1
+736,Amna Khalil,Amna Khalil,0
+737,Mrs. Anum Butt,Anum Butt,1
+738,Zainab Warraich,Zainab Warraich,0
+739,  Mahnoor   Butt ,Mahnoor Butt,1
+740,Sajid Warraich,Sajid Warraich,0
+741,Naveed Sheikh,Naveed Sheikh,0
+742,  Ali   Hussain ,Ali Hussain,1
+743,sadia ali,Sadia Ali,1
+744,talha raza,Talha Raza,1
+745,Kamran Aziz,Kamran Aziz,0
+746,mariam anwar,Mariam Anwar,1
+747,Mrs. Danish Farooqui,Danish Farooqui,1
+748,KHADIJA WARRAICH,Khadija Warraich,1
+749,Usman Hussain,Usman Hussain,0
+750,ANUM ASLAM,Anum Aslam,1
+751,KIRAN RAZA,Kiran Raza,1
+752,HIRA HUSSEIN,Hira Hussein,1
+753,RIZWAN RAFIQ,Rizwan Rafiq,1
+754,Ali Anwar,Ali Anwar,0
+755,AISHA SALEEM,Aisha Saleem,1
+756,ALI FAROOQUI,Ali Farooqui,1
+757,"Butt, Anum",Anum Butt,1
+758,Mrs. Asif Farooqui,Asif Farooqui,1
+759,Nasir Aziz,Nasir Aziz,0
+760,ASIF HUSSAIN,Asif Hussain,1
+761,ADNAN SALEEM,Adnan Saleem,1
+762,iqra gillani,Iqra Gillani,1
+763,  Eman   Tariq ,Eman Tariq,1
+764,Farah Bhatti,Farah Bhatti,0
+765,Faisal Hashmi,Faisal Hashmi,0
+766,Hassan Shah,Hassan Shah,0
+767,rizwan gillani,Rizwan Gillani,1
+768,SHAZIA TARIQ,Shazia Tariq,1
+769,Miss Ali Gillani,Ali Gillani,1
+770,  Fatima   Nawaz ,Fatima Nawaz,1
+771,zoya khalil,Zoya Khalil,1
+772,  Zain   Ansari ,Zain Ansari,1
+773,Usman Sharif,Usman Sharif,0
+774,Mr. Eman Tariq,Eman Tariq,1
+775,faisal ali,Faisal Ali,1
+776,Eman Rahman,Eman Rahman,0
+777,"Javed, Eman",Eman Javed,1
+778,Mrs. Sana Malik,Sana Malik,1
+779,Miss Khalid Rahman,Khalid Rahman,1
+780,  Hamza   Khan ,Hamza Khan,1
+781,Mrs. Ali Rafiq,Ali Rafiq,1
+782,HAFSA FAROOQUI,Hafsa Farooqui,1
+783,"Iqbal, Mahnoor",Mahnoor Iqbal,1
+784,Nadia Sharif,Nadia Sharif,0
+785,Nadia Awan,Nadia Awan,0
+786,  Omar   Javed ,Omar Javed,1
+787,  Hira   Butt ,Hira Butt,1
+788,"Akhtar, Asif",Asif Akhtar,1
+789,TARIQ ANWAR,Tariq Anwar,1
+790,Mahnoor Rahman,Mahnoor Rahman,0
+791,nasir gillani,Nasir Gillani,1
+792,"Aslam, Hafsa",Hafsa Aslam,1
+793,hira butt,Hira Butt,1
+794,Muhammad Farooqui,Muhammad Farooqui,0
+795,Yousuf Khalil,Yousuf Khalil,0
+796,Areeba Akhtar,Areeba Akhtar,0
+797,Hassan Malik,Hassan Malik,0
+798,SAAD KHALIL,Saad Khalil,1
+799,sajid mehmood,Sajid Mehmood,1
+800,laiba akhtar,Laiba Akhtar,1
+801,"Quraishi, Yousuf",Yousuf Quraishi,1
+802,"Rafiq, Anum",Anum Rafiq,1
+803,Eman Rehman,Eman Rehman,0
+804,  Tariq   Javed ,Tariq Javed,1
+805,Miss Shazia Cheema,Shazia Cheema,1
+806,Saad Aslam,Saad Aslam,0
+807,HIRA ASLAM,Hira Aslam,1
+808,Ayesha Khalil,Ayesha Khalil,0
+809,  Naveed   Chaudhry ,Naveed Chaudhry,1
+810,AREEBA MALIK,Areeba Malik,1
+811,Shazia Ali,Shazia Ali,0
+812,Khalid Bhatti,Khalid Bhatti,0
+813,Nasir Warraich,Nasir Warraich,0
+814,RABIA ASLAM,Rabia Aslam,1
+815,Zain Hussain,Zain Hussain,0
